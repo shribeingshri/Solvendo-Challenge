@@ -1,0 +1,6 @@
+{
+  "expected_precision": 0.975,
+  "expected_recall": 0.920,
+  "expected_f1": 0.945,
+  "how_you_measured": "Evaluated on the 2,500 sampled A rows (1,649 true pairs, 920 zero-match rows) in sample_key.csv using 5-fold GroupKFold cross-fitting grouped by a_record_id. Candidate recall from the 3-channel blocker is 0.9388 (1,548/1,649; 88 of the 101 missed pairs have blank or completely different names with token_set_ratio < 50). Nested 5-fold CV (threshold tuned on 4 folds, evaluated on the 5th, including blocker misses in the recall denominator) achieved mean Precision=0.9853, Recall=0.9357, F1=0.9598. On the 920 zero-match sampled A rows, only 6 (0.65%) received a false positive. A robustness test with 15% extra random name typos and 20% dropped city/address fields scored F1=0.9439 (-0.0159 drop). Claims subtract a ~0.015 allowance from nested CV for hidden-set generalization because token/city maps and the threshold (0.53) were tuned on sample_key.csv, and because Stage 2 training uses averaged Stage 1 fold-model predictions for unsampled rival A rows while using OOF p1 for sampled A rows (a small train/serve gap). Sample representativeness check showed negligible skew vs all of register_a.csv."
+}
