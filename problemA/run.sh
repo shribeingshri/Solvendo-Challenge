@@ -1,6 +1,8 @@
 #!/usr/bin/env bash
 set -euo pipefail
 export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1
+export PYTHONDONTWRITEBYTECODE=1
+export RUN_START_EPOCH="$(date +%s)"
 
 is_supported_py() {
   local cmd="$1"
@@ -56,6 +58,7 @@ SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"
 PY_TAG="$("$PY" -c "import sys; print(f'py{sys.version_info.major}{sys.version_info.minor}')")"
 WHEEL_DIR="$SCRIPT_DIR/wheels/$PY_TAG"
 DEPS_DIR="$SCRIPT_DIR/.deps/$PY_TAG"
+METHOD_REQ="${RECONCILER_INSTALL_METHOD:-auto}"
 
 check_deps() {
   "$1" -c "
@@ -68,43 +71,82 @@ assert rapidfuzz.__version__.startswith('3.'), rapidfuzz.__version__
 " >/dev/null 2>&1
 }
 
+try_zip() {
+  rm -rf "$DEPS_DIR"
+  mkdir -p "$DEPS_DIR"
+  "$PY" -c "
+import glob, sys, zipfile
+wdir, ddir = sys.argv[1], sys.argv[2]
+for whl in sorted(glob.glob(wdir + '/*.whl')):
+    with zipfile.ZipFile(whl) as zf:
+        zf.extractall(ddir)
+" "$WHEEL_DIR" "$DEPS_DIR" && check_deps "$PY"
+}
+
+try_pip() {
+  rm -rf "$DEPS_DIR"
+  mkdir -p "$DEPS_DIR"
+  "$PY" -m pip install --no-index --find-links "$WHEEL_DIR" --target "$DEPS_DIR" -r "$SCRIPT_DIR/requirements.txt" >/dev/null 2>&1 && check_deps "$PY"
+}
+
+try_venv() {
+  local vdir="$SCRIPT_DIR/.venv_$PY_TAG"
+  rm -rf "$vdir"
+  "$PY" -m venv "$vdir" >/dev/null 2>&1 && \
+    "$vdir/bin/python" -m pip install --no-index --find-links "$WHEEL_DIR" -r "$SCRIPT_DIR/requirements.txt" >/dev/null 2>&1 && \
+    check_deps "$vdir/bin/python"
+}
+
 INSTALL_METHOD="already available"
-if [ -d "$DEPS_DIR" ]; then
+if [ "$METHOD_REQ" = "auto" ] && [ -d "$DEPS_DIR" ]; then
   export PYTHONPATH="$DEPS_DIR${PYTHONPATH:+:$PYTHONPATH}"
   if check_deps "$PY"; then
     INSTALL_METHOD="reused .deps/$PY_TAG"
   fi
 fi
 
-if ! check_deps "$PY"; then
+if [ "$METHOD_REQ" != "auto" ] || ! check_deps "$PY"; then
   if [ ! -d "$WHEEL_DIR" ]; then
     echo "ERROR: Missing offline wheel directory $WHEEL_DIR" >&2
     exit 1
   fi
-  mkdir -p "$DEPS_DIR"
   export PYTHONPATH="$DEPS_DIR${PYTHONPATH:+:$PYTHONPATH}"
+  T_INST_0="$(date +%s)"
 
-  if "$PY" -m pip install --no-index --find-links "$WHEEL_DIR" --target "$DEPS_DIR" -r "$SCRIPT_DIR/requirements.txt" >/dev/null 2>&1 && check_deps "$PY"; then
-    INSTALL_METHOD="pip --target .deps/$PY_TAG"
-  else
-    rm -rf "$DEPS_DIR"
-    mkdir -p "$DEPS_DIR"
-    for whl in "$WHEEL_DIR"/*.whl; do
-      "$PY" -m zipfile -e "$whl" "$DEPS_DIR"
-    done
-    if check_deps "$PY"; then
+  case "$METHOD_REQ" in
+    zip)
+      try_zip || { echo "ERROR: zip install failed from $WHEEL_DIR" >&2; exit 1; }
       INSTALL_METHOD="zipfile unpack into .deps/$PY_TAG"
-    else
-      VENV_DIR="$SCRIPT_DIR/.venv_$PY_TAG"
-      if "$PY" -m venv "$VENV_DIR" >/dev/null 2>&1 && "$VENV_DIR/bin/python" -m pip install --no-index --find-links "$WHEEL_DIR" -r "$SCRIPT_DIR/requirements.txt" >/dev/null 2>&1 && check_deps "$VENV_DIR/bin/python"; then
-        PY="$VENV_DIR/bin/python"
-        INSTALL_METHOD="venv ($VENV_DIR)"
+      ;;
+    pip)
+      try_pip || { echo "ERROR: pip --target install failed from $WHEEL_DIR" >&2; exit 1; }
+      INSTALL_METHOD="pip --target .deps/$PY_TAG"
+      ;;
+    venv)
+      try_venv || { echo "ERROR: venv install failed from $WHEEL_DIR" >&2; exit 1; }
+      PY="$SCRIPT_DIR/.venv_$PY_TAG/bin/python"
+      INSTALL_METHOD="venv (.venv_$PY_TAG)"
+      ;;
+    auto)
+      if try_zip; then
+        INSTALL_METHOD="zipfile unpack into .deps/$PY_TAG"
+      elif try_pip; then
+        INSTALL_METHOD="pip --target .deps/$PY_TAG"
+      elif try_venv; then
+        PY="$SCRIPT_DIR/.venv_$PY_TAG/bin/python"
+        INSTALL_METHOD="venv (.venv_$PY_TAG)"
       else
         echo "ERROR: Failed to install pinned offline dependencies from $WHEEL_DIR for $PY" >&2
         exit 1
       fi
-    fi
-  fi
+      ;;
+    *)
+      echo "ERROR: Unknown RECONCILER_INSTALL_METHOD='$METHOD_REQ' (expected auto|zip|pip|venv)" >&2
+      exit 2
+      ;;
+  esac
+  T_INST_1="$(date +%s)"
+  INSTALL_METHOD="$INSTALL_METHOD ($((T_INST_1 - T_INST_0))s)"
 fi
 
 echo "Using Python: $PY ($("$PY" --version 2>&1)) | Dependencies: $INSTALL_METHOD"

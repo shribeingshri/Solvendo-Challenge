@@ -43,7 +43,12 @@ def _cap_candidates_per_a(cands: Dict[str, object], max_per_a: int) -> Dict[str,
 def run_pipeline(a_path: str | Path, b_path: str | Path, out_path: str | Path) -> None:
     t_start = time.perf_counter()
     budget = float(os.environ.get("TIME_BUDGET_SEC", "55.0"))
+    run_epoch = os.environ.get("RUN_START_EPOCH")
+    pre_elapsed = max(0.0, time.time() - float(run_epoch)) if run_epoch else 0.0
     guard_triggered = []
+
+    def total_elapsed() -> float:
+        return pre_elapsed + (time.perf_counter() - t_start)
 
     base_dir = Path(__file__).resolve().parents[1]
     art_dir = base_dir / "artifacts"
@@ -64,29 +69,32 @@ def run_pipeline(a_path: str | Path, b_path: str | Path, out_path: str | Path) -
 
     # 2. Blocking (with time guard)
     c3_topk, cap_per_a = 8, 15
-    if (t1 - t_start) > budget * 0.35:
+    el1 = total_elapsed()
+    if el1 > budget * 0.35:
         c3_topk, cap_per_a = 5, 10
         guard_triggered.append("blocking_tightened")
-        print(f"WARNING: Time guard triggered before blocking ({t1 - t_start:.2f}s > {budget*0.35:.1f}s); using c3_topk=5, cap=10")
+        print(f"WARNING: Time guard triggered before blocking ({el1:.2f}s > {budget*0.35:.1f}s); using c3_topk=5, cap=10")
 
     cands = generate_candidates(na, nb, c3_topk=c3_topk, cap_per_a=cap_per_a)
     t2 = time.perf_counter()
 
     # 3. Features (with time guard)
-    if (t2 - t_start) > budget * 0.55:
+    el2 = total_elapsed()
+    if el2 > budget * 0.55:
         cands = _cap_candidates_per_a(cands, max_per_a=10)
         guard_triggered.append("features_cap_10")
-        print(f"WARNING: Time guard triggered before features ({t2 - t_start:.2f}s > {budget*0.55:.1f}s); capped candidates to 10/A")
+        print(f"WARNING: Time guard triggered before features ({el2:.2f}s > {budget*0.55:.1f}s); capped candidates to 10/A")
 
     X, _ = compute_features(na, nb, cands)
     t3 = time.perf_counter()
 
     # 4. Stage 1 & Stage 2 (with time guard)
     single_s1 = False
-    if (t3 - t_start) > budget * 0.78:
+    el3 = total_elapsed()
+    if el3 > budget * 0.78:
         single_s1 = True
         guard_triggered.append("stage1_single_model")
-        print(f"WARNING: Time guard triggered before Stage 1 ({t3 - t_start:.2f}s > {budget*0.78:.1f}s); using single Stage 1 model")
+        print(f"WARNING: Time guard triggered before Stage 1 ({el3:.2f}s > {budget*0.78:.1f}s); using single Stage 1 model")
 
     p1, s1_stats = predict_stage1(
         s1_art, X, prefilter_thr=0.001, single_model=single_s1, return_stats=True
@@ -119,7 +127,9 @@ def run_pipeline(a_path: str | Path, b_path: str | Path, out_path: str | Path) -
         f"(m0={s1_stats['t_m0']:.2f}s, m1..4={s1_stats['t_rest']:.2f}s on {s1_stats['n_kept_5avg']:,}/{s1_stats['n_total']:,}, s2={t_s2:.2f}s)"
     )
     print(f"  Decide + Write   : {t5 - t4:6.2f}s ({n_written:,} matches written)")
-    print(f"  Total            : {t5 - t_start:6.2f}s")
+    print(f"  Total (pipeline) : {t5 - t_start:6.2f}s")
+    if pre_elapsed > 0:
+        print(f"  Total (run.sh)   : {total_elapsed():6.2f}s (pre-pipeline={pre_elapsed:.2f}s)")
     print(f"  Time guard       : {guard_triggered if guard_triggered else 'none'}")
 
 
