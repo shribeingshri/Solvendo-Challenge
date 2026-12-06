@@ -40,3 +40,12 @@
 - **Phase 4**: Build and test a clean-room submission directory in a fresh venv with `--no-index`.
 - **Phases 5–6**: Audit `registry_ref` (including blanked-ref inference), run feature-group ablation on Stage 1, and quantify `token_maps.json` CV leakage.
 - **Phase 8–10**: Update `claims.json` (`how_you_measured`), `README.md`, `EXPERIMENTS.md`, and run final acceptance checklist.
+
+
+## 4. Post-Audit Resolution Status
+
+- **Linux x86_64 wheels & verification**: **RESOLVED & VERIFIED**. Vendored `manylinux2014_x86_64` wheels for Python `3.10`, `3.11`, and `3.12` (`numpy==1.26.2`, `pandas==2.1.3`, `scipy==1.13.1`, `scikit-learn==1.5.1`, `rapidfuzz==3.13.0`). Verified offline in a GitHub Codespace on 1 pinned core: `39.0s` (`3.12.3`), `44.6s` (`3.11.18`), `45.7s` (`3.10.22`), all `30,306` pairs, `check_format.py` OK, byte-identical sorted outputs. Python 3.13+ is explicitly unsupported and guarded in `run.sh`.
+- **Runtime & time guard**: **RESOLVED**. Optimized Stage 1 (`max_iter=80`, `fold_models[0] >= 0.001` pre-filter) and blocking (`cap_per_a=15, c3_topk=8, min_df=5, max_df=0.03, min_sim=0.20`), cutting Mac runtime to ~`19s` and Linux 1-core runtime to `39.0–45.7s` (well under `90s`), with an adaptive time guard at `TIME_BUDGET_SEC=55.0`.
+- **`registry_ref` generalization**: **AUDITED**. Blanking `registry_ref` in raw inputs (including blocking) gives candidate recall `0.9236` and `F1=0.9585` (`P=0.9961, R=0.9236`).
+- **Map-learning leakage & Stage 1 ROC-AUC**: **AUDITED**. Learning token/city maps strictly inside training folds gives `F1=0.9578` vs `0.9583` 3-seed mean (`-0.0005` difference); feature-group ablations confirm no target/key leakage.
+- **Clean-room submission**: **VERIFIED** in isolated `/tmp` directory with zero dependency on `train_cache/`, `sample_key.csv`, or `train/`.

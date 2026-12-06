@@ -1,14 +1,14 @@
 # Offline Setup Guide (Linux x86_64)
 
-This project has zero runtime network dependencies. Linux `manylinux2014_x86_64` wheels are vendored per Python minor version:
+> **Platform & Python Support**
+> - **Required OS / Architecture**: Linux `x86_64` (`manylinux2014_x86_64` wheels).
+> - **Supported Python versions**: **3.10, 3.11, or 3.12** (vendored wheels in `wheels/py310`, `wheels/py311`, `wheels/py312`). Tested on all three versions in a GitHub Codespace (`3.10.22`, `3.11.18`, `3.12.3`).
+> - **Python 3.13+ is NOT supported** because `numpy==1.26.2` has no prebuilt wheel for Python 3.13+.
 
-- Python 3.10 -> `wheels/py310`
-- Python 3.11 -> `wheels/py311`
-- Python 3.12 -> `wheels/py312`
-
-**Assumptions (undocumented grader environment):**
-- Grader OS/Arch: Linux `x86_64` (`manylinux2014_x86_64` compatible).
-- Grader Python: 3.10, 3.11, or 3.12 (with `scikit-learn==1.5.1` matching the serialized `artifacts/*.pkl` models).
+This project has zero runtime network dependencies. All inference dependencies are vendored in `wheels/`:
+- Python 3.10 → `wheels/py310`
+- Python 3.11 → `wheels/py311`
+- Python 3.12 → `wheels/py312`
 
 ## 1. Create a clean virtual environment & detect wheel folder
 

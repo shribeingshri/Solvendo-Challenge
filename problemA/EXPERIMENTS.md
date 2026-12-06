@@ -51,3 +51,11 @@
   - **3-seed mean**: `P=0.9909, R=0.9278, F1=0.9583` (range `[0.9577, 0.9586]`).
 - **Blanked `registry_ref` (raw input, incl. blocking)**: `P=0.9961, R=0.9236, F1=0.9585` (`TP=1523, FP=6`).
 - **Linux x86_64 verification (GitHub Codespace, Python 3.12.3, `taskset -c 0`)**: **`39.0s` real**, `check_format.py` OK (`30,306` pairs).
+
+- **Blanked `registry_ref` candidate recall (raw input)**: `1,523 / 1,649 = 0.9236` (`F1 = 0.9585`, `P = 0.9961`, `R = 0.9236`).
+- **In-fold map learning nested CV (Seed 42)**: `P = 0.9896, R = 0.9279, F1 = 0.9578` (difference `+0.0001` vs Seed 42 global maps `0.9577`, `-0.0005` vs 3-seed mean `0.9583`).
+- **Linux x86_64 Codespace verification (1 pinned core, offline `wheels/`)**:
+  - Python `3.12.3`: `39.0 s` real, `30,306` pairs, `check_format.py` OK
+  - Python `3.11.18`: `44.6 s` real, `30,306` pairs, `check_format.py` OK
+  - Python `3.10.22`: `45.7 s` real, `30,306` pairs, `check_format.py` OK
+  - Sorted outputs are byte-identical across all three Python versions.

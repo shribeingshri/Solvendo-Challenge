@@ -12,17 +12,27 @@ Entity resolution pipeline matching `register_a.csv` and `register_b.csv` under 
 4. **Two-Stage Scoring (`src/stage1.py`, `src/stage2.py`)**: 5-fold `GroupKFold` `HistGradientBoostingClassifier` (`max_iter=80`, `learning_rate=0.12`) with `fold_models[0] >= 0.001` pre-filter before 5-model averaging, followed by full-candidate A-side and B-side competition features (`p1 >= 0.01` filter) and Stage 2 `HistGradientBoostingClassifier` (`p2`).
 5. **Decision Layer & Time Guard (`src/decide.py`, `src/pipeline.py`)**: Nested-CV F1-tuned threshold (`0.20`) and per-A cap (`5`), plus an adaptive time guard (`TIME_BUDGET_SEC=55.0`).
 
-## Measured Performance & Runtime
+## Linux x86_64 Verification (GitHub Codespace, 1 Pinned Core, Offline `wheels/`)
 
-- **Linux x86_64 (GitHub Codespace, Python 3.12.3, 1 CPU core via `taskset -c 0`)**: **`39.0s` real**, `check_format.py` OK (`30,306` pairs).
-- **Apple Silicon (1 thread)**: **`18.69s`** total (`Load+Norm 1.13s`, `Blocking 8.81s`, `Features 6.02s`, `Stage 1+2 2.47s`, `Decide+Write 0.02s`).
+| Python Version | Wall Time (real) | `check_format.py` | Matches | Cross-Version Parity |
+|---|---:|---|---:|---|
+| Python 3.12.3 | `39.0 s` | OK | 30,306 | Byte-identical sorted output |
+| Python 3.11.18 | `44.6 s` | OK | 30,306 | Byte-identical sorted output |
+| Python 3.10.22 | `45.7 s` | OK | 30,306 | Byte-identical sorted output |
+
+- **Apple Silicon (1 thread)**: `19.16s` total.
+
+## Validation Summary
+
+- **Candidate recall**: `1,535 / 1,649 = 0.9309` (`0.9236` when `registry_ref` is blanked in raw inputs).
 - **Nested 5-fold CV (3-seed mean)**: Precision `0.9909`, Recall `0.9278`, F1 `0.9583` (range `0.9577–0.9586`).
-- **Blanked `registry_ref` at raw input**: Precision `0.9961`, Recall `0.9236`, F1 `0.9585`.
+- **In-fold map learning nested CV (Seed 42)**: Precision `0.9896`, Recall `0.9279`, F1 `0.9578` (`-0.0005` vs 3-seed mean, `+0.0001` vs Seed 42 global maps).
+- **Blanked `registry_ref` at raw input**: Precision `0.9961`, Recall `0.9236`, F1 `0.9585` (`TP=1,523, FP=6`).
 - **Expected hidden-set performance** ([claims.json](claims.json)): Precision `0.975`, Recall `0.912`, F1 `0.942`.
 
 ## Setup & Usage
 
-See [SETUP.md](SETUP.md) for offline installation from `wheels/py310`, `wheels/py311`, or `wheels/py312`.
+Requires **Linux `x86_64`** and **Python 3.10, 3.11, or 3.12** (Python 3.13+ is not supported). See [SETUP.md](SETUP.md) for offline installation from `wheels/`.
 
 ```bash
 ./run.sh <register_a.csv> <register_b.csv> <matches.csv>
