@@ -146,9 +146,9 @@ def _channel2_rare_tokens(
 def _sparse_topk(
     X_src: sparse.csr_matrix,
     X_dst_T: sparse.csc_matrix,
-    top_k: int = 10,
+    top_k: int = 8,
     chunk_size: int = 2000,
-    min_sim: float = 0.15,
+    min_sim: float = 0.20,
 ) -> Tuple[np.ndarray, np.ndarray, np.ndarray, np.ndarray]:
     """Compute top-k cosine similarities from X_src to X_dst in chunks."""
     n_src = X_src.shape[0]
@@ -215,8 +215,8 @@ def _sparse_topk(
 def generate_candidates(
     na: Dict[str, object],
     nb: Dict[str, object],
-    c3_topk: int = 10,
-    cap_per_a: int = 30,
+    c3_topk: int = 8,
+    cap_per_a: int = 15,
 ) -> Dict[str, np.ndarray]:
     """Run all 3 blocking channels (forward + reverse), union, dedupe, rank, and cap."""
     n_a = na["n"]
@@ -241,8 +241,8 @@ def generate_candidates(
     vec = TfidfVectorizer(
         analyzer="char_wb",
         ngram_range=(3, 3),
-        min_df=3 if n_docs >= 200 else 1,
-        max_df=0.05 if n_docs >= 200 else 1.0,
+        min_df=5 if n_docs >= 200 else 1,
+        max_df=0.03 if n_docs >= 200 else 1.0,
         sublinear_tf=True,
         dtype=np.float32,
     )

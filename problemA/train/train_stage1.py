@@ -15,8 +15,8 @@ ARTIFACTS_DIR = BASE_DIR / "artifacts"
 def make_model(seed: int = 42) -> HistGradientBoostingClassifier:
     return HistGradientBoostingClassifier(
         max_depth=6,
-        learning_rate=0.08,
-        max_iter=300,
+        learning_rate=0.12,
+        max_iter=80,
         l2_regularization=1.0,
         early_stopping=True,
         random_state=seed,
