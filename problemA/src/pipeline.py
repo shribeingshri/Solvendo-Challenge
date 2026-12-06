@@ -42,7 +42,7 @@ def _cap_candidates_per_a(cands: Dict[str, object], max_per_a: int) -> Dict[str,
 
 def run_pipeline(a_path: str | Path, b_path: str | Path, out_path: str | Path) -> None:
     t_start = time.perf_counter()
-    budget = float(os.environ.get("TIME_BUDGET_SEC", "55.0"))
+    budget = float(os.environ.get("TIME_BUDGET_SEC", "80.0"))
     run_epoch = os.environ.get("RUN_START_EPOCH")
     pre_elapsed = max(0.0, time.time() - float(run_epoch)) if run_epoch else 0.0
     guard_triggered = []

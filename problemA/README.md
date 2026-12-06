@@ -10,15 +10,16 @@ Entity resolution pipeline matching `register_a.csv` and `register_b.csv` under 
 2. **Blocking (`src/blocking.py`)**: Forward and reverse union of Channel 1 (exact `name_core|jurisdiction`, fan-out-capped `name_core`, `registry_ref` body), Channel 2 (IDF-weighted rare-token inverted index), and Channel 3 (char 3-gram TF-IDF sparse top-8, `min_df=5`, `max_df=0.03`, `min_sim=0.20`), capped at 15 candidates per A row (`742,990` candidates; `0.9309` candidate recall).
 3. **Features (`src/features.py`)**: 65 pairwise features covering string/token similarities, extra-rare-token penalties, legal form, jurisdiction, city, address, date compatibility, `registry_ref`, retrieval ranks/cosine, and record flags.
 4. **Two-Stage Scoring (`src/stage1.py`, `src/stage2.py`)**: 5-fold `GroupKFold` `HistGradientBoostingClassifier` (`max_iter=80`, `learning_rate=0.12`) with `fold_models[0] >= 0.001` pre-filter before 5-model averaging, followed by full-candidate A-side and B-side competition features (`p1 >= 0.01` filter) and Stage 2 `HistGradientBoostingClassifier` (`p2`).
-5. **Decision Layer & Time Guard (`src/decide.py`, `src/pipeline.py`)**: Nested-CV F1-tuned threshold (`0.20`) and per-A cap (`5`), plus an adaptive time guard (`TIME_BUDGET_SEC=55.0`).
+5. **Decision Layer & Time Guard (`src/decide.py`, `src/pipeline.py`)**: Nested-CV F1-tuned threshold (`0.20`) and per-A cap (`5`), plus an adaptive time guard (`TIME_BUDGET_SEC=80.0` from `run.sh` start, with 35%/55%/78% checkpoints).
 
 ## Linux x86_64 Verification (GitHub Codespace, 1 Pinned Core, Offline `wheels/`)
 
 | Python Version | Wall Time (real) | `check_format.py` | Matches | Cross-Version Parity |
 |---|---:|---|---:|---|
-| Python 3.12.3 | `39.0 s` | OK | 30,306 | Byte-identical sorted output |
-| Python 3.11.18 | `44.6 s` | OK | 30,306 | Byte-identical sorted output |
-| Python 3.10.22 | `45.7 s` | OK | 30,306 | Byte-identical sorted output |
+| Python 3.12.3 (warm `.deps`) | `39.0 s` | OK | 30,306 | Byte-identical sorted output |
+| Python 3.12.3 (clean, `zip` unpack `7s`) | `~55 s` | OK | 30,306 | Byte-identical sorted output |
+| Python 3.11.18 (warm) | `44.6 s` | OK | 30,306 | Byte-identical sorted output |
+| Python 3.10.22 (warm) | `45.7 s` | OK | 30,306 | Byte-identical sorted output |
 
 - **Apple Silicon (1 thread)**: `19.16s` total.
 

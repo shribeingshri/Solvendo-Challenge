@@ -59,3 +59,12 @@
   - Python `3.11.18`: `44.6 s` real, `30,306` pairs, `check_format.py` OK
   - Python `3.10.22`: `45.7 s` real, `30,306` pairs, `check_format.py` OK
   - Sorted outputs are byte-identical across all three Python versions.
+
+## 6. Clean-Machine Install & Time-Guard Levels (`TIME_BUDGET_SEC=80.0`)
+
+- **Clean Codespace install**: `pip --target` took `~20 s` (total `65–69 s`); direct `zipfile` unpack took `7 s` (clean total `~55 s` without guard, `48 s` when `55 s` guard fired at `31.95 s`).
+- Default `TIME_BUDGET_SEC` raised from `55.0` to `80.0` (total from `run.sh` start, keeping 35%/55%/78% checkpoints) so clean Codespace runs do not trigger the guard.
+- **Time-guard tightening levels** (measured on `sample_key.csv`):
+  - Normal (`cap=15, 5-model avg`): `30,305` pairs, `TP=1,535, FP=6`, `P=0.9961, R=0.9309, F1=0.9624`
+  - Guard Level 1 (`features_cap_10`: `cap=10, 5-model avg`): `30,069` pairs, `TP=1,518, FP=6`, `P=0.9961, R=0.9206, F1=0.9568` (`-0.0056` F1)
+  - Guard Level 2 (`features_cap_10 + stage1_single_model`): `30,044` pairs, `TP=1,518, FP=8`, `P=0.9948, R=0.9206, F1=0.9562` (`-0.0062` F1)

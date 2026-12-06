@@ -15,7 +15,7 @@ This project has zero runtime network dependencies. All inference dependencies a
 `./run.sh` is self-contained. It automatically:
 1. Selects a supported Python (`python3`/`python` if 3.10–3.12, else `python3.12`, `python3.11`, `python3.10` from `PATH`).
 2. Checks whether the pinned packages are already importable; if not, installs them offline from `wheels/pyXYZ` into `.deps/pyXYZ` using direct wheel unpacking (`zipfile.ZipFile`, avoiding `pip` startup and bytecode-compile overhead), falling back to `pip --target` or `venv` if needed.
-3. Reuses `.deps/pyXYZ` on subsequent runs without reinstalling, and exports `RUN_START_EPOCH` + `PYTHONDONTWRITEBYTECODE=1` so the `55s` time guard budget counts install time as well.
+3. Reuses `.deps/pyXYZ` on subsequent runs without reinstalling, and exports `RUN_START_EPOCH` + `PYTHONDONTWRITEBYTECODE=1` so the `80s` time guard budget (`TIME_BUDGET_SEC=80.0`) counts install time as well.
 
 ```bash
 taskset -c 0 ./run.sh ../solvendo-problem-a/register_a.csv ../solvendo-problem-a/register_b.csv matches.csv
