@@ -64,7 +64,7 @@
 
 - **Clean Codespace install**: `pip --target` took `~20 s` (total `65–69 s`); direct `zipfile` unpack took `7 s` (clean total `~55 s` without guard, `48 s` when `55 s` guard fired at `31.95 s`).
 - Default `TIME_BUDGET_SEC` raised from `55.0` to `80.0` (total from `run.sh` start, keeping 35%/55%/78% checkpoints) so clean Codespace runs do not trigger the guard.
-- **Time-guard tightening levels** (measured on `sample_key.csv`):
-  - Normal (`cap=15, 5-model avg`): `30,305` pairs, `TP=1,535, FP=6`, `P=0.9961, R=0.9309, F1=0.9624`
-  - Guard Level 1 (`features_cap_10`: `cap=10, 5-model avg`): `30,069` pairs, `TP=1,518, FP=6`, `P=0.9961, R=0.9206, F1=0.9568` (`-0.0056` F1)
-  - Guard Level 2 (`features_cap_10 + stage1_single_model`): `30,044` pairs, `TP=1,518, FP=8`, `P=0.9948, R=0.9206, F1=0.9562` (`-0.0062` F1)
+- **Time-guard tightening levels** (measured on `sample_key.csv`, **in-sample** since models were trained on those rows; held-out nested-CV F1 is `0.9583`):
+  - Normal (`cap=15, 5-model avg`, in-sample): `30,305` pairs, `TP=1,535, FP=6`, `P=0.9961, R=0.9309, F1=0.9624`
+  - Guard Level 1 (`features_cap_10`: `cap=10, 5-model avg`, in-sample): `30,069` pairs, `TP=1,518, FP=6`, `P=0.9961, R=0.9206, F1=0.9568` (`-0.0056` F1)
+  - Guard Level 2 (`features_cap_10 + stage1_single_model`: `cap=10`, single `m0`, in-sample): `30,044` pairs, `TP=1,518, FP=8`, `P=0.9948, R=0.9206, F1=0.9562` (`-0.0062` F1)

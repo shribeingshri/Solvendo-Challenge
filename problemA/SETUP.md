@@ -18,8 +18,8 @@ This project has zero runtime network dependencies. All inference dependencies a
 3. Reuses `.deps/pyXYZ` on subsequent runs without reinstalling, and exports `RUN_START_EPOCH` + `PYTHONDONTWRITEBYTECODE=1` so the `80s` time guard budget (`TIME_BUDGET_SEC=80.0`) counts install time as well.
 
 ```bash
-taskset -c 0 ./run.sh ../solvendo-problem-a/register_a.csv ../solvendo-problem-a/register_b.csv matches.csv
-python3 ../solvendo-problem-a/check_format.py matches.csv
+taskset -c 0 ./run.sh register_a.csv register_b.csv matches.csv
+python3 check_format.py matches.csv   # check_format.py is provided by Solvendo
 ```
 
 To force a specific install method for benchmarking:

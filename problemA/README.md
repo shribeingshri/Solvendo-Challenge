@@ -38,3 +38,10 @@ Requires **Linux `x86_64`** and **Python 3.10, 3.11, or 3.12** (Python 3.13+ is 
 ```bash
 ./run.sh <register_a.csv> <register_b.csv> <matches.csv>
 ```
+
+## Limitations
+
+- **Hidden-set distribution unknown**: Evaluation is based on `sample_key.csv` (2,500 A rows) and synthetic corruption tests; hidden-set noise or schema drift could reduce F1.
+- **Platform & Python support**: Requires Linux `x86_64` and Python `3.10`, `3.11`, or `3.12` (vendored wheels in `wheels/py310`, `py311`, `py312`). Python `3.13+` is not supported because `numpy==1.26.2` has no wheel there.
+- **Time guard behaviour & cost**: `TIME_BUDGET_SEC=80.0` (from `run.sh` start) does not fire on a clean Codespace run (`53.4 s` real, including `6 s` offline wheel unpack). On much slower hardware, tightening to `cap=10` and a single Stage 1 model keeps runtime under `90 s` at a cost of at most `0.006` F1.
+- **`registry_ref` not required**: Even if `registry_ref` is completely blanked in both raw inputs at inference (including blocking), the pipeline still achieves `F1 = 0.9585` (`P = 0.9961, R = 0.9236`).
