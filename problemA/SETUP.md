@@ -10,13 +10,22 @@ This project has zero runtime network dependencies. All inference dependencies a
 - Python 3.11 → `wheels/py311`
 - Python 3.12 → `wheels/py312`
 
-## 1. Create a clean virtual environment & detect wheel folder
+## 1. Select a supported Python & create a clean virtual environment
+
+If your default `python3` is 3.13+, pick `python3.12`, `python3.11`, or `python3.10`:
 
 ```bash
-python3 -m venv .venv
+PY=$(for c in python3 python3.12 python3.11 python3.10; do
+  command -v "$c" >/dev/null 2>&1 || continue
+  v=$("$c" -c "import sys; print(f'{sys.version_info.major}.{sys.version_info.minor}')")
+  case "$v" in 3.10|3.11|3.12) command -v "$c"; break ;; esac
+done)
+test -n "$PY" || { echo "ERROR: Python 3.10, 3.11, or 3.12 required"; exit 1; }
+
+"$PY" -m venv .venv
 source .venv/bin/activate
 PY_TAG=$(python -c "import sys; print(f'py{sys.version_info.major}{sys.version_info.minor}')")
-echo "Using wheel folder: wheels/$PY_TAG"
+echo "Using $(python --version) and wheel folder: wheels/$PY_TAG"
 ```
 
 ## 2. Install dependencies offline
@@ -26,6 +35,8 @@ pip install --no-index --find-links "wheels/$PY_TAG" -r requirements.txt
 ```
 
 ## 3. Run inference (single CPU core)
+
+`./run.sh` automatically checks `python3`/`python` and falls back to `python3.12`, `python3.11`, or `python3.10` in `PATH` if the default `python3` is unsupported:
 
 ```bash
 taskset -c 0 ./run.sh ../solvendo-problem-a/register_a.csv ../solvendo-problem-a/register_b.csv matches.csv
