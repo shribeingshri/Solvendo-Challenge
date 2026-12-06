@@ -10,9 +10,19 @@ This project has zero runtime network dependencies. All inference dependencies a
 - Python 3.11 → `wheels/py311`
 - Python 3.12 → `wheels/py312`
 
-## 1. Select a supported Python & create a clean virtual environment
+## Zero-Setup Execution (Recommended)
 
-If your default `python3` is 3.13+, pick `python3.12`, `python3.11`, or `python3.10`:
+`./run.sh` is self-contained. It automatically:
+1. Selects a supported Python (`python3`/`python` if 3.10–3.12, else `python3.12`, `python3.11`, `python3.10` from `PATH`).
+2. Checks whether the pinned packages are already importable; if not, installs them offline from `wheels/pyXYZ` into `.deps/pyXYZ` (using `pip --target`, falling back to `python -m zipfile -e` wheel unpacking if `pip` is missing, or `venv` as a last resort) and adds `.deps/pyXYZ` to `PYTHONPATH`.
+3. Reuses `.deps/pyXYZ` on subsequent runs without reinstalling.
+
+```bash
+taskset -c 0 ./run.sh ../solvendo-problem-a/register_a.csv ../solvendo-problem-a/register_b.csv matches.csv
+python3 ../solvendo-problem-a/check_format.py matches.csv
+```
+
+## Optional Manual Virtualenv Setup
 
 ```bash
 PY=$(for c in python3 python3.12 python3.11 python3.10; do
@@ -20,25 +30,8 @@ PY=$(for c in python3 python3.12 python3.11 python3.10; do
   v=$("$c" -c "import sys; print(f'{sys.version_info.major}.{sys.version_info.minor}')")
   case "$v" in 3.10|3.11|3.12) command -v "$c"; break ;; esac
 done)
-test -n "$PY" || { echo "ERROR: Python 3.10, 3.11, or 3.12 required"; exit 1; }
-
 "$PY" -m venv .venv
 source .venv/bin/activate
 PY_TAG=$(python -c "import sys; print(f'py{sys.version_info.major}{sys.version_info.minor}')")
-echo "Using $(python --version) and wheel folder: wheels/$PY_TAG"
-```
-
-## 2. Install dependencies offline
-
-```bash
 pip install --no-index --find-links "wheels/$PY_TAG" -r requirements.txt
-```
-
-## 3. Run inference (single CPU core)
-
-`./run.sh` automatically checks `python3`/`python` and falls back to `python3.12`, `python3.11`, or `python3.10` in `PATH` if the default `python3` is unsupported:
-
-```bash
-taskset -c 0 ./run.sh ../solvendo-problem-a/register_a.csv ../solvendo-problem-a/register_b.csv matches.csv
-python3 ../solvendo-problem-a/check_format.py matches.csv
 ```
