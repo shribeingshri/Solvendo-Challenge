@@ -39,3 +39,15 @@
 - Seed 123: mean F1 = `0.9601` (std `0.0079`)
 - Seed 999: mean F1 = `0.9596` (std `0.0052`)
 - Across 3 seeds: mean = `0.9599`, range = `[0.9596, 0.9601]`
+
+
+## 5. Final Settings Validation & Linux Codespace Run
+
+- **Candidate recall** (`cap_per_a=15, c3_topk=8, min_df=5, max_df=0.03, min_sim=0.20`): `1,535 / 1,649 = 0.9309`.
+- **Nested 5-fold CV (3 seeds, `max_iter=80` Stage 1 + retrained Stage 2)**:
+  - Seed 42: `P=0.9909, R=0.9267, F1=0.9577`
+  - Seed 123: `P=0.9908, R=0.9283, F1=0.9585`
+  - Seed 999: `P=0.9908, R=0.9285, F1=0.9586`
+  - **3-seed mean**: `P=0.9909, R=0.9278, F1=0.9583` (range `[0.9577, 0.9586]`).
+- **Blanked `registry_ref` (raw input, incl. blocking)**: `P=0.9961, R=0.9236, F1=0.9585` (`TP=1523, FP=6`).
+- **Linux x86_64 verification (GitHub Codespace, Python 3.12.3, `taskset -c 0`)**: **`39.0s` real**, `check_format.py` OK (`30,306` pairs).
