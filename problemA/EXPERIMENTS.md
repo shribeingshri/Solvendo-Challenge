@@ -1,0 +1,41 @@
+# Experiment Log (`EXPERIMENTS.md`)
+
+## 1. Runtime Optimization & Time Guard (Phase 3)
+
+| Experiment | Runtime (1-core M-series) | Matches | Sampled P | Sampled R | Sampled F1 | Decision |
+|---|---:|---:|---:|---:|---:|---|
+| Baseline (5 Stage 1 models on all 1.31M pairs) | 58.38s (Stage 1+2: 30.58s) | 30,534 | 0.9987 | 0.9388 | 0.9678 | Replaced |
+| **Stage 1 pre-filter (`fold_models[0] >= 0.0005`)** | **33.72s (Stage 1+2: 7.62s)** | **30,542** | **0.9981** | **0.9388** | **0.9675** | **Adopted** (-24.66s, -0.0003 F1) |
+| Time guard forced (`TIME_BUDGET_SEC=20`) | 27.27s | 30,402 | 0.9981 | 0.9363 | 0.9662 | Verified fallback (-0.0013 F1) |
+
+*Note on Apple Silicon vs cloud x86*: `33.72s` on Apple Silicon gives a ~2.6x margin under the `90s` limit (allowing up to ~2.5x single-core x86 slowdown before approaching 90s; adaptive time guard triggers at 35%/55%/78% of budget).
+
+## 2. `registry_ref` Audit (Phase 5)
+
+| Variant | Precision | Recall | F1 | FP |
+|---|---:|---:|---:|---:|
+| Current (with `registry_ref` features, OOF) | 0.9891 | 0.9345 | 0.9610 | 17 |
+| Retrained WITHOUT `registry_ref` features (OOF) | 0.9910 | 0.9327 | 0.9609 | 14 |
+| **Blanked `registry_ref` in both files at inference** | **0.9980** | **0.9309** | **0.9633** | **3** |
+
+## 3. Stage 1 Feature-Group Ablation (Phase 6)
+
+| Group Removed | ROC-AUC | PR-AUC | F1 (overall) | P | R |
+|---|---:|---:|---:|---:|---:|
+| None (Full 65 features) | 0.99996 | 0.99835 | 0.9594 | 0.9884 | 0.9321 |
+| `-name` | 0.99978 | 0.99244 | 0.9363 | 0.9912 | 0.8872 |
+| `-legal_form` | 0.99996 | 0.99842 | 0.9588 | 0.9878 | 0.9315 |
+| `-jurisdiction` | 0.99986 | 0.99608 | 0.9525 | 0.9752 | 0.9309 |
+| `-city` | 0.99989 | 0.99325 | 0.9570 | 0.9840 | 0.9315 |
+| `-address` | 0.99993 | 0.99712 | 0.9595 | 0.9878 | 0.9327 |
+| `-date` | 0.99991 | 0.99720 | 0.9576 | 0.9859 | 0.9309 |
+| `-registry_ref` | 0.99995 | 0.99783 | 0.9594 | 0.9891 | 0.9315 |
+| `-retrieval` | 0.99993 | 0.99732 | 0.9591 | 0.9878 | 0.9321 |
+| `-record_flags` | 0.99996 | 0.99856 | 0.9603 | 0.9897 | 0.9327 |
+
+## 4. Nested CV Stability Across Seeds (Phase 8)
+
+- Seed 42: mean F1 = `0.9600` (std `0.0070`)
+- Seed 123: mean F1 = `0.9601` (std `0.0079`)
+- Seed 999: mean F1 = `0.9596` (std `0.0052`)
+- Across 3 seeds: mean = `0.9599`, range = `[0.9596, 0.9601]`

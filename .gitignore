@@ -4,3 +4,7 @@ __pycache__/
 .pytest_cache/
 .test_venv/
 **/train_cache/
+solvendo-problem-a/
+.DS_Store
+solvendo-problem-a/
+.DS_Store
