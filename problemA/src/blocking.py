@@ -115,7 +115,7 @@ def _channel2_rare_tokens(
         elig = [t for t in set(toks) if df.get(t, 0) <= max_df]
         if not elig:
             continue
-        elig.sort(key=lambda t: idf[t], reverse=True)
+        elig.sort(key=lambda t: (-idf[t], t))
         rarest = elig[:top_rare]
 
         scores: Dict[int, float] = {}
@@ -126,10 +126,7 @@ def _channel2_rare_tokens(
         if not scores:
             continue
 
-        if len(scores) > top_k:
-            top_hits = sorted(scores.items(), key=lambda x: x[1], reverse=True)[:top_k]
-        else:
-            top_hits = sorted(scores.items(), key=lambda x: x[1], reverse=True)
+        top_hits = sorted(scores.items(), key=lambda x: (-x[1], x[0]))[:top_k]
 
         for r, (j, _) in enumerate(top_hits, start=1):
             src_idx.append(i)
@@ -178,17 +175,11 @@ def _sparse_topk(
                 row_val = row_val[mask]
 
             m = len(row_val)
+            order = np.lexsort((row_idx, -row_val))
             if m > top_k:
-                part = np.argpartition(row_val, m - top_k)[m - top_k :]
-                sel_idx = row_idx[part]
-                sel_val = row_val[part]
-                order = np.argsort(-sel_val)
-                sel_idx = sel_idx[order]
-                sel_val = sel_val[order]
-            else:
-                order = np.argsort(-row_val)
-                sel_idx = row_idx[order]
-                sel_val = row_val[order]
+                order = order[:top_k]
+            sel_idx = row_idx[order]
+            sel_val = row_val[order]
 
             g_row = start + row_local
             k_actual = len(sel_idx)
@@ -327,7 +318,7 @@ def generate_candidates(
 
     # Cap at cap_per_a per A row, ordered by (best_rank ascending, char3_cos descending)
     # Since all_keys is already sorted by a_idx, we can sort within each a_idx or lexsort
-    order = np.lexsort((-char3_cos, best_rank, a_idx))
+    order = np.lexsort((b_idx, -char3_cos, best_rank, a_idx))
     a_sorted = a_idx[order]
 
     # Keep first cap_per_a per a_idx

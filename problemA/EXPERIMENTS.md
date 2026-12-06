@@ -68,3 +68,28 @@
   - Normal (`cap=15, 5-model avg`, in-sample): `30,305` pairs, `TP=1,535, FP=6`, `P=0.9961, R=0.9309, F1=0.9624`
   - Guard Level 1 (`features_cap_10`: `cap=10, 5-model avg`, in-sample): `30,069` pairs, `TP=1,518, FP=6`, `P=0.9961, R=0.9206, F1=0.9568` (`-0.0056` F1)
   - Guard Level 2 (`features_cap_10 + stage1_single_model`: `cap=10`, single `m0`, in-sample): `30,044` pairs, `TP=1,518, FP=8`, `P=0.9948, R=0.9206, F1=0.9562` (`-0.0062` F1)
+
+---
+
+## 7. Final Verified Post-Audit Results (Leakage-Safe Protocol & Determinism Fixes)
+
+*Note: Sections 1–6 above are historical logs from pre-determinism commits (`b9a7e61`–`7d15c8f`); in particular, Section 6's `0.9624` row is in-sample, and earlier 3-seed CV re-split single-split Stage 2 OOF predictions. The authoritative, verified final numbers are below.*
+
+- **Determinism & bug fixes (`src/blocking.py`, `src/features.py`, `src/decide.py`)**:
+  - Deterministic tie-breaking in Channel 2, Channel 3 `_sparse_topk`, `generate_candidates`, and `apply_decisions`, plus canonical `(a_id, b_id)` sorting of output.
+  - Fixed `city_prefix4` shortcut in `src/features.py` to require full prefix containment (`ca_n.startswith(cb_n) or cb_n.startswith(ca_n)`).
+- **Retrained shipped artifacts** (`artifacts/stage1.pkl`, `artifacts/stage2.pkl`, `artifacts/threshold.json`, `threshold = 0.55`):
+  - Per-channel candidate recall (`742,983` candidates): `C1 = 0.8260` (`1,362/1,649`), `C2 = 0.2038` (`336/1,649`), `C3 = 0.9187` (`1,515/1,649`), `Union = 0.9309` (`1,535/1,649`; misses: `9` empty name, `71` renamed/diff `<50`, `34` overlap missed).
+- **Leakage-safe 3-seed outer 5-fold nested CV (`train/nested_eval.py`, `VERIFIED`)**:
+  - `2,498` connected components over `(a_record_id, b_record_id)`; fold-local token/city maps, inner 5-fold Stage 1 cross-fitting, Stage 2 training, and threshold selection strictly within outer-train.
+  - Seed `42`: `P=0.9903, R=0.9260, F1=0.9571` (`zero-match FP=6/920`)
+  - Seed `123`: `P=0.9929, R=0.9266, F1=0.9586` (`zero-match FP=4/920`)
+  - Seed `999`: `P=0.9871, R=0.9297, F1=0.9575` (`zero-match FP=7/920`)
+  - **3-seed aggregate**: `CandRecall=0.9309, P=0.9901, R=0.9274, F1=0.9577` (range `[0.9571, 0.9586]`).
+- **Held-out robustness on Seed 42 outer validation folds (`VERIFIED`)**:
+  - Blanked `registry_ref` in raw inputs: `CandRecall=0.9236, P=0.9902, R=0.9187, F1=0.9531` (`-0.0039`).
+  - Corrupted registers (15% name typos, 20% dropped city/address): `CandRecall=0.8678, P=0.9902, R=0.8587, F1=0.9198` (`-0.0373`).
+- **Local determinism & runtime (`VERIFIED` on macOS arm64, Python 3.12.7)**:
+  - Run 1: `25.42s` pipeline / `27.42s` `run.sh`, max RSS `980,631,552` bytes (~`935 MiB`), `30,139` pairs.
+  - Run 2: `25.24s` pipeline / `27.71s` `run.sh`, **byte-identical** to Run 1 (`cmp -s` passed), `check_format.py` OK.
+  - Linux `x86_64` on this final commit: `NOT RUN` locally (no Docker).

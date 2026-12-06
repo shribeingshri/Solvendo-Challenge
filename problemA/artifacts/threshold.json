@@ -1,10 +1,10 @@
 {
-  "threshold": 0.2,
+  "threshold": 0.55,
   "enforce_b_ownership": false,
   "ownership_note": "Skipped per Section 11: Phase 0 item 5 found 2 B rows mapped to >1 A row.",
   "cap_per_a": 5,
   "cap_note": "Enabled per Section 11: Phase 0 item 4 found max 3 matches per A row.",
-  "oof_f1_at_threshold": 0.958673,
-  "oof_precision_at_threshold": 0.990939,
-  "oof_recall_at_threshold": 0.928441
+  "oof_f1_at_threshold": 0.957888,
+  "oof_precision_at_threshold": 0.994129,
+  "oof_recall_at_threshold": 0.924196
 }

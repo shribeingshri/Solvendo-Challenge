@@ -30,8 +30,8 @@ def apply_decisions(
     sel_b = b_idx[keep]
     sel_p = p2[keep]
 
-    # Sort descending by p2
-    order = np.argsort(-sel_p)
+    # Sort descending by p2, breaking ties deterministically
+    order = np.lexsort((sel_b, sel_a, -sel_p))
     sel_a = sel_a[order]
     sel_b = sel_b[order]
 
@@ -59,4 +59,5 @@ def apply_decisions(
             a_counts[ai] = a_counts.get(ai, 0) + 1
         out.append((aid, bid))
 
+    out.sort()
     return out

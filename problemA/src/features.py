@@ -299,7 +299,7 @@ def compute_features(
         elif ca_n == cb_n:
             X[k, 26] = 1.0
             X[k, 29] = 100.0
-        elif len(ca_n) >= 3 and len(cb_n) >= 3 and cp4_a[i] == cp4_b[j]:
+        elif len(ca_n) >= 3 and len(cb_n) >= 3 and (ca_n.startswith(cb_n) or cb_n.startswith(ca_n)):
             X[k, 26] = 1.0
             X[k, 29] = f_ratio(ca_n, cb_n)
         else:
