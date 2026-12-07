@@ -1,0 +1,221 @@
+{
+  "untc_bbnj": {
+    "source_id": "untc_bbnj",
+    "institution": "United Nations Treaty Collection",
+    "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XXI-10&chapter=21&clang=_en",
+    "final_url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XXI-10&chapter=21&clang=_en",
+    "http_status": 200,
+    "retrieved_at": "2026-12-07T07:17:55Z",
+    "local_path": "sources/raw/untc_bbnj.html",
+    "clean_path": "sources/clean/bbnj_status.json",
+    "sha256": "82e07db029504856c237e6be0113e76460afc0fa415b27a853d02ea557546ba0",
+    "parser": "untc_html",
+    "validation_status": "valid",
+    "claim_ids": [
+      "c-01",
+      "c-28"
+    ]
+  },
+  "untc_rome": {
+    "source_id": "untc_rome",
+    "institution": "United Nations Treaty Collection",
+    "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XVIII-10&chapter=18&clang=_en",
+    "final_url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XVIII-10&chapter=18&clang=_en",
+    "http_status": 200,
+    "retrieved_at": "2026-12-07T07:17:59Z",
+    "local_path": "sources/raw/untc_rome_statute.html",
+    "clean_path": "sources/clean/rome_statute_parties.json",
+    "sha256": "c2fbd1bf67cceb1b0c52c1ac6d4ca85cba1130e36e18a4a856c71bb964994c26",
+    "parser": "untc_html",
+    "validation_status": "valid",
+    "claim_ids": [
+      "c-05",
+      "c-13",
+      "c-24"
+    ]
+  },
+  "untc_att": {
+    "source_id": "untc_att",
+    "institution": "United Nations Treaty Collection",
+    "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XXVI-8&chapter=26&clang=_en",
+    "final_url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XXVI-8&chapter=26&clang=_en",
+    "http_status": 200,
+    "retrieved_at": "2026-12-07T07:18:01Z",
+    "local_path": "sources/raw/untc_arms_trade.html",
+    "clean_path": "sources/clean/arms_trade_status.json",
+    "sha256": "baf954b50e72195acf32a6d6e7d40d8803abbbd39afe28158f02d784891cf05d",
+    "parser": "untc_html",
+    "validation_status": "valid",
+    "claim_ids": [
+      "c-08",
+      "c-17",
+      "c-20"
+    ]
+  },
+  "untc_tpnw": {
+    "source_id": "untc_tpnw",
+    "institution": "United Nations Treaty Collection",
+    "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XXVI-9&chapter=26&clang=_en",
+    "final_url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XXVI-9&chapter=26&clang=_en",
+    "http_status": 200,
+    "retrieved_at": "2026-12-07T07:18:02Z",
+    "local_path": "sources/raw/untc_tpnw.html",
+    "clean_path": "sources/clean/tpnw_status.json",
+    "sha256": "0f13c5862dfce3a239f37b8776339e728d0f0b03f0893fb42d10a34c170355c4",
+    "parser": "untc_html",
+    "validation_status": "valid",
+    "claim_ids": [
+      "c-07",
+      "c-15",
+      "c-16",
+      "c-26"
+    ]
+  },
+  "untc_paris": {
+    "source_id": "untc_paris",
+    "institution": "United Nations Treaty Collection",
+    "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XXVII-7-d&chapter=27&clang=_en",
+    "final_url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XXVII-7-d&chapter=27&clang=_en",
+    "http_status": 200,
+    "retrieved_at": "2026-12-07T07:18:04Z",
+    "local_path": "sources/raw/untc_paris_agreement.html",
+    "clean_path": "sources/clean/paris_agreement_status.json",
+    "sha256": "2f8f30fef967418042c4500514ba5a370dbedd2e766c0869079326f93e9c18c0",
+    "parser": "untc_html",
+    "validation_status": "valid",
+    "claim_ids": [
+      "c-10",
+      "c-22"
+    ]
+  },
+  "nato_members": {
+    "source_id": "nato_members",
+    "institution": "NATO",
+    "url": "https://www.nato.int/cps/en/natohq/topics_52044.htm",
+    "final_url": "https://www.nato.int/en/about-us/organization/nato-member-countries",
+    "http_status": 200,
+    "retrieved_at": "2026-12-07T07:18:05Z",
+    "local_path": "sources/raw/nato_member_countries.html",
+    "clean_path": "sources/clean/nato_members.json",
+    "sha256": "16a2433d21dfb4ff1d5d1a4cdd107ef348f8c04352a27114b9f64721a2d8e3ca",
+    "parser": "nato_html",
+    "validation_status": "valid",
+    "claim_ids": [
+      "c-03",
+      "c-06",
+      "c-14",
+      "c-25",
+      "c-30"
+    ]
+  },
+  "wto_members": {
+    "source_id": "wto_members",
+    "institution": "World Trade Organization",
+    "url": "https://www.wto.org/english/thewto_e/whatis_e/tif_e/org6_e.htm",
+    "final_url": "https://www.wto.org/english/thewto_e/whatis_e/tif_e/org6_e.htm",
+    "http_status": 200,
+    "retrieved_at": "2026-12-07T07:18:06Z",
+    "local_path": "sources/raw/wto_members_and_observers.html",
+    "clean_path": "sources/clean/wto_members.json",
+    "sha256": "e96c69e2c55cc430081bd533b59dc80a6ed76ae31b54d607bccbcb5f93839418",
+    "parser": "wto_html",
+    "validation_status": "valid",
+    "claim_ids": []
+  },
+  "wto_countrylib": {
+    "source_id": "wto_countrylib",
+    "institution": "World Trade Organization",
+    "url": "https://www.wto.org/library/countrylib.js",
+    "final_url": "https://www.wto.org/library/countrylib.js",
+    "http_status": 200,
+    "retrieved_at": "2026-12-07T07:18:06Z",
+    "local_path": "sources/raw/wto_countrylib.js",
+    "clean_path": "sources/clean/wto_countrylib.json",
+    "sha256": "cfa2cdd81760b34ea7cb361705e44b9044cc47dbdaecbd458130e7e27ccab44d",
+    "parser": "js_text",
+    "validation_status": "valid",
+    "claim_ids": [
+      "c-02"
+    ]
+  },
+  "wto_comoros": {
+    "source_id": "wto_comoros",
+    "institution": "World Trade Organization",
+    "url": "https://www.wto.org/english/thewto_e/acc_e/a1_comoros_e.htm",
+    "final_url": "https://www.wto.org/english/thewto_e/acc_e/a1_comoros_e.htm",
+    "http_status": 200,
+    "retrieved_at": "2026-12-07T07:18:06Z",
+    "local_path": "sources/raw/wto_comoros_accession.html",
+    "clean_path": "sources/clean/wto_comoros.json",
+    "sha256": "e9162dc4691d1354644db66ca02bf0d713d9f672845ae6dd54d52b98c4621dbe",
+    "parser": "wto_html",
+    "validation_status": "valid",
+    "claim_ids": [
+      "c-21"
+    ]
+  },
+  "wto_timor_leste": {
+    "source_id": "wto_timor_leste",
+    "institution": "World Trade Organization",
+    "url": "https://www.wto.org/english/thewto_e/acc_e/a1_timor_leste_e.htm",
+    "final_url": "https://www.wto.org/english/thewto_e/acc_e/a1_timor_leste_e.htm",
+    "http_status": 200,
+    "retrieved_at": "2026-12-07T07:18:07Z",
+    "local_path": "sources/raw/wto_timor_leste_accession.html",
+    "clean_path": "sources/clean/wto_timor_leste.json",
+    "sha256": "d612738f23c5ac2634af3ed1f69bb6e55d451b0ab18d53775dd77a52643c920c",
+    "parser": "wto_html",
+    "validation_status": "valid",
+    "claim_ids": [
+      "c-11"
+    ]
+  },
+  "icc_statute": {
+    "source_id": "icc_statute",
+    "institution": "International Criminal Court",
+    "url": "https://www.icc-cpi.int/sites/default/files/RS-Eng.pdf",
+    "final_url": "https://www.icc-cpi.int/sites/default/files/2024-05/Rome-Statute-eng.pdf",
+    "http_status": 200,
+    "retrieved_at": "2026-12-07T07:18:09Z",
+    "local_path": "sources/raw/treaty_rome_statute_art126.pdf",
+    "clean_path": "sources/clean/rome_statute_art126.json",
+    "sha256": "ed7bca058ba7a610b20e63b72863a5deeb65b644b79d719a238452135412cadd",
+    "parser": "pdf_text",
+    "validation_status": "valid",
+    "claim_ids": [
+      "c-09"
+    ]
+  },
+  "bbnj_text": {
+    "source_id": "bbnj_text",
+    "institution": "United Nations",
+    "url": "https://treaties.un.org/doc/Treaties/2023/06/20230620%2004-28%20PM/Ch_XXI_10.pdf",
+    "final_url": "https://treaties.un.org/doc/Treaties/2023/06/20230620%2004-28%20PM/Ch_XXI_10.pdf",
+    "http_status": 200,
+    "retrieved_at": "2026-12-07T07:18:14Z",
+    "local_path": "sources/raw/treaty_bbnj_art68.pdf",
+    "clean_path": "sources/clean/bbnj_art68.json",
+    "sha256": "6c64fcdd1b4f66c019f4bf0b5e4155c676f14d78fba065a2a40be5dec7014e12",
+    "parser": "pdf_text",
+    "validation_status": "valid",
+    "claim_ids": [
+      "c-19"
+    ]
+  },
+  "un_fifth_committee": {
+    "source_id": "un_fifth_committee",
+    "institution": "United Nations",
+    "url": "https://www.un.org/en/ga/fifth/",
+    "final_url": "https://www.un.org/en/ga/fifth/",
+    "http_status": 200,
+    "retrieved_at": "2026-12-07T07:18:18Z",
+    "local_path": "sources/raw/un_fifth_committee.html",
+    "clean_path": "sources/clean/un_fifth_committee.json",
+    "sha256": "2779e433d719bc82f392a9ad895bcad697b811e8949855a7fe603d552e852772",
+    "parser": "generic_html",
+    "validation_status": "valid",
+    "claim_ids": [
+      "c-18"
+    ]
+  }
+}

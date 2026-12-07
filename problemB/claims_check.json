@@ -1,0 +1,280 @@
+{
+  "schema_valid": true,
+  "n_claims": 30,
+  "human_locked_count": 0,
+  "unreviewed_suggested_count": 30,
+  "calibration_diagnostics": {
+    "note": "All expected_correct and expected_brier figures are analytical estimates, not observed accuracy.",
+    "n_claims": 30,
+    "expected_correct_estimate": 28.1,
+    "expected_brier_estimate": 0.112497,
+    "baselines": {
+      "uniform_guessing_034": 0.6666,
+      "flat_070_at_70pct_acc": 0.465
+    },
+    "sensitivity_stress_test": {
+      "all_correct_brier": 0.01417,
+      "2_lowest_conf_wrong_brier": 0.094503,
+      "3_lowest_conf_wrong_brier": 0.14617
+    },
+    "verdict_breakdown": {
+      "supported": {
+        "count": 12,
+        "mean_confidence": 0.96,
+        "mean_expected_brier": 0.0776
+      },
+      "contradicted": {
+        "count": 12,
+        "mean_confidence": 0.9758,
+        "mean_expected_brier": 0.047421
+      },
+      "unverifiable": {
+        "count": 6,
+        "mean_confidence": 0.8117,
+        "mean_expected_brier": 0.312442
+      }
+    },
+    "per_claim": [
+      {
+        "claim_id": "c-01",
+        "verdict": "supported",
+        "confidence": 0.96,
+        "brier_if_correct": 0.0024,
+        "brier_if_wrong": 1.8824,
+        "expected_brier": 0.0776
+      },
+      {
+        "claim_id": "c-02",
+        "verdict": "contradicted",
+        "confidence": 0.98,
+        "brier_if_correct": 0.0006,
+        "brier_if_wrong": 1.9406,
+        "expected_brier": 0.0394
+      },
+      {
+        "claim_id": "c-03",
+        "verdict": "supported",
+        "confidence": 0.96,
+        "brier_if_correct": 0.0024,
+        "brier_if_wrong": 1.8824,
+        "expected_brier": 0.0776
+      },
+      {
+        "claim_id": "c-04",
+        "verdict": "unverifiable",
+        "confidence": 0.85,
+        "brier_if_correct": 0.03375,
+        "brier_if_wrong": 1.58375,
+        "expected_brier": 0.26625
+      },
+      {
+        "claim_id": "c-05",
+        "verdict": "contradicted",
+        "confidence": 0.98,
+        "brier_if_correct": 0.0006,
+        "brier_if_wrong": 1.9406,
+        "expected_brier": 0.0394
+      },
+      {
+        "claim_id": "c-06",
+        "verdict": "supported",
+        "confidence": 0.96,
+        "brier_if_correct": 0.0024,
+        "brier_if_wrong": 1.8824,
+        "expected_brier": 0.0776
+      },
+      {
+        "claim_id": "c-07",
+        "verdict": "contradicted",
+        "confidence": 0.97,
+        "brier_if_correct": 0.00135,
+        "brier_if_wrong": 1.91135,
+        "expected_brier": 0.05865
+      },
+      {
+        "claim_id": "c-08",
+        "verdict": "supported",
+        "confidence": 0.96,
+        "brier_if_correct": 0.0024,
+        "brier_if_wrong": 1.8824,
+        "expected_brier": 0.0776
+      },
+      {
+        "claim_id": "c-09",
+        "verdict": "contradicted",
+        "confidence": 0.97,
+        "brier_if_correct": 0.00135,
+        "brier_if_wrong": 1.91135,
+        "expected_brier": 0.05865
+      },
+      {
+        "claim_id": "c-10",
+        "verdict": "contradicted",
+        "confidence": 0.97,
+        "brier_if_correct": 0.00135,
+        "brier_if_wrong": 1.91135,
+        "expected_brier": 0.05865
+      },
+      {
+        "claim_id": "c-11",
+        "verdict": "supported",
+        "confidence": 0.96,
+        "brier_if_correct": 0.0024,
+        "brier_if_wrong": 1.8824,
+        "expected_brier": 0.0776
+      },
+      {
+        "claim_id": "c-12",
+        "verdict": "unverifiable",
+        "confidence": 0.85,
+        "brier_if_correct": 0.03375,
+        "brier_if_wrong": 1.58375,
+        "expected_brier": 0.26625
+      },
+      {
+        "claim_id": "c-13",
+        "verdict": "supported",
+        "confidence": 0.96,
+        "brier_if_correct": 0.0024,
+        "brier_if_wrong": 1.8824,
+        "expected_brier": 0.0776
+      },
+      {
+        "claim_id": "c-14",
+        "verdict": "contradicted",
+        "confidence": 0.97,
+        "brier_if_correct": 0.00135,
+        "brier_if_wrong": 1.91135,
+        "expected_brier": 0.05865
+      },
+      {
+        "claim_id": "c-15",
+        "verdict": "supported",
+        "confidence": 0.96,
+        "brier_if_correct": 0.0024,
+        "brier_if_wrong": 1.8824,
+        "expected_brier": 0.0776
+      },
+      {
+        "claim_id": "c-16",
+        "verdict": "contradicted",
+        "confidence": 0.98,
+        "brier_if_correct": 0.0006,
+        "brier_if_wrong": 1.9406,
+        "expected_brier": 0.0394
+      },
+      {
+        "claim_id": "c-17",
+        "verdict": "contradicted",
+        "confidence": 0.98,
+        "brier_if_correct": 0.0006,
+        "brier_if_wrong": 1.9406,
+        "expected_brier": 0.0394
+      },
+      {
+        "claim_id": "c-18",
+        "verdict": "unverifiable",
+        "confidence": 0.62,
+        "brier_if_correct": 0.2166,
+        "brier_if_wrong": 1.0766,
+        "expected_brier": 0.5434
+      },
+      {
+        "claim_id": "c-19",
+        "verdict": "contradicted",
+        "confidence": 0.98,
+        "brier_if_correct": 0.0006,
+        "brier_if_wrong": 1.9406,
+        "expected_brier": 0.0394
+      },
+      {
+        "claim_id": "c-20",
+        "verdict": "supported",
+        "confidence": 0.96,
+        "brier_if_correct": 0.0024,
+        "brier_if_wrong": 1.8824,
+        "expected_brier": 0.0776
+      },
+      {
+        "claim_id": "c-21",
+        "verdict": "contradicted",
+        "confidence": 0.98,
+        "brier_if_correct": 0.0006,
+        "brier_if_wrong": 1.9406,
+        "expected_brier": 0.0394
+      },
+      {
+        "claim_id": "c-22",
+        "verdict": "supported",
+        "confidence": 0.96,
+        "brier_if_correct": 0.0024,
+        "brier_if_wrong": 1.8824,
+        "expected_brier": 0.0776
+      },
+      {
+        "claim_id": "c-23",
+        "verdict": "unverifiable",
+        "confidence": 0.85,
+        "brier_if_correct": 0.03375,
+        "brier_if_wrong": 1.58375,
+        "expected_brier": 0.26625
+      },
+      {
+        "claim_id": "c-24",
+        "verdict": "supported",
+        "confidence": 0.96,
+        "brier_if_correct": 0.0024,
+        "brier_if_wrong": 1.8824,
+        "expected_brier": 0.0776
+      },
+      {
+        "claim_id": "c-25",
+        "verdict": "supported",
+        "confidence": 0.96,
+        "brier_if_correct": 0.0024,
+        "brier_if_wrong": 1.8824,
+        "expected_brier": 0.0776
+      },
+      {
+        "claim_id": "c-26",
+        "verdict": "contradicted",
+        "confidence": 0.98,
+        "brier_if_correct": 0.0006,
+        "brier_if_wrong": 1.9406,
+        "expected_brier": 0.0394
+      },
+      {
+        "claim_id": "c-27",
+        "verdict": "unverifiable",
+        "confidence": 0.85,
+        "brier_if_correct": 0.03375,
+        "brier_if_wrong": 1.58375,
+        "expected_brier": 0.26625
+      },
+      {
+        "claim_id": "c-28",
+        "verdict": "contradicted",
+        "confidence": 0.97,
+        "brier_if_correct": 0.00135,
+        "brier_if_wrong": 1.91135,
+        "expected_brier": 0.05865
+      },
+      {
+        "claim_id": "c-29",
+        "verdict": "unverifiable",
+        "confidence": 0.85,
+        "brier_if_correct": 0.03375,
+        "brier_if_wrong": 1.58375,
+        "expected_brier": 0.26625
+      },
+      {
+        "claim_id": "c-30",
+        "verdict": "supported",
+        "confidence": 0.96,
+        "brier_if_correct": 0.0024,
+        "brier_if_wrong": 1.8824,
+        "expected_brier": 0.0776
+      }
+    ]
+  }
+}

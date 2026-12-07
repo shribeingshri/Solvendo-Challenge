@@ -1,0 +1,1557 @@
+{
+  "source_id": "wto_comoros",
+  "url": "https://www.wto.org/english/thewto_e/acc_e/a1_comoros_e.htm",
+  "cutoff": "2026-12-04",
+  "parser": "wto_html",
+  "table_rows": [
+    {
+      "row_index": 0,
+      "cells": [
+        "Application received",
+        "22/02/2007",
+        "WT/ACC/COM/1"
+      ],
+      "date_iso": null,
+      "raw_row": "Application received | 22/02/2007 | WT/ACC/COM/1"
+    },
+    {
+      "row_index": 1,
+      "cells": [
+        "Accession Working Party established",
+        "09/10/2007",
+        "WT/GC/M/110"
+      ],
+      "date_iso": null,
+      "raw_row": "Accession Working Party established | 09/10/2007 | WT/GC/M/110"
+    },
+    {
+      "row_index": 2,
+      "cells": [
+        "Terms of reference & accession Working Party membership",
+        "11/10/2007",
+        "WT/ACC/COM/2 (+ revisions )"
+      ],
+      "date_iso": null,
+      "raw_row": "Terms of reference & accession Working Party membership | 11/10/2007 | WT/ACC/COM/2 (+ revisions )"
+    },
+    {
+      "row_index": 3,
+      "cells": [
+        "Chairperson of the Accession Working Party",
+        "",
+        ""
+      ],
+      "date_iso": null,
+      "raw_row": "Chairperson of the Accession Working Party |  | "
+    },
+    {
+      "row_index": 4,
+      "cells": [
+        "2nd",
+        "03/2021 — present",
+        "Ambassador Omar ZNIBER (Morocco)"
+      ],
+      "date_iso": null,
+      "raw_row": "2nd | 03/2021 — present | Ambassador Omar ZNIBER (Morocco)"
+    },
+    {
+      "row_index": 5,
+      "cells": [
+        "1st",
+        "10/2013 — 12/2020",
+        "Ambassador Luis Enrique CHÁVEZ BASAGOITIA (Peru)"
+      ],
+      "date_iso": null,
+      "raw_row": "1st | 10/2013 — 12/2020 | Ambassador Luis Enrique CHÁVEZ BASAGOITIA (Peru)"
+    },
+    {
+      "row_index": 6,
+      "cells": [
+        "Formal Meetings of the Working Party",
+        "Date of the meeting",
+        "Convening notice",
+        "Statement(s) by the Head of the Delegation",
+        "Statement(s) by Working Party members",
+        "Delegation list",
+        "Other documents for the meeting",
+        "News item"
+      ],
+      "date_iso": null,
+      "raw_row": "Formal Meetings of the Working Party | Date of the meeting | Convening notice | Statement(s) by the Head of the Delegation | Statement(s) by Working Party members | Delegation list | Other documents for the meeting | News item"
+    },
+    {
+      "row_index": 7,
+      "cells": [
+        "1st",
+        "02/12/2016",
+        "",
+        "",
+        "—",
+        "",
+        "Documents",
+        "News item"
+      ],
+      "date_iso": null,
+      "raw_row": "1st | 02/12/2016 |  |  | — |  | Documents | News item"
+    },
+    {
+      "row_index": 8,
+      "cells": [
+        "2nd",
+        "01/06/2017",
+        "",
+        "",
+        "—",
+        "",
+        "Documents",
+        "News item"
+      ],
+      "date_iso": null,
+      "raw_row": "2nd | 01/06/2017 |  |  | — |  | Documents | News item"
+    },
+    {
+      "row_index": 9,
+      "cells": [
+        "3rd",
+        "12/10/2017",
+        "",
+        "",
+        "—",
+        "",
+        "Documents",
+        "News item"
+      ],
+      "date_iso": null,
+      "raw_row": "3rd | 12/10/2017 |  |  | — |  | Documents | News item"
+    },
+    {
+      "row_index": 10,
+      "cells": [
+        "4th",
+        "28/03/2018",
+        "",
+        "",
+        "—",
+        "",
+        "Documents",
+        "News item"
+      ],
+      "date_iso": null,
+      "raw_row": "4th | 28/03/2018 |  |  | — |  | Documents | News item"
+    },
+    {
+      "row_index": 11,
+      "cells": [
+        "5th",
+        "14/09/2020",
+        "",
+        "",
+        "—",
+        "",
+        "Documents",
+        "News item"
+      ],
+      "date_iso": null,
+      "raw_row": "5th | 14/09/2020 |  |  | — |  | Documents | News item"
+    },
+    {
+      "row_index": 12,
+      "cells": [
+        "6th",
+        "21/09/2021",
+        "",
+        "",
+        "—",
+        "",
+        "Documents",
+        "News item"
+      ],
+      "date_iso": null,
+      "raw_row": "6th | 21/09/2021 |  |  | — |  | Documents | News item"
+    },
+    {
+      "row_index": 13,
+      "cells": [
+        "7th",
+        "19/05/2022",
+        "",
+        "",
+        "—",
+        "",
+        "Documents",
+        "News item"
+      ],
+      "date_iso": null,
+      "raw_row": "7th | 19/05/2022 |  |  | — |  | Documents | News item"
+    },
+    {
+      "row_index": 14,
+      "cells": [
+        "8th",
+        "19/01/2023",
+        "",
+        "",
+        "—",
+        "",
+        "Documents",
+        "News item"
+      ],
+      "date_iso": null,
+      "raw_row": "8th | 19/01/2023 |  |  | — |  | Documents | News item"
+    },
+    {
+      "row_index": 15,
+      "cells": [
+        "9th",
+        "05/10/2023",
+        "",
+        "",
+        "—",
+        "",
+        "Documents",
+        "News item"
+      ],
+      "date_iso": null,
+      "raw_row": "9th | 05/10/2023 |  |  | — |  | Documents | News item"
+    },
+    {
+      "row_index": 16,
+      "cells": [
+        "10th",
+        "09/01/2024",
+        "",
+        "",
+        "—",
+        "",
+        "Documents",
+        "News item"
+      ],
+      "date_iso": null,
+      "raw_row": "10th | 09/01/2024 |  |  | — |  | Documents | News item"
+    },
+    {
+      "row_index": 17,
+      "cells": [
+        "Informal Meetings of the Working Party",
+        "Date of the meeting",
+        "Convening fax",
+        "Statement(s) by the Head of the Delegation"
+      ],
+      "date_iso": null,
+      "raw_row": "Informal Meetings of the Working Party | Date of the meeting | Convening fax | Statement(s) by the Head of the Delegation"
+    },
+    {
+      "row_index": 18,
+      "cells": [
+        "—",
+        "—",
+        "—",
+        "—"
+      ],
+      "date_iso": null,
+      "raw_row": "— | — | — | —"
+    },
+    {
+      "row_index": 19,
+      "cells": [
+        "Plurilateral Meetings",
+        "Date of the meeting",
+        "Convening fax",
+        "Statement(s) by the Head of the Delegation"
+      ],
+      "date_iso": null,
+      "raw_row": "Plurilateral Meetings | Date of the meeting | Convening fax | Statement(s) by the Head of the Delegation"
+    },
+    {
+      "row_index": 20,
+      "cells": [
+        "—",
+        "—",
+        "—",
+        "—"
+      ],
+      "date_iso": null,
+      "raw_row": "— | — | — | —"
+    },
+    {
+      "row_index": 21,
+      "cells": [
+        "Memorandum on the Foreign Trade Regime (MFTR)",
+        "25/10/2013",
+        "WT/ACC/COM/3"
+      ],
+      "date_iso": null,
+      "raw_row": "Memorandum on the Foreign Trade Regime (MFTR) | 25/10/2013 | WT/ACC/COM/3"
+    },
+    {
+      "row_index": 22,
+      "cells": [
+        "Initial cycle(s) of Questions and Replies, following the circulation of the MFTR",
+        "07/10/2016",
+        "WT/ACC/COM/14"
+      ],
+      "date_iso": null,
+      "raw_row": "Initial cycle(s) of Questions and Replies, following the circulation of the MFTR | 07/10/2016 | WT/ACC/COM/14"
+    },
+    {
+      "row_index": 23,
+      "cells": [
+        "Factual Summary of Points Raised",
+        "26/04/2017",
+        ""
+      ],
+      "date_iso": null,
+      "raw_row": "Factual Summary of Points Raised | 26/04/2017 | "
+    },
+    {
+      "row_index": 24,
+      "cells": [
+        "Additional Questions & Replies",
+        "28/04/2017",
+        "WT/ACC/COM/17"
+      ],
+      "date_iso": null,
+      "raw_row": "Additional Questions & Replies | 28/04/2017 | WT/ACC/COM/17"
+    },
+    {
+      "row_index": 25,
+      "cells": [
+        "01/09/2017",
+        "WT/ACC/COM/21"
+      ],
+      "date_iso": null,
+      "raw_row": "01/09/2017 | WT/ACC/COM/21"
+    },
+    {
+      "row_index": 26,
+      "cells": [
+        "11/09/2017",
+        "WT/ACC/COM/22"
+      ],
+      "date_iso": null,
+      "raw_row": "11/09/2017 | WT/ACC/COM/22"
+    },
+    {
+      "row_index": 27,
+      "cells": [
+        "20/02/2018",
+        "WT/ACC/COM/24"
+      ],
+      "date_iso": null,
+      "raw_row": "20/02/2018 | WT/ACC/COM/24"
+    },
+    {
+      "row_index": 28,
+      "cells": [
+        "23/06/2020",
+        "WT/ACC/COM/27"
+      ],
+      "date_iso": null,
+      "raw_row": "23/06/2020 | WT/ACC/COM/27"
+    },
+    {
+      "row_index": 29,
+      "cells": [
+        "21/06/2021",
+        "WT/ACC/COM/30"
+      ],
+      "date_iso": null,
+      "raw_row": "21/06/2021 | WT/ACC/COM/30"
+    },
+    {
+      "row_index": 30,
+      "cells": [
+        "24/03/2022",
+        "WT/ACC/COM/31"
+      ],
+      "date_iso": null,
+      "raw_row": "24/03/2022 | WT/ACC/COM/31"
+    },
+    {
+      "row_index": 31,
+      "cells": [
+        "05/05/2022",
+        "WT/ACC/COM/34"
+      ],
+      "date_iso": null,
+      "raw_row": "05/05/2022 | WT/ACC/COM/34"
+    },
+    {
+      "row_index": 32,
+      "cells": [
+        "14/10/2022",
+        "WT/ACC/COM/38"
+      ],
+      "date_iso": null,
+      "raw_row": "14/10/2022 | WT/ACC/COM/38"
+    },
+    {
+      "row_index": 33,
+      "cells": [
+        "06/09/2023",
+        "WT/ACC/COM/42"
+      ],
+      "date_iso": null,
+      "raw_row": "06/09/2023 | WT/ACC/COM/42"
+    },
+    {
+      "row_index": 34,
+      "cells": [
+        "06/12/2023",
+        "WT/ACC/COM/48"
+      ],
+      "date_iso": null,
+      "raw_row": "06/12/2023 | WT/ACC/COM/48"
+    },
+    {
+      "row_index": 35,
+      "cells": [
+        "06/12/2023",
+        "WT/ACC/COM/49"
+      ],
+      "date_iso": null,
+      "raw_row": "06/12/2023 | WT/ACC/COM/49"
+    },
+    {
+      "row_index": 36,
+      "cells": [
+        "Elements of a Draft Report of the Working Party",
+        "01/09/2017",
+        "WT/ACC/SPEC/COM/4"
+      ],
+      "date_iso": null,
+      "raw_row": "Elements of a Draft Report of the Working Party | 01/09/2017 | WT/ACC/SPEC/COM/4"
+    },
+    {
+      "row_index": 37,
+      "cells": [
+        "Draft Report of the Working Party",
+        "22/02/2018",
+        "WT/ACC/SPEC/COM/5 (+ revisions )"
+      ],
+      "date_iso": null,
+      "raw_row": "Draft Report of the Working Party | 22/02/2018 | WT/ACC/SPEC/COM/5 (+ revisions )"
+    },
+    {
+      "row_index": 38,
+      "cells": [
+        "Agriculture ( WT/ACC/22/Add.1 ), including Questions and Replies",
+        "07/10/2016",
+        "WT/ACC/SPEC/COM/3 (+ revisions )"
+      ],
+      "date_iso": null,
+      "raw_row": "Agriculture ( WT/ACC/22/Add.1 ), including Questions and Replies | 07/10/2016 | WT/ACC/SPEC/COM/3 (+ revisions )"
+    },
+    {
+      "row_index": 39,
+      "cells": [
+        "SPS Checklist ( WT/ACC/22/Add.2 )",
+        "07/10/2016",
+        "WT/ACC/COM/11"
+      ],
+      "date_iso": null,
+      "raw_row": "SPS Checklist ( WT/ACC/22/Add.2 ) | 07/10/2016 | WT/ACC/COM/11"
+    },
+    {
+      "row_index": 40,
+      "cells": [
+        "TBT Checklist ( WT/ACC/22/Add.2 )",
+        "07/10/2016",
+        "WT/ACC/COM/7"
+      ],
+      "date_iso": null,
+      "raw_row": "TBT Checklist ( WT/ACC/22/Add.2 ) | 07/10/2016 | WT/ACC/COM/7"
+    },
+    {
+      "row_index": 41,
+      "cells": [
+        "TRIPS Questionnaire ( WT/ACC/22/Add.2 )",
+        "07/10/2016",
+        "WT/ACC/COM/8 (+ revisions )"
+      ],
+      "date_iso": null,
+      "raw_row": "TRIPS Questionnaire ( WT/ACC/22/Add.2 ) | 07/10/2016 | WT/ACC/COM/8 (+ revisions )"
+    },
+    {
+      "row_index": 42,
+      "cells": [
+        "Import Licensing Procedures Questionnaire ( WT/ACC/22 + revisions )",
+        "07/10/2016",
+        "WT/ACC/COM/5 (+ revisions )"
+      ],
+      "date_iso": null,
+      "raw_row": "Import Licensing Procedures Questionnaire ( WT/ACC/22 + revisions ) | 07/10/2016 | WT/ACC/COM/5 (+ revisions )"
+    },
+    {
+      "row_index": 43,
+      "cells": [
+        "Customs Valuation Checklist ( WT/ACC/22 + revisions )",
+        "07/10/2016",
+        "WT/ACC/COM/6"
+      ],
+      "date_iso": null,
+      "raw_row": "Customs Valuation Checklist ( WT/ACC/22 + revisions ) | 07/10/2016 | WT/ACC/COM/6"
+    },
+    {
+      "row_index": 44,
+      "cells": [
+        "State-Trading Questionnaire ( WT/ACC/22 + revisions )",
+        "07/10/2016",
+        "WT/ACC/COM/10 (+ revisions )"
+      ],
+      "date_iso": null,
+      "raw_row": "State-Trading Questionnaire ( WT/ACC/22 + revisions ) | 07/10/2016 | WT/ACC/COM/10 (+ revisions )"
+    },
+    {
+      "row_index": 45,
+      "cells": [
+        "Draft Subsidies Notification ( WT/ACC/22/Add.2 )",
+        "",
+        ""
+      ],
+      "date_iso": null,
+      "raw_row": "Draft Subsidies Notification ( WT/ACC/22/Add.2 ) |  | "
+    },
+    {
+      "row_index": 46,
+      "cells": [
+        "Comprehensive Legislative Action Plan (LAP)",
+        "07/10/2016",
+        "WT/ACC/COM/9 (+ revisions )"
+      ],
+      "date_iso": null,
+      "raw_row": "Comprehensive Legislative Action Plan (LAP) | 07/10/2016 | WT/ACC/COM/9 (+ revisions )"
+    },
+    {
+      "row_index": 47,
+      "cells": [
+        "Rule-specific Action Plans",
+        "15/09/2017",
+        "WT/ACC/COM/23 (+ revisions )"
+      ],
+      "date_iso": null,
+      "raw_row": "Rule-specific Action Plans | 15/09/2017 | WT/ACC/COM/23 (+ revisions )"
+    },
+    {
+      "row_index": 48,
+      "cells": [
+        "Legislation and implementing regulations",
+        "Click for details Hide details",
+        "Legislation notice",
+        "Notified legislation"
+      ],
+      "date_iso": null,
+      "raw_row": "Legislation and implementing regulations | Click for details Hide details | Legislation notice | Notified legislation"
+    },
+    {
+      "row_index": 49,
+      "cells": [
+        "",
+        "01/11/2013",
+        "WT/ACC/COM/4",
+        "Customs Code (Ordinance No. 92-008/PR of 7 September 1992) Customs Code, updated 2002"
+      ],
+      "date_iso": "1992-09-07",
+      "raw_row": " | 01/11/2013 | WT/ACC/COM/4 | Customs Code (Ordinance No. 92-008/PR of 7 September 1992) Customs Code, updated 2002"
+    },
+    {
+      "row_index": 50,
+      "cells": [
+        "",
+        "07/10/2016",
+        "WT/ACC/COM/12",
+        "Law on the Investment Code; Decree No. 08-063/PR on the Establishment of a National Investment Promotion Agency, dated 5 June 2008; Decree No. 12-094/PR promulgating Law No. 11-024-AU of 29 December 2011, Tourism; Order No. 13-002 containing the statutes of the National Tourism Office; Law on Economic Citizenship in the Union of the Comoros; Law No. 13-/AU on Competition in the Union of the Comoros; Compendium of texts relating to the banking sector; Decree No. 15-240/PR promulgating Law No. 15-012/AU of 28 December 2015 containing the Finance Law for the financial year 2016; Uniform Act on Arbitration under the OHADA Treaty; Order No. 04-005/VP on the Creation of the National Development and Trade Policy Forum (FNDPC) responsible for the negotiation of EPAs; Uniform Act relating to the Commercial Companies and Economic Interest Groups, adopted on 17 April 1997 and published in Official Journal OHADA No. 2 of 1 October 1997; Rules of Mediation of the Court of Arbitration of the Comoros (CACOM); Decree No. 11-151/PR promulgating Law No. 11-007bis/AU of 3 May 2011 on the General Tax Code; Ordinance on the Customs Code No. 92-008/PR of 7 September 1992; COMESA Rules of Origin; Government Procurement Code dated 4 February 2012; Act of the Bangui Agreement Establishing the African Intellectual Property Organization (OAPI); dated 14 December 2015; Decree No. 10-173/PR on the Establishment, Powers, Organization and Operation of the Comorian Intellectual Property Office (OCPI), dated 26 November 2010; Law No. 86-017 on the Urban Planning and Habitat Code; Trade Agreement between the Comorian State and the Democratic Republic of Madagascar; Cooperation Framework Agreement between the Government of the United Republic of Tanzania and the Government of the Union of the Comoros; Decree No. 99-087/CE on the creation, mandate and organization of the consumer product standardization and quality service, dated 22 July 1999; Decree No. 08-064/PR laying down the procedure for the granting of benefits under the Investment Code, dated 5 June 2008; Law of 11 March 1957 on literary and artistic property, made applicable in the Comoros by order of 8 April 1957; Order No. 09-013/VP-MAPEEIA/CAB creating the National Codex Alimentarius Committee; Law No. 95-009 of 20 June 1995 on the creation, organization and operation of the National Institute for Research in Agriculture, Fisheries and the Environment (INRAPE); Decree No. 13-007/PR promulgating Law No. 12-016/AU of 20 December 2012 on the Metrology Law; Decree No. 06-220/PR promulgating Organic Law No. 06-10/AU of 2 December 2006 on plant protection in the Comoros; Decree No. 87-018/PR regulating animal health protection in the Federal Islamic Republic of the Comoros; Cooperation agreement in the fields of trade between the Government of the State of Kuwait and the Government of the Union of the Comoros; and Technical cooperation protocol between the Union of the Comoros and the Government of the Republic of Turkey."
+      ],
+      "date_iso": "2008-06-05",
+      "raw_row": " | 07/10/2016 | WT/ACC/COM/12 | Law on the Investment Code; Decree No. 08-063/PR on the Establishment of a National Investment Promotion Agency, dated 5 June 2008; Decree No. 12-094/PR promulgating Law No. 11-024-AU of 29 December 2011, Tourism; Order No. 13-002 containing the statutes of the National Tourism Office; Law on Economic Citizenship in the Union of the Comoros; Law No. 13-/AU on Competition in the Union of the Comoros; Compendium of texts relating to the banking sector; Decree No. 15-240/PR promulgating Law No. 15-012/AU of 28 December 2015 containing the Finance Law for the financial year 2016; Uniform Act on Arbitration under the OHADA Treaty; Order No. 04-005/VP on the Creation of the National Development and Trade Policy Forum (FNDPC) responsible for the negotiation of EPAs; Uniform Act relating to the Commercial Companies and Economic Interest Groups, adopted on 17 April 1997 and published in Official Journal OHADA No. 2 of 1 October 1997; Rules of Mediation of the Court of Arbitration of the Comoros (CACOM); Decree No. 11-151/PR promulgating Law No. 11-007bis/AU of 3 May 2011 on the General Tax Code; Ordinance on the Customs Code No. 92-008/PR of 7 September 1992; COMESA Rules of Origin; Government Procurement Code dated 4 February 2012; Act of the Bangui Agreement Establishing the African Intellectual Property Organization (OAPI); dated 14 December 2015; Decree No. 10-173/PR on the Establishment, Powers, Organization and Operation of the Comorian Intellectual Property Office (OCPI), dated 26 November 2010; Law No. 86-017 on the Urban Planning and Habitat Code; Trade Agreement between the Comorian State and the Democratic Republic of Madagascar; Cooperation Framework Agreement between the Government of the United Republic of Tanzania and the Government of the Union of the Comoros; Decree No. 99-087/CE on the creation, mandate and organization of the consumer product standardization and quality service, dated 22 July 1999; Decree No. 08-064/PR laying down the procedure for the granting of benefits under the Investment Code, dated 5 June 2008; Law of 11 March 1957 on literary and artistic property, made applicable in the Comoros by order of 8 April 1957; Order No. 09-013/VP-MAPEEIA/CAB creating the National Codex Alimentarius Committee; Law No. 95-009 of 20 June 1995 on the creation, organization and operation of the National Institute for Research in Agriculture, Fisheries and the Environment (INRAPE); Decree No. 13-007/PR promulgating Law No. 12-016/AU of 20 December 2012 on the Metrology Law; Decree No. 06-220/PR promulgating Organic Law No. 06-10/AU of 2 December 2006 on plant protection in the Comoros; Decree No. 87-018/PR regulating animal health protection in the Federal Islamic Republic of the Comoros; Cooperation agreement in the fields of trade between the Government of the State of Kuwait and the Government of the Union of the Comoros; and Technical cooperation protocol between the Union of the Comoros and the Government of the Republic of Turkey."
+    },
+    {
+      "row_index": 51,
+      "cells": [
+        "",
+        "20/02/2017",
+        "WT/ACC/COM/16",
+        "General Agreement for Economic, Technical and Commercial Cooperation among Member States of the Organization of the Islamic Conference Treaty Establishing the Common Market for Eastern and Southern Africa (COMESA) Customs Code of the Union of the Comoros, 2015 Compendium of texts on the exercise of banking and financial activities, Central Bank of the Comoros, dated 10 December 2015 Order No. 09-013/VP establishing the National Codex Alimentarius Committee Law No. 95-009/AF on the creation, organization and operation of the National Institute for Research in Agriculture, Fisheries and the Environment (INRAPE) Decree No. 13-007/PR implementing Law No. 12-16/AU of 20 December 2012 on metrology Decree No. 06-220/PR implementing Organic Law No. 06-010/AU of 2 December 2006 establishing plant protection in the Comoros Decree No. 87-018/PR regulating animal health protection in the Federal Islamic Republic of the Comoros Decree No. 10/173/PR of 26 November 2010 on the establishment, powers, organization and operation of the Comorian Intellectual Property Office Decree No. 09-065/PR of 23 May 2009 on the creation, organization, and operation of the National Information and Communications Technologies Regulatory Authority Law No. 12-018/AU of 25 December 2012 on food legislation Law No. 06 010/AU of 2 December 2006 establishing the finance law of the Union of the Comoros for 2006 Partnership Agreement in the fisheries sector between the European Community and the Union of the Comoros of 24 November 2004"
+      ],
+      "date_iso": "2015-12-10",
+      "raw_row": " | 20/02/2017 | WT/ACC/COM/16 | General Agreement for Economic, Technical and Commercial Cooperation among Member States of the Organization of the Islamic Conference Treaty Establishing the Common Market for Eastern and Southern Africa (COMESA) Customs Code of the Union of the Comoros, 2015 Compendium of texts on the exercise of banking and financial activities, Central Bank of the Comoros, dated 10 December 2015 Order No. 09-013/VP establishing the National Codex Alimentarius Committee Law No. 95-009/AF on the creation, organization and operation of the National Institute for Research in Agriculture, Fisheries and the Environment (INRAPE) Decree No. 13-007/PR implementing Law No. 12-16/AU of 20 December 2012 on metrology Decree No. 06-220/PR implementing Organic Law No. 06-010/AU of 2 December 2006 establishing plant protection in the Comoros Decree No. 87-018/PR regulating animal health protection in the Federal Islamic Republic of the Comoros Decree No. 10/173/PR of 26 November 2010 on the establishment, powers, organization and operation of the Comorian Intellectual Property Office Decree No. 09-065/PR of 23 May 2009 on the creation, organization, and operation of the National Information and Communications Technologies Regulatory Authority Law No. 12-018/AU of 25 December 2012 on food legislation Law No. 06 010/AU of 2 December 2006 establishing the finance law of the Union of the Comoros for 2006 Partnership Agreement in the fisheries sector between the European Community and the Union of the Comoros of 24 November 2004"
+    },
+    {
+      "row_index": 52,
+      "cells": [
+        "",
+        "26/04/2017",
+        "WT/ACC/COM/16/Add.1",
+        "Decree No. 10/173/PR of 26 November 2010 on the establishment, powers, organization and operation of the Comorian Intellectual Property Office Decree No. 09-065/PR of 23 May 2009 on the creation, organization, and operation of the National Information and Communications Technologies Regulatory Authority Law No. 12-018/AU of 25 December 2012 on food legislation Law No. 06 010/AU of 2 December 2006 establishing the finance law of the Union of the Comoros for 2006"
+      ],
+      "date_iso": "2010-11-26",
+      "raw_row": " | 26/04/2017 | WT/ACC/COM/16/Add.1 | Decree No. 10/173/PR of 26 November 2010 on the establishment, powers, organization and operation of the Comorian Intellectual Property Office Decree No. 09-065/PR of 23 May 2009 on the creation, organization, and operation of the National Information and Communications Technologies Regulatory Authority Law No. 12-018/AU of 25 December 2012 on food legislation Law No. 06 010/AU of 2 December 2006 establishing the finance law of the Union of the Comoros for 2006"
+    },
+    {
+      "row_index": 53,
+      "cells": [
+        "",
+        "16/05/2017",
+        "WT/ACC/COM/18",
+        "Law No. 12-016/AU of 20 December 2012 on metrology Decree No. 15-052/PR of 15 April 2015 on ascertaining violations of the sanitary regulations and administrative measures taken in respect of the sale and safety of fishery products Preliminary draft decree on ascertaining violations of the sanitary regulations and administrative measures taken in respect of the sale and safety of fishery products, dated 6 July 2015 Decree No. 15-050/PR of 15 April 2015, implementing Law No. 07-011/AU of 29 August 2007 on the Fisheries and Aquaculture Code of the Union of the Comoros Draft decree on the revision of Decree No. 15-050/PR of 15 April 2015 implementing Law No. 07-011/AU of 29 August 2007 on the Fisheries and Aquaculture Code of the Union of the Comoros, dated 5 March 2017 Decree No. 99-087/CE of 22 July 1999 on the creation, mandate and organization of the consumer products standardization and quality service Order No. 17-/VP-MEPEIATISPAF/CAB of 10 May 2017 on the establishment of a trade information system and a trade enquiry point within the Foreign Trade Directorate Draft law revising Law No. 07-010/AU of 31 August 2007 on the Investment Code, dated 1 May 2016 (explanatory note in Annex) Draft law on trade defence measures against unlawful business practices Draft law on the management of pesticides in the Comoros Draft law on phytosanitary protection in the Comoros Draft law on the National System of Protected Areas, dated 23 March 2017 Draft decree establishing the composition and operating procedures of the National Competition Commission Draft decree creating the National Codex Alimentarius Committee (CNCA) Draft order on procedures for the payment of annual small-scale fishing licence fees, dated 4 April 2017 Preliminary draft decree establishing the National Fishery Product Quality Control and Certification Office (ONCQCPH), dated 31 March 2015 Preliminary draft order establishing the rules of hygiene applicable to fishery products for export to the European Union, dated 13 March 2015 Preliminary draft order on official controls on fishery products for export to the European Union, dated 13 March 2015 Preliminary draft order on the applicable microbiological criteria, dated 13 March 2015 Preliminary draft order on the sampling methods to be used for the analysis of certain contaminants in fishery products, dated 13 March 2015 Preliminary draft order on the quality of water for human consumption, dated 13 March 2015 Preliminary draft order on maximum authorized limits for certain residues and contaminants in fishery products, dated 13 March 2015"
+      ],
+      "date_iso": "2012-12-20",
+      "raw_row": " | 16/05/2017 | WT/ACC/COM/18 | Law No. 12-016/AU of 20 December 2012 on metrology Decree No. 15-052/PR of 15 April 2015 on ascertaining violations of the sanitary regulations and administrative measures taken in respect of the sale and safety of fishery products Preliminary draft decree on ascertaining violations of the sanitary regulations and administrative measures taken in respect of the sale and safety of fishery products, dated 6 July 2015 Decree No. 15-050/PR of 15 April 2015, implementing Law No. 07-011/AU of 29 August 2007 on the Fisheries and Aquaculture Code of the Union of the Comoros Draft decree on the revision of Decree No. 15-050/PR of 15 April 2015 implementing Law No. 07-011/AU of 29 August 2007 on the Fisheries and Aquaculture Code of the Union of the Comoros, dated 5 March 2017 Decree No. 99-087/CE of 22 July 1999 on the creation, mandate and organization of the consumer products standardization and quality service Order No. 17-/VP-MEPEIATISPAF/CAB of 10 May 2017 on the establishment of a trade information system and a trade enquiry point within the Foreign Trade Directorate Draft law revising Law No. 07-010/AU of 31 August 2007 on the Investment Code, dated 1 May 2016 (explanatory note in Annex) Draft law on trade defence measures against unlawful business practices Draft law on the management of pesticides in the Comoros Draft law on phytosanitary protection in the Comoros Draft law on the National System of Protected Areas, dated 23 March 2017 Draft decree establishing the composition and operating procedures of the National Competition Commission Draft decree creating the National Codex Alimentarius Committee (CNCA) Draft order on procedures for the payment of annual small-scale fishing licence fees, dated 4 April 2017 Preliminary draft decree establishing the National Fishery Product Quality Control and Certification Office (ONCQCPH), dated 31 March 2015 Preliminary draft order establishing the rules of hygiene applicable to fishery products for export to the European Union, dated 13 March 2015 Preliminary draft order on official controls on fishery products for export to the European Union, dated 13 March 2015 Preliminary draft order on the applicable microbiological criteria, dated 13 March 2015 Preliminary draft order on the sampling methods to be used for the analysis of certain contaminants in fishery products, dated 13 March 2015 Preliminary draft order on the quality of water for human consumption, dated 13 March 2015 Preliminary draft order on maximum authorized limits for certain residues and contaminants in fishery products, dated 13 March 2015"
+    },
+    {
+      "row_index": 54,
+      "cells": [
+        "",
+        "28/08/2017",
+        "WT/ACC/COM/19",
+        "Law No. 17-007/AU of 19 June 2017 on the establishment, organization and functioning of commercial courts in the Union of the Comoros Revised Uniform Act on Commercial Companies and Economic Interest Groups of the Organization for the Harmonization of Business Law in Africa (OHADA), 2014 Rules of Arbitration of the Court of Arbitration of the Comoros (CACOM) Rules of Mediation of the Court of Arbitration of the Comoros (CACOM) Decree No. 13-087/PR of 2 August 2013 promulgating Law No. 13-005/AU on the Regulations governing the General Tax and Property Administration (AGID) Decree No. 16-275/PR of 31 December 2016 promulgating Law No.16-003/AU of 29 December 2016 containing the Finance Law for financial year 2017 Decree No. 12-210/PR of 2 December 2012 establishing the National Standards Council (CNN) Order No. 14-028/MPEEIA/CAB appointing the members of the National Standards Council Decision No. 12-155/CFBECIPPIPE/CAB of 25 August 2012 establishing the list of staple products subject to approval and price control"
+      ],
+      "date_iso": "2017-06-19",
+      "raw_row": " | 28/08/2017 | WT/ACC/COM/19 | Law No. 17-007/AU of 19 June 2017 on the establishment, organization and functioning of commercial courts in the Union of the Comoros Revised Uniform Act on Commercial Companies and Economic Interest Groups of the Organization for the Harmonization of Business Law in Africa (OHADA), 2014 Rules of Arbitration of the Court of Arbitration of the Comoros (CACOM) Rules of Mediation of the Court of Arbitration of the Comoros (CACOM) Decree No. 13-087/PR of 2 August 2013 promulgating Law No. 13-005/AU on the Regulations governing the General Tax and Property Administration (AGID) Decree No. 16-275/PR of 31 December 2016 promulgating Law No.16-003/AU of 29 December 2016 containing the Finance Law for financial year 2017 Decree No. 12-210/PR of 2 December 2012 establishing the National Standards Council (CNN) Order No. 14-028/MPEEIA/CAB appointing the members of the National Standards Council Decision No. 12-155/CFBECIPPIPE/CAB of 25 August 2012 establishing the list of staple products subject to approval and price control"
+    },
+    {
+      "row_index": 55,
+      "cells": [
+        "",
+        "28/08/2017",
+        "WT/ACC/COM/20",
+        "Treaty establishing the Common Market for Eastern and Southern Africa (COMESA) Treaty establishing the East African Community (EAC)"
+      ],
+      "date_iso": null,
+      "raw_row": " | 28/08/2017 | WT/ACC/COM/20 | Treaty establishing the Common Market for Eastern and Southern Africa (COMESA) Treaty establishing the East African Community (EAC)"
+    },
+    {
+      "row_index": 56,
+      "cells": [
+        "",
+        "22/02/2018",
+        "WT/ACC/COM/25",
+        "Law No. 17-011/AU prohibiting the production, import, marketing and distribution of non-biodegradable plastic bags and wrapping Decree No. 17-080/PR of 10 July 2017 on the organization and working arrangements of the National Competition Commission Decree No. 17-129/PR of 30 December 2017 promulgating Law No. 17-018/AU of 25 December 2017 authorizing the President of the Union of the Comoros to ratify the Bangui Agreement Relating to the Creation of an African Intellectual Property Organization, Act of 14 December 2015 Notes of Ratification No. 18-002/PR of 3 January 2018 of the Bangui Agreement Relating to the Creation of an African Intellectual Property Organization, Act of 14 December 2015 Draft Law on copyright and neighbouring rights within the Union of the Comoros"
+      ],
+      "date_iso": "2017-07-10",
+      "raw_row": " | 22/02/2018 | WT/ACC/COM/25 | Law No. 17-011/AU prohibiting the production, import, marketing and distribution of non-biodegradable plastic bags and wrapping Decree No. 17-080/PR of 10 July 2017 on the organization and working arrangements of the National Competition Commission Decree No. 17-129/PR of 30 December 2017 promulgating Law No. 17-018/AU of 25 December 2017 authorizing the President of the Union of the Comoros to ratify the Bangui Agreement Relating to the Creation of an African Intellectual Property Organization, Act of 14 December 2015 Notes of Ratification No. 18-002/PR of 3 January 2018 of the Bangui Agreement Relating to the Creation of an African Intellectual Property Organization, Act of 14 December 2015 Draft Law on copyright and neighbouring rights within the Union of the Comoros"
+    },
+    {
+      "row_index": 57,
+      "cells": [
+        "",
+        "20/04/2020",
+        "WT/ACC/COM/26",
+        "Decree No. 17-011/PR of 24 January 2017 on the National Drug and Medical Evacuation Agency Order No. 18-016/VP-MEEIATISPAF/CAB of 16 March 2018 designating a WTO TBT national enquiry point Order No. 19-001/MEIEIETAPPG/CAB of 6 January 2020 on the structure of the WTO National Committee on Technical Barriers to Trade Draft law on the Investment Code Draft law governing foreign trade in the Union of the Comoros Explanatory text: draft orders on the implementation of certain provisions of the new Customs Code of the Union of the Comoros Draft orders on the implementation of certain provisions of Law No. 15-016/AU of 28 December 2015 establishing the Customs Code of the Union of the Comoros Draft order laying down conditions for exercising the right to settlement Draft order establishing the procedure for authorizing the handling of goods placed in customs warehouses Draft order establishing shorter or extended time frames for filing detailed declarations Draft order establishing implementing provisions on customs debt Draft order establishing time frames and conditions for unloading and transhipment operations involving ships and aircraft Draft order establishing rules for implementing the warehouse, clearance area and container terminal regime Draft order establishing rules for implementing the ordinary law customs transit procedure and related transit bond provisions Draft order establishing procedures for the Comorianization of ships Draft order on the destination of abandoned, seized or confiscated goods and goods destroyed upon request Draft order establishing the concession procedure and operating conditions for customs warehouses (public or private) Draft order establishing the concession procedure and operating conditions for special warehouses used to store petroleum products Draft order laying down conditions for the application of Customs Code Article 155 on relief consignments Draft order laying down conditions for sampling in the context of the right to access premises used for professional purposes Draft order laying down conditions for filing customs declarations electronically Draft order laying down conditions for the use and functioning of simplified clearance procedures Draft order on the temporary admission procedure Draft order on public auctions Draft order on customs value determination Service note of 13 March 2018 on the discontinuation of the use of ASYCUDA++"
+      ],
+      "date_iso": "2017-01-24",
+      "raw_row": " | 20/04/2020 | WT/ACC/COM/26 | Decree No. 17-011/PR of 24 January 2017 on the National Drug and Medical Evacuation Agency Order No. 18-016/VP-MEEIATISPAF/CAB of 16 March 2018 designating a WTO TBT national enquiry point Order No. 19-001/MEIEIETAPPG/CAB of 6 January 2020 on the structure of the WTO National Committee on Technical Barriers to Trade Draft law on the Investment Code Draft law governing foreign trade in the Union of the Comoros Explanatory text: draft orders on the implementation of certain provisions of the new Customs Code of the Union of the Comoros Draft orders on the implementation of certain provisions of Law No. 15-016/AU of 28 December 2015 establishing the Customs Code of the Union of the Comoros Draft order laying down conditions for exercising the right to settlement Draft order establishing the procedure for authorizing the handling of goods placed in customs warehouses Draft order establishing shorter or extended time frames for filing detailed declarations Draft order establishing implementing provisions on customs debt Draft order establishing time frames and conditions for unloading and transhipment operations involving ships and aircraft Draft order establishing rules for implementing the warehouse, clearance area and container terminal regime Draft order establishing rules for implementing the ordinary law customs transit procedure and related transit bond provisions Draft order establishing procedures for the Comorianization of ships Draft order on the destination of abandoned, seized or confiscated goods and goods destroyed upon request Draft order establishing the concession procedure and operating conditions for customs warehouses (public or private) Draft order establishing the concession procedure and operating conditions for special warehouses used to store petroleum products Draft order laying down conditions for the application of Customs Code Article 155 on relief consignments Draft order laying down conditions for sampling in the context of the right to access premises used for professional purposes Draft order laying down conditions for filing customs declarations electronically Draft order laying down conditions for the use and functioning of simplified clearance procedures Draft order on the temporary admission procedure Draft order on public auctions Draft order on customs value determination Service note of 13 March 2018 on the discontinuation of the use of ASYCUDA++"
+    },
+    {
+      "row_index": 58,
+      "cells": [
+        "",
+        "17/06/2021",
+        "WT/ACC/COM/28",
+        "Law No. 17-004/AU of 10 June 2017 on plant protection in the Comoros Law No. 17-005/AU of 10 June 2017 on food legislation in the Union of the Comoros Decree No. 11-147/PR of 21 July 2011 enacting Law No. 11-005/AU of 7 April 2011 on decentralization within the Union of the Comoros Decree No. 20-093/PR of 2 July 2020 enacting Law No. 20-004/AU of 23 June 2020 on copyright and neighbouring rights in the Union of the Comoros Decree No. 20-164/PR of 28 December 2020 enacting Law No. 20-020/AU of 12 December 2020 on the organization of the judiciary in the Union of the Comoros Decree No. 21-006/PR of 30 January 2021 enacting Law No. 20-035/AU of 28 December 2020 on the Investment Code Order No. 19-032/MFBSB/CAB of 8 October 2019 laying down the conditions for the application of Customs Code Article 155 on relief consignments Order No. 19-033/MFBSB/CAB of 8 October 2019 establishing time frames and conditions for unloading and transhipment operations involving ships and aircraft Order No. 19-034/MFBSB/CAB of 8 October 2019 establishing the concession procedure and operating conditions for special warehouses used to store petroleum products Order No. 19-035/MFBSB/CAB of 8 October 2019 establishing rules for implementing the ordinary law customs transit procedure and related transit bond provisions Order No. 19-036/MFBSB/CAB of 8 October 2019 on public auction Order No. 19-037/MFBSB/CAB of 8 October 2019 establishing shorter or extended time frames for filing detailed declarations Order No. 19-038/MFBSB/CAB of 8 October 2019 establishing the concession procedure and operating conditions for customs warehouses (public or private) Order No. 19-039/MFBSB/CAB of 8 October 2019 laying down conditions for the use and functioning of simplified clearance procedures Order No. 19-040/MFBSB/CAB of 8 October 2019 on the temporary admission procedure Order No. 19-041/MFB/CAB of 8 October 2019 establishing rules for implementing the warehouse, clearance area and container terminal regime Order No. 19-043/MFBSB/CAB of 8 October 2019 laying down conditions for filing customs declarations electronically Order No. 19-044/MFBSB/CAB of 8 October 2019 on the destination of abandoned, seized or confiscated goods and goods destroyed upon request Order No. 19-046/MFBSB/CAB of 8 October 2019 establishing the procedure for authorizing the handling of goods placed in customs warehouses Order No. 19-047/MFBSB/CAB of 8 October 2019 laying down conditions for exercising the right to settlement Order No. 19-048/MFBSB/CAB of 8 October 2019 laying down conditions for sampling in the context of the right to access premises used for professional purposes Order No. 19-049/MFBSB/CAB of 8 October 2019 on customs value determination Notes of ratification No. 20-534/PR of 8 December 2020 of the Performances and Phonograms Treaty (WPPT), known as the Internet Treaty Notes of ratification No. 20-536/PR of 8 December 2020 of the Marrakesh Treaty to Facilitate Access to Published Works for Persons Who Are Blind, Visually Impaired, or Otherwise Print Disabled Notes of ratification No. 20-538/PR of 8 December 2020 of the Beijing Treaty on Audiovisual Performances"
+      ],
+      "date_iso": "2017-06-10",
+      "raw_row": " | 17/06/2021 | WT/ACC/COM/28 | Law No. 17-004/AU of 10 June 2017 on plant protection in the Comoros Law No. 17-005/AU of 10 June 2017 on food legislation in the Union of the Comoros Decree No. 11-147/PR of 21 July 2011 enacting Law No. 11-005/AU of 7 April 2011 on decentralization within the Union of the Comoros Decree No. 20-093/PR of 2 July 2020 enacting Law No. 20-004/AU of 23 June 2020 on copyright and neighbouring rights in the Union of the Comoros Decree No. 20-164/PR of 28 December 2020 enacting Law No. 20-020/AU of 12 December 2020 on the organization of the judiciary in the Union of the Comoros Decree No. 21-006/PR of 30 January 2021 enacting Law No. 20-035/AU of 28 December 2020 on the Investment Code Order No. 19-032/MFBSB/CAB of 8 October 2019 laying down the conditions for the application of Customs Code Article 155 on relief consignments Order No. 19-033/MFBSB/CAB of 8 October 2019 establishing time frames and conditions for unloading and transhipment operations involving ships and aircraft Order No. 19-034/MFBSB/CAB of 8 October 2019 establishing the concession procedure and operating conditions for special warehouses used to store petroleum products Order No. 19-035/MFBSB/CAB of 8 October 2019 establishing rules for implementing the ordinary law customs transit procedure and related transit bond provisions Order No. 19-036/MFBSB/CAB of 8 October 2019 on public auction Order No. 19-037/MFBSB/CAB of 8 October 2019 establishing shorter or extended time frames for filing detailed declarations Order No. 19-038/MFBSB/CAB of 8 October 2019 establishing the concession procedure and operating conditions for customs warehouses (public or private) Order No. 19-039/MFBSB/CAB of 8 October 2019 laying down conditions for the use and functioning of simplified clearance procedures Order No. 19-040/MFBSB/CAB of 8 October 2019 on the temporary admission procedure Order No. 19-041/MFB/CAB of 8 October 2019 establishing rules for implementing the warehouse, clearance area and container terminal regime Order No. 19-043/MFBSB/CAB of 8 October 2019 laying down conditions for filing customs declarations electronically Order No. 19-044/MFBSB/CAB of 8 October 2019 on the destination of abandoned, seized or confiscated goods and goods destroyed upon request Order No. 19-046/MFBSB/CAB of 8 October 2019 establishing the procedure for authorizing the handling of goods placed in customs warehouses Order No. 19-047/MFBSB/CAB of 8 October 2019 laying down conditions for exercising the right to settlement Order No. 19-048/MFBSB/CAB of 8 October 2019 laying down conditions for sampling in the context of the right to access premises used for professional purposes Order No. 19-049/MFBSB/CAB of 8 October 2019 on customs value determination Notes of ratification No. 20-534/PR of 8 December 2020 of the Performances and Phonograms Treaty (WPPT), known as the Internet Treaty Notes of ratification No. 20-536/PR of 8 December 2020 of the Marrakesh Treaty to Facilitate Access to Published Works for Persons Who Are Blind, Visually Impaired, or Otherwise Print Disabled Notes of ratification No. 20-538/PR of 8 December 2020 of the Beijing Treaty on Audiovisual Performances"
+    },
+    {
+      "row_index": 59,
+      "cells": [
+        "",
+        "24/03/2022",
+        "WT/ACC/COM/32",
+        "Order No. N21-113/MAPETA/CAB of 26 November 2021 repealing the order prohibiting imports of Zea Mays corn Order No. 21-060/MFBSB/CAB of 29 November 2021 establishing the timetable for dismantling certain fiscal and parafiscal taxes at the customs cordon Circular Letter No. 007/2009/COB on foreign exchange transactions (purchases and sales) in EUR and USD Service Note No. 20-011/MEIEIETAPPG/SG of 5 March 2021 on the suppression of professional cards Rules of Procedure of the National Competition Commission"
+      ],
+      "date_iso": "2021-11-26",
+      "raw_row": " | 24/03/2022 | WT/ACC/COM/32 | Order No. N21-113/MAPETA/CAB of 26 November 2021 repealing the order prohibiting imports of Zea Mays corn Order No. 21-060/MFBSB/CAB of 29 November 2021 establishing the timetable for dismantling certain fiscal and parafiscal taxes at the customs cordon Circular Letter No. 007/2009/COB on foreign exchange transactions (purchases and sales) in EUR and USD Service Note No. 20-011/MEIEIETAPPG/SG of 5 March 2021 on the suppression of professional cards Rules of Procedure of the National Competition Commission"
+    },
+    {
+      "row_index": 60,
+      "cells": [
+        "",
+        "14/09/2022",
+        "WT/ACC/COM/36",
+        "Draft Law supplementing and amending certain provisions of the Customs Code regarding the customs valuation of goods"
+      ],
+      "date_iso": null,
+      "raw_row": " | 14/09/2022 | WT/ACC/COM/36 | Draft Law supplementing and amending certain provisions of the Customs Code regarding the customs valuation of goods"
+    },
+    {
+      "row_index": 61,
+      "cells": [
+        "",
+        "13/10/2022",
+        "WT/ACC/COM/37",
+        "Draft decree No. 22 -/PR on procedures for technical import and export controls, and the bodies authorized to carry out such controls Draft decree No. 22 -/MEIIE/CAB establishing an Anti-dumping and Subsidies Committee Draft decree No. 22 -/MEIIE/CAB on procedures, conditions and implementation methods for anti-dumping and countervailing measures Draft decree No. 22 -/MEIEIE/CAB on conditions for entry in the registers of importers and exporters Draft decree No. 22 -/MEIEIE/CAB on import and export declarations Draft decree No. 22 -/MEIEIE/CAB on special import and export authorizations Draft decree No. 22 -/MEIEIE/CAB on products excluded from the import and export regime Draft Law on the Livestock Code"
+      ],
+      "date_iso": null,
+      "raw_row": " | 13/10/2022 | WT/ACC/COM/37 | Draft decree No. 22 -/PR on procedures for technical import and export controls, and the bodies authorized to carry out such controls Draft decree No. 22 -/MEIIE/CAB establishing an Anti-dumping and Subsidies Committee Draft decree No. 22 -/MEIIE/CAB on procedures, conditions and implementation methods for anti-dumping and countervailing measures Draft decree No. 22 -/MEIEIE/CAB on conditions for entry in the registers of importers and exporters Draft decree No. 22 -/MEIEIE/CAB on import and export declarations Draft decree No. 22 -/MEIEIE/CAB on special import and export authorizations Draft decree No. 22 -/MEIEIE/CAB on products excluded from the import and export regime Draft Law on the Livestock Code"
+    },
+    {
+      "row_index": 62,
+      "cells": [
+        "",
+        "12/06/2023",
+        "WT/ACC/COM/39",
+        "Decision No. 22-08/MFBSB/DGD on the migration from the 2017 version of the Harmonized System (HS) to the new version, HS 2022 Service Note No. 23-008/MEIIIE/SG of 28 February 2023 on the Notification Authority and the Notification Enquiry Point Service Note No. 22-028/MEIIIE/DG of 18 October 2022 on the suppression of the professional card Draft Law No. 22-_____ /AU supplementing and amending Customs Code provisions relating to the customs valuation of goods Opinion No. 06/2017/AC of the Common Court of Justice and Arbitration of the Organization for the Harmonization of Business Law in Africa (OHADA) Explanatory Note on the OHADA regime applicable to branches"
+      ],
+      "date_iso": "2023-02-28",
+      "raw_row": " | 12/06/2023 | WT/ACC/COM/39 | Decision No. 22-08/MFBSB/DGD on the migration from the 2017 version of the Harmonized System (HS) to the new version, HS 2022 Service Note No. 23-008/MEIIIE/SG of 28 February 2023 on the Notification Authority and the Notification Enquiry Point Service Note No. 22-028/MEIIIE/DG of 18 October 2022 on the suppression of the professional card Draft Law No. 22-_____ /AU supplementing and amending Customs Code provisions relating to the customs valuation of goods Opinion No. 06/2017/AC of the Common Court of Justice and Arbitration of the Organization for the Harmonization of Business Law in Africa (OHADA) Explanatory Note on the OHADA regime applicable to branches"
+    },
+    {
+      "row_index": 63,
+      "cells": [
+        "",
+        "11/07/2023",
+        "WT/ACC/COM/41",
+        "Decree No. 23-060/PR of 30 June 2023 on the new statutes for the National Office for the Importation and Marketing of Rice (ONICOR) Preliminary draft law No. 23-_____ /AU supplementing and amending Customs Code provisions relating to the valuation of goods for customs purposes and implementation of the procedure for electronic advance transmission of the manifest Draft Order No. 18- /VP/-MEEIATISPAF/CAB on the establishment, composition and mission of the WTO National Committee on Technical Barriers to Trade (CNOTC-OTC) Draft Order No. 23- /MFBSB/CAB abolishing the fee due to the Chambers of Commerce, Industry and Agriculture (CCIA) at the customs cordon"
+      ],
+      "date_iso": "2023-06-30",
+      "raw_row": " | 11/07/2023 | WT/ACC/COM/41 | Decree No. 23-060/PR of 30 June 2023 on the new statutes for the National Office for the Importation and Marketing of Rice (ONICOR) Preliminary draft law No. 23-_____ /AU supplementing and amending Customs Code provisions relating to the valuation of goods for customs purposes and implementation of the procedure for electronic advance transmission of the manifest Draft Order No. 18- /VP/-MEEIATISPAF/CAB on the establishment, composition and mission of the WTO National Committee on Technical Barriers to Trade (CNOTC-OTC) Draft Order No. 23- /MFBSB/CAB abolishing the fee due to the Chambers of Commerce, Industry and Agriculture (CCIA) at the customs cordon"
+    },
+    {
+      "row_index": 64,
+      "cells": [
+        "",
+        "18/09/2023",
+        "WT/ACC/COM/43",
+        "Draft Law No. -/AU on copyright and related rights in the Union of the Comoros Draft Decision No. 23- /MFBSB/DGD amending and supplementing certain provisions of the Customs Code relating to the transaction value in application of Decision 4.1 of the Technical Committee on Customs Valuation On the Valuation of Carrier Media Bearing Software for Data Processing Equipment"
+      ],
+      "date_iso": null,
+      "raw_row": " | 18/09/2023 | WT/ACC/COM/43 | Draft Law No. -/AU on copyright and related rights in the Union of the Comoros Draft Decision No. 23- /MFBSB/DGD amending and supplementing certain provisions of the Customs Code relating to the transaction value in application of Decision 4.1 of the Technical Committee on Customs Valuation On the Valuation of Carrier Media Bearing Software for Data Processing Equipment"
+    },
+    {
+      "row_index": 65,
+      "cells": [
+        "",
+        "18/10/2023",
+        "WT/ACC/COM/44",
+        "Decree No. 23-101/PR enacting Law No. 23-011/AU of 27 June 2023 on preventing and combating corruption Order No. 23-544/MFBSB/CAB of 3 October 2023 abolishing the fee due to the Chambers of Commerce, Industry and Agriculture (CCIA) at the customs cordon Opinion No. 002/2016 of 18 October 2016 of the Common Court of Justice and Arbitration of OHADA — Opinion Request No. 01/2016/AC of 18 July 2016 from the Chair of the OHADA Council of Ministers on the interpretation of Articles 120 and 916 of the Uniform Act on Commercial Companies and Economic Interest Groups of 30 January 2014"
+      ],
+      "date_iso": "2023-06-27",
+      "raw_row": " | 18/10/2023 | WT/ACC/COM/44 | Decree No. 23-101/PR enacting Law No. 23-011/AU of 27 June 2023 on preventing and combating corruption Order No. 23-544/MFBSB/CAB of 3 October 2023 abolishing the fee due to the Chambers of Commerce, Industry and Agriculture (CCIA) at the customs cordon Opinion No. 002/2016 of 18 October 2016 of the Common Court of Justice and Arbitration of OHADA — Opinion Request No. 01/2016/AC of 18 July 2016 from the Chair of the OHADA Council of Ministers on the interpretation of Articles 120 and 916 of the Uniform Act on Commercial Companies and Economic Interest Groups of 30 January 2014"
+    },
+    {
+      "row_index": 66,
+      "cells": [
+        "",
+        "26/10/2023",
+        "WT/ACC/COM/45",
+        "Preliminary Draft Law on the Livestock Code"
+      ],
+      "date_iso": null,
+      "raw_row": " | 26/10/2023 | WT/ACC/COM/45 | Preliminary Draft Law on the Livestock Code"
+    },
+    {
+      "row_index": 67,
+      "cells": [
+        "",
+        "14/11/2023",
+        "WT/ACC/COM/46",
+        "Order No. 22 013/MFBSB/CAB of 2 March 2022 amending certain provisions of Order No. 21 060/MFBSB/CAB of 29 November 2021 establishing the timetable for dismantling certain fiscal and parafiscal taxes at the customs cordon"
+      ],
+      "date_iso": "2022-03-02",
+      "raw_row": " | 14/11/2023 | WT/ACC/COM/46 | Order No. 22 013/MFBSB/CAB of 2 March 2022 amending certain provisions of Order No. 21 060/MFBSB/CAB of 29 November 2021 establishing the timetable for dismantling certain fiscal and parafiscal taxes at the customs cordon"
+    },
+    {
+      "row_index": 68,
+      "cells": [
+        "",
+        "08/01/2024",
+        "WT/ACC/COM/50",
+        "Law No. 23- ___/AU relating to the Finance Law for 2024 Law No. 23- ___/AU amending and supplementing certain provisions of Law No. 15- 016/AU of 28 December 2015 establishing the Customs Code of the Comoros Order No. 23- ___/MFBSB/CAB of 1 December 2023 amending certain provisions of Order No. 22- 013/MFBSB/CAB of 2 March 2022 establishing the timetable for dismantling certain fiscal and parafiscal taxes at the customs cordon Decision No. 23- 61/MFBSB/DGD of 1 December 2023 applying certain provisions of the Customs Code relating to the transaction value, in application of WTO Decision 4.1 on the Valuation of Carrier Media Bearing Software for Data Processing Equipment"
+      ],
+      "date_iso": "2015-12-28",
+      "raw_row": " | 08/01/2024 | WT/ACC/COM/50 | Law No. 23- ___/AU relating to the Finance Law for 2024 Law No. 23- ___/AU amending and supplementing certain provisions of Law No. 15- 016/AU of 28 December 2015 establishing the Customs Code of the Comoros Order No. 23- ___/MFBSB/CAB of 1 December 2023 amending certain provisions of Order No. 22- 013/MFBSB/CAB of 2 March 2022 establishing the timetable for dismantling certain fiscal and parafiscal taxes at the customs cordon Decision No. 23- 61/MFBSB/DGD of 1 December 2023 applying certain provisions of the Customs Code relating to the transaction value, in application of WTO Decision 4.1 on the Valuation of Carrier Media Bearing Software for Data Processing Equipment"
+    },
+    {
+      "row_index": 69,
+      "cells": [
+        "Consultation documents",
+        "Click for details Hide details",
+        "Consultation notice",
+        "Notified consultation document"
+      ],
+      "date_iso": null,
+      "raw_row": "Consultation documents | Click for details Hide details | Consultation notice | Notified consultation document"
+    },
+    {
+      "row_index": 70,
+      "cells": [
+        "",
+        "07/10/2016",
+        "WT/ACC/COM/13",
+        "Strategy for Accelerated Growth and Sustainable Development (SCA2D) 2015-2019; Diagnostic Trade Integration Study, December 2007"
+      ],
+      "date_iso": null,
+      "raw_row": " | 07/10/2016 | WT/ACC/COM/13 | Strategy for Accelerated Growth and Sustainable Development (SCA2D) 2015-2019; Diagnostic Trade Integration Study, December 2007"
+    },
+    {
+      "row_index": 71,
+      "cells": [
+        "",
+        "20/02/2017",
+        "WT/ACC/COM/15",
+        "Diagnostic Trade Integration Study for the Union of the Comoros (DTIS 2015-2019), interim report, April 2015"
+      ],
+      "date_iso": null,
+      "raw_row": " | 20/02/2017 | WT/ACC/COM/15 | Diagnostic Trade Integration Study for the Union of the Comoros (DTIS 2015-2019), interim report, April 2015"
+    },
+    {
+      "row_index": 72,
+      "cells": [
+        "",
+        "17/06/2021",
+        "WT/ACC/COM/29",
+        "National Quality Policy of the Union of the Comoros of December 2020 National Justice Sector Policy (2016-2025) of December 2015"
+      ],
+      "date_iso": null,
+      "raw_row": " | 17/06/2021 | WT/ACC/COM/29 | National Quality Policy of the Union of the Comoros of December 2020 National Justice Sector Policy (2016-2025) of December 2015"
+    },
+    {
+      "row_index": 73,
+      "cells": [
+        "",
+        "24/03/2022",
+        "WT/ACC/COM/33",
+        "Accession de l'union des Comores � l'OMC: Plan pour l�Assistance Technique et Besoins en Renforcement des Capacit�s Plan Comores �mergent 2030"
+      ],
+      "date_iso": null,
+      "raw_row": " | 24/03/2022 | WT/ACC/COM/33 | Accession de l'union des Comores � l'OMC: Plan pour l�Assistance Technique et Besoins en Renforcement des Capacit�s Plan Comores �mergent 2030"
+    },
+    {
+      "row_index": 74,
+      "cells": [
+        "",
+        "12/06/2023",
+        "WT/ACC/COM/40",
+        "OIE Performance of Veterinary Services (PVS) Evaluation Report of the Union of the Comoros PVS Gap-Analysis Report of the Union of the Comoros Towards the liberalization of ordinary rice imports in the Union of the Comoros, World Bank Group Progress on implementation of the Trade Facilitation Agreement and the Agreement on the Application of Sanitary and Phytosanitary Measures of the WTO in the Union of the Comoros"
+      ],
+      "date_iso": null,
+      "raw_row": " | 12/06/2023 | WT/ACC/COM/40 | OIE Performance of Veterinary Services (PVS) Evaluation Report of the Union of the Comoros PVS Gap-Analysis Report of the Union of the Comoros Towards the liberalization of ordinary rice imports in the Union of the Comoros, World Bank Group Progress on implementation of the Trade Facilitation Agreement and the Agreement on the Application of Sanitary and Phytosanitary Measures of the WTO in the Union of the Comoros"
+    },
+    {
+      "row_index": 75,
+      "cells": [
+        "",
+        "01/12/2023",
+        "WT/ACC/COM/47",
+        "Note by the Directorate-General of Taxation on the Introduction of Value Added Tax, N� 23/MFBSB/DGI/M dated 30 November 2023"
+      ],
+      "date_iso": "2023-11-30",
+      "raw_row": " | 01/12/2023 | WT/ACC/COM/47 | Note by the Directorate-General of Taxation on the Introduction of Value Added Tax, N� 23/MFBSB/DGI/M dated 30 November 2023"
+    },
+    {
+      "row_index": 76,
+      "cells": [
+        "Goods Offer(s)",
+        "07/10/2016",
+        "WT/ACC/SPEC/COM/1 (+ revisions )"
+      ],
+      "date_iso": null,
+      "raw_row": "Goods Offer(s) | 07/10/2016 | WT/ACC/SPEC/COM/1 (+ revisions )"
+    },
+    {
+      "row_index": 77,
+      "cells": [
+        "Services Offer(s)",
+        "07/10/2016",
+        "WT/ACC/SPEC/COM/2 (+ revisions )"
+      ],
+      "date_iso": null,
+      "raw_row": "Services Offer(s) | 07/10/2016 | WT/ACC/SPEC/COM/2 (+ revisions )"
+    },
+    {
+      "row_index": 78,
+      "cells": [
+        "Register of Bilateral Market Access Agreements",
+        ""
+      ],
+      "date_iso": null,
+      "raw_row": "Register of Bilateral Market Access Agreements | "
+    },
+    {
+      "row_index": 79,
+      "cells": [
+        "Draft Goods Schedule",
+        "27/03/2023",
+        "WT/ACC/SPEC/COM/6 (+ revisions )"
+      ],
+      "date_iso": null,
+      "raw_row": "Draft Goods Schedule | 27/03/2023 | WT/ACC/SPEC/COM/6 (+ revisions )"
+    },
+    {
+      "row_index": 80,
+      "cells": [
+        "Draft Services Schedule",
+        "27/03/2023",
+        "WT/ACC/SPEC/COM/7 (+ revisions )"
+      ],
+      "date_iso": null,
+      "raw_row": "Draft Services Schedule | 27/03/2023 | WT/ACC/SPEC/COM/7 (+ revisions )"
+    },
+    {
+      "row_index": 81,
+      "cells": [
+        "Goods and Services Technical Verification Meetings",
+        "",
+        ""
+      ],
+      "date_iso": null,
+      "raw_row": "Goods and Services Technical Verification Meetings |  | "
+    },
+    {
+      "row_index": 82,
+      "cells": [
+        "On goods and services",
+        "04/05/2023",
+        ""
+      ],
+      "date_iso": null,
+      "raw_row": "On goods and services | 04/05/2023 | "
+    },
+    {
+      "row_index": 84,
+      "cells": [
+        "Ministerial Conference/General Council Decision on the Accession",
+        "04/03/2024",
+        "WT/MIN(24)/31; WT/L/1186"
+      ],
+      "date_iso": null,
+      "raw_row": "Ministerial Conference/General Council Decision on the Accession | 04/03/2024 | WT/MIN(24)/31; WT/L/1186"
+    },
+    {
+      "row_index": 85,
+      "cells": [
+        "Protocol of Accession",
+        "04/03/2024",
+        "WT/MIN(24)/31; WT/L/1186"
+      ],
+      "date_iso": null,
+      "raw_row": "Protocol of Accession | 04/03/2024 | WT/MIN(24)/31; WT/L/1186"
+    },
+    {
+      "row_index": 86,
+      "cells": [
+        "Report of the Working Party",
+        "18/01/2024",
+        "WT/ACC/COM/51; WT/MIN(24)/3"
+      ],
+      "date_iso": null,
+      "raw_row": "Report of the Working Party | 18/01/2024 | WT/ACC/COM/51; WT/MIN(24)/3"
+    },
+    {
+      "row_index": 87,
+      "cells": [
+        "Goods Schedule (Schedule of Concessions and Commitments Annexed to the GATT 1994)",
+        "18/01/2024",
+        "WT/ACC/COM/51/Add.1; WT/MIN(24)/3/Add.1"
+      ],
+      "date_iso": null,
+      "raw_row": "Goods Schedule (Schedule of Concessions and Commitments Annexed to the GATT 1994) | 18/01/2024 | WT/ACC/COM/51/Add.1; WT/MIN(24)/3/Add.1"
+    },
+    {
+      "row_index": 88,
+      "cells": [
+        "Services Schedule (Schedule of Specific Commitments Annexed to the GATS)",
+        "18/01/2024",
+        "WT/ACC/COM/51/Add.2; WT/MIN(34)/3/Add.2"
+      ],
+      "date_iso": null,
+      "raw_row": "Services Schedule (Schedule of Specific Commitments Annexed to the GATS) | 18/01/2024 | WT/ACC/COM/51/Add.2; WT/MIN(34)/3/Add.2"
+    },
+    {
+      "row_index": 89,
+      "cells": [
+        "Specific Accession Commitments",
+        ""
+      ],
+      "date_iso": null,
+      "raw_row": "Specific Accession Commitments | "
+    },
+    {
+      "row_index": 90,
+      "cells": [
+        "Notification of Acceptance and Entry Into Force of the Protocol of Accession",
+        "22/07/2024",
+        "",
+        "News item"
+      ],
+      "date_iso": null,
+      "raw_row": "Notification of Acceptance and Entry Into Force of the Protocol of Accession | 22/07/2024 |  | News item"
+    },
+    {
+      "row_index": 91,
+      "cells": [
+        "",
+        "21/08/2024",
+        "165th WTO member",
+        "News item"
+      ],
+      "date_iso": null,
+      "raw_row": " | 21/08/2024 | 165th WTO member | News item"
+    },
+    {
+      "row_index": 92,
+      "cells": [
+        "37th economy that joined the WTO pursuant to Article XII of the Marrakesh Agreement."
+      ],
+      "date_iso": null,
+      "raw_row": "37th economy that joined the WTO pursuant to Article XII of the Marrakesh Agreement."
+    }
+  ],
+  "text_lines": [
+    "WTO | Accessions: Comoros",
+    "home",
+    "wto membership",
+    "accessions",
+    "comoros",
+    "ACCESSIONS",
+    "Comoros",
+    "This page gathers key information on Comoros' negotiations to join the WTO. Comoros became the 165th WTO member on 21 August 2024.",
+    "Page for Comoros as a Member",
+    "Profiles",
+    "Jargon buster",
+    "User guide to WTO Accession Jargon",
+    "News",
+    "Current status in the accession process",
+    "Formal working party meetings",
+    "Photos",
+    "More photos",
+    "Problems viewing this page?",
+    "If so, please contact",
+    "[email protected]",
+    "giving details of the operating system and web browser you are using.",
+    "Comoros' Timeline",
+    "I. Overview",
+    "Application received",
+    "22/02/2007",
+    "WT/ACC/COM/1",
+    "Accession Working Party established",
+    "09/10/2007",
+    "WT/GC/M/110",
+    "Terms of reference & accession Working Party membership",
+    "11/10/2007",
+    "WT/ACC/COM/2",
+    "(+",
+    "revisions",
+    ")",
+    "Chairperson of the Accession Working Party",
+    "2nd",
+    "03/2021 — present",
+    "Ambassador Omar ZNIBER (Morocco)",
+    "1st",
+    "10/2013 — 12/2020",
+    "Ambassador Luis Enrique CHÁVEZ BASAGOITIA (Peru)",
+    "Formal Meetings of the Working Party",
+    "Date of the meeting",
+    "Convening notice",
+    "Statement(s) by the Head of the Delegation",
+    "Statement(s) by Working Party members",
+    "Delegation list",
+    "Other documents for the meeting",
+    "News item",
+    "1st",
+    "02/12/2016",
+    "—",
+    "Documents",
+    "News item",
+    "2nd",
+    "01/06/2017",
+    "—",
+    "Documents",
+    "News item",
+    "3rd",
+    "12/10/2017",
+    "—",
+    "Documents",
+    "News item",
+    "4th",
+    "28/03/2018",
+    "—",
+    "Documents",
+    "News item",
+    "5th",
+    "14/09/2020",
+    "—",
+    "Documents",
+    "News item",
+    "6th",
+    "21/09/2021",
+    "—",
+    "Documents",
+    "News item",
+    "7th",
+    "19/05/2022",
+    "—",
+    "Documents",
+    "News item",
+    "8th",
+    "19/01/2023",
+    "—",
+    "Documents",
+    "News item",
+    "9th",
+    "05/10/2023",
+    "—",
+    "Documents",
+    "News item",
+    "10th",
+    "09/01/2024",
+    "—",
+    "Documents",
+    "News item",
+    "Informal Meetings of the Working Party",
+    "Date of the meeting",
+    "Convening fax",
+    "Statement(s) by the Head of the Delegation",
+    "—",
+    "—",
+    "—",
+    "—",
+    "Plurilateral Meetings",
+    "Date of the meeting",
+    "Convening fax",
+    "Statement(s) by the Head of the Delegation",
+    "—",
+    "—",
+    "—",
+    "—",
+    "II. Multilateral Negotiations",
+    "Memorandum on the Foreign Trade Regime (MFTR)",
+    "25/10/2013",
+    "WT/ACC/COM/3",
+    "Initial cycle(s) of Questions and Replies, following the circulation of the MFTR",
+    "07/10/2016",
+    "WT/ACC/COM/14",
+    "Factual Summary of Points Raised",
+    "26/04/2017",
+    "Additional Questions & Replies",
+    "28/04/2017",
+    "WT/ACC/COM/17",
+    "01/09/2017",
+    "WT/ACC/COM/21",
+    "11/09/2017",
+    "WT/ACC/COM/22",
+    "20/02/2018",
+    "WT/ACC/COM/24",
+    "23/06/2020",
+    "WT/ACC/COM/27",
+    "21/06/2021",
+    "WT/ACC/COM/30",
+    "24/03/2022",
+    "WT/ACC/COM/31",
+    "05/05/2022",
+    "WT/ACC/COM/34",
+    "14/10/2022",
+    "WT/ACC/COM/38",
+    "06/09/2023",
+    "WT/ACC/COM/42",
+    "06/12/2023",
+    "WT/ACC/COM/48",
+    "06/12/2023",
+    "WT/ACC/COM/49",
+    "Elements of a Draft Report of the Working Party",
+    "01/09/2017",
+    "WT/ACC/SPEC/COM/4",
+    "Draft Report of the Working Party",
+    "22/02/2018",
+    "WT/ACC/SPEC/COM/5",
+    "(+",
+    "revisions",
+    ")",
+    "Agriculture",
+    "(",
+    "WT/ACC/22/Add.1",
+    "), including Questions and Replies",
+    "07/10/2016",
+    "WT/ACC/SPEC/COM/3",
+    "(+",
+    "revisions",
+    ")",
+    "SPS Checklist",
+    "(",
+    "WT/ACC/22/Add.2",
+    ")",
+    "07/10/2016",
+    "WT/ACC/COM/11",
+    "TBT Checklist",
+    "(",
+    "WT/ACC/22/Add.2",
+    ")",
+    "07/10/2016",
+    "WT/ACC/COM/7",
+    "TRIPS Questionnaire",
+    "(",
+    "WT/ACC/22/Add.2",
+    ")",
+    "07/10/2016",
+    "WT/ACC/COM/8",
+    "(+",
+    "revisions",
+    ")",
+    "Import Licensing Procedures Questionnaire",
+    "(",
+    "WT/ACC/22",
+    "+",
+    "revisions",
+    ")",
+    "07/10/2016",
+    "WT/ACC/COM/5",
+    "(+",
+    "revisions",
+    ")",
+    "Customs Valuation Checklist",
+    "(",
+    "WT/ACC/22",
+    "+",
+    "revisions",
+    ")",
+    "07/10/2016",
+    "WT/ACC/COM/6",
+    "State-Trading Questionnaire",
+    "(",
+    "WT/ACC/22",
+    "+",
+    "revisions",
+    ")",
+    "07/10/2016",
+    "WT/ACC/COM/10",
+    "(+",
+    "revisions",
+    ")",
+    "Draft Subsidies Notification",
+    "(",
+    "WT/ACC/22/Add.2",
+    ")",
+    "Comprehensive Legislative Action Plan (LAP)",
+    "07/10/2016",
+    "WT/ACC/COM/9",
+    "(+",
+    "revisions",
+    ")",
+    "Rule-specific Action Plans",
+    "15/09/2017",
+    "WT/ACC/COM/23",
+    "(+",
+    "revisions",
+    ")",
+    "Legislation and implementing regulations",
+    "Click for details",
+    "Hide details",
+    "Legislation notice",
+    "Notified legislation",
+    "01/11/2013",
+    "WT/ACC/COM/4",
+    "Customs Code (Ordinance No. 92-008/PR of 7 September 1992)",
+    "Customs Code, updated 2002",
+    "07/10/2016",
+    "WT/ACC/COM/12",
+    "Law on the Investment Code;",
+    "Decree No. 08-063/PR on the Establishment of a National Investment Promotion Agency, dated 5 June 2008;",
+    "Decree No. 12-094/PR promulgating Law No. 11-024-AU of 29 December 2011, Tourism;",
+    "Order No. 13-002 containing the statutes of the National Tourism Office;",
+    "Law on Economic Citizenship in the Union of the Comoros;",
+    "Law No. 13-/AU on Competition in the Union of the Comoros;",
+    "Compendium of texts relating to the banking sector;",
+    "Decree No. 15-240/PR promulgating Law No. 15-012/AU of 28 December 2015 containing the Finance Law for the financial year 2016;",
+    "Uniform Act on Arbitration under the OHADA Treaty;",
+    "Order No. 04-005/VP on the Creation of the National Development and Trade Policy Forum (FNDPC) responsible for the negotiation of EPAs;",
+    "Uniform Act relating to the Commercial Companies and Economic Interest Groups, adopted on 17 April 1997 and published in Official Journal OHADA No. 2 of 1 October 1997;",
+    "Rules of Mediation of the Court of Arbitration of the Comoros (CACOM);",
+    "Decree No. 11-151/PR promulgating Law No. 11-007bis/AU of 3 May 2011 on the General Tax Code;",
+    "Ordinance on the Customs Code No. 92-008/PR of 7 September 1992;",
+    "COMESA Rules of Origin;",
+    "Government Procurement Code dated 4 February 2012;",
+    "Act of the Bangui Agreement Establishing the African Intellectual Property Organization (OAPI); dated 14 December 2015;",
+    "Decree No. 10-173/PR on the Establishment, Powers, Organization and Operation of the Comorian Intellectual Property Office (OCPI), dated 26 November 2010;",
+    "Law No. 86-017 on the Urban Planning and Habitat Code;",
+    "Trade Agreement between the Comorian State and the Democratic Republic of Madagascar;",
+    "Cooperation Framework Agreement between the Government of the United Republic of Tanzania and the Government of the Union of the Comoros;",
+    "Decree No. 99-087/CE on the creation, mandate and organization of the consumer product standardization and quality service, dated 22 July 1999;",
+    "Decree No. 08-064/PR laying down the procedure for the granting of benefits under the Investment Code, dated 5 June 2008;",
+    "Law of 11 March 1957 on literary and artistic property, made applicable in the Comoros by order of 8 April 1957;",
+    "Order No. 09-013/VP-MAPEEIA/CAB creating the National Codex Alimentarius Committee;",
+    "Law No. 95-009 of 20 June 1995 on the creation, organization and operation of the National Institute for Research in Agriculture, Fisheries and the Environment (INRAPE);",
+    "Decree No. 13-007/PR promulgating Law No. 12-016/AU of 20 December 2012 on the Metrology Law;",
+    "Decree No. 06-220/PR promulgating Organic Law No. 06-10/AU of 2 December 2006 on plant protection in the Comoros;",
+    "Decree No. 87-018/PR regulating animal health protection in the Federal Islamic Republic of the Comoros;",
+    "Cooperation agreement in the fields of trade between the Government of the State of Kuwait and the Government of the Union of the Comoros; and",
+    "Technical cooperation protocol between the Union of the Comoros and the Government of the Republic of Turkey.",
+    "20/02/2017",
+    "WT/ACC/COM/16",
+    "General Agreement for Economic, Technical and Commercial Cooperation among Member States of the Organization of the Islamic Conference",
+    "Treaty Establishing the Common Market for Eastern and Southern Africa (COMESA)",
+    "Customs Code of the Union of the Comoros, 2015",
+    "Compendium of texts on the exercise of banking and financial activities, Central Bank of the Comoros, dated 10 December 2015",
+    "Order No. 09-013/VP establishing the National Codex Alimentarius Committee",
+    "Law No. 95-009/AF on the creation, organization and operation of the National Institute for Research in Agriculture, Fisheries and the Environment (INRAPE)",
+    "Decree No. 13-007/PR implementing Law No. 12-16/AU of 20 December 2012 on metrology",
+    "Decree No. 06-220/PR implementing Organic Law No. 06-010/AU of 2 December 2006 establishing plant protection in the Comoros",
+    "Decree No. 87-018/PR regulating animal health protection in the Federal Islamic Republic of the Comoros",
+    "Decree No. 10/173/PR of 26 November 2010 on the establishment, powers, organization and operation of the Comorian Intellectual Property Office",
+    "Decree No. 09-065/PR of 23 May 2009 on the creation, organization, and operation of the National Information and Communications Technologies Regulatory Authority",
+    "Law No. 12-018/AU of 25 December 2012 on food legislation",
+    "Law No. 06 010/AU of 2 December 2006 establishing the finance law of the Union of the Comoros for 2006",
+    "Partnership Agreement in the fisheries sector between the European Community and the Union of the Comoros of 24 November 2004",
+    "26/04/2017",
+    "WT/ACC/COM/16/Add.1",
+    "Decree No. 10/173/PR of 26 November 2010 on the establishment, powers, organization and operation of the Comorian Intellectual Property Office",
+    "Decree No. 09-065/PR of 23 May 2009 on the creation, organization, and operation of the National Information and Communications Technologies Regulatory Authority",
+    "Law No. 12-018/AU of 25 December 2012 on food legislation",
+    "Law No. 06 010/AU of 2 December 2006 establishing the finance law of the Union of the Comoros for 2006",
+    "16/05/2017",
+    "WT/ACC/COM/18",
+    "Law No. 12-016/AU of 20 December 2012 on metrology",
+    "Decree No. 15-052/PR of 15 April 2015 on ascertaining violations of the sanitary regulations and administrative measures taken in respect of the sale and safety of fishery products",
+    "Preliminary draft decree on ascertaining violations of the sanitary regulations and administrative measures taken in respect of the sale and safety of fishery products, dated 6 July 2015",
+    "Decree No. 15-050/PR of 15 April 2015, implementing Law No. 07-011/AU of 29 August 2007 on the Fisheries and Aquaculture Code of the Union of the Comoros",
+    "Draft decree on the revision of Decree No. 15-050/PR of 15 April 2015 implementing Law No. 07-011/AU of 29 August 2007 on the Fisheries and Aquaculture Code of the Union of the Comoros, dated 5 March 2017",
+    "Decree No. 99-087/CE of 22 July 1999 on the creation, mandate and organization of the consumer products standardization and quality service",
+    "Order No. 17-/VP-MEPEIATISPAF/CAB of 10 May 2017 on the establishment of a trade information system and a trade enquiry point within the Foreign Trade Directorate",
+    "Draft law revising Law No. 07-010/AU of 31 August 2007 on the Investment Code, dated 1 May 2016 (explanatory note in Annex)",
+    "Draft law on trade defence measures against unlawful business practices",
+    "Draft law on the management of pesticides in the Comoros",
+    "Draft law on phytosanitary protection in the Comoros",
+    "Draft law on the National System of Protected Areas, dated 23 March 2017",
+    "Draft decree establishing the composition and operating procedures of the National Competition Commission",
+    "Draft decree creating the National Codex Alimentarius Committee (CNCA)",
+    "Draft order on procedures for the payment of annual small-scale fishing licence fees, dated 4 April 2017",
+    "Preliminary draft decree establishing the National Fishery Product Quality Control and Certification Office (ONCQCPH), dated 31 March 2015",
+    "Preliminary draft order establishing the rules of hygiene applicable to fishery products for export to the European Union, dated 13 March 2015",
+    "Preliminary draft order on official controls on fishery products for export to the European Union, dated 13 March 2015",
+    "Preliminary draft order on the applicable microbiological criteria, dated 13 March 2015",
+    "Preliminary draft order on the sampling methods to be used for the analysis of certain contaminants in fishery products, dated 13 March 2015",
+    "Preliminary draft order on the quality of water for human consumption, dated 13 March 2015",
+    "Preliminary draft order on maximum authorized limits for certain residues and contaminants in fishery products, dated 13 March 2015",
+    "28/08/2017",
+    "WT/ACC/COM/19",
+    "Law No. 17-007/AU of 19 June 2017 on the establishment, organization and functioning of commercial courts in the Union of the Comoros",
+    "Revised Uniform Act on Commercial Companies and Economic Interest Groups of the Organization for the Harmonization of Business Law in Africa (OHADA), 2014",
+    "Rules of Arbitration of the Court of Arbitration of the Comoros (CACOM)",
+    "Rules of Mediation of the Court of Arbitration of the Comoros (CACOM)",
+    "Decree No. 13-087/PR of 2 August 2013 promulgating Law No. 13-005/AU on the Regulations governing the General Tax and Property Administration (AGID)",
+    "Decree No. 16-275/PR of 31 December 2016 promulgating Law No.16-003/AU of 29 December 2016 containing the Finance Law for financial year 2017",
+    "Decree No. 12-210/PR of 2 December 2012 establishing the National Standards Council (CNN)",
+    "Order No. 14-028/MPEEIA/CAB appointing the members of the National Standards Council",
+    "Decision No. 12-155/CFBECIPPIPE/CAB of 25 August 2012 establishing the list of staple products subject to approval and price control",
+    "28/08/2017",
+    "WT/ACC/COM/20",
+    "Treaty establishing the Common Market for Eastern and Southern Africa (COMESA)",
+    "Treaty establishing the East African Community (EAC)",
+    "22/02/2018",
+    "WT/ACC/COM/25",
+    "Law No. 17-011/AU prohibiting the production, import, marketing and distribution of non-biodegradable plastic bags and wrapping",
+    "Decree No. 17-080/PR of 10 July 2017 on the organization and working arrangements of the National Competition Commission",
+    "Decree No. 17-129/PR of 30 December 2017 promulgating Law No. 17-018/AU of 25 December 2017 authorizing the President of the Union of the Comoros to ratify the Bangui Agreement Relating to the Creation of an African Intellectual Property Organization, Act of 14 December 2015",
+    "Notes of Ratification No. 18-002/PR of 3 January 2018 of the Bangui Agreement Relating to the Creation of an African Intellectual Property Organization, Act of 14 December 2015",
+    "Draft Law on copyright and neighbouring rights within the Union of the Comoros",
+    "20/04/2020",
+    "WT/ACC/COM/26",
+    "Decree No. 17-011/PR of 24 January 2017 on the National Drug and Medical Evacuation Agency",
+    "Order No. 18-016/VP-MEEIATISPAF/CAB of 16 March 2018 designating a WTO TBT national enquiry point",
+    "Order No. 19-001/MEIEIETAPPG/CAB of 6 January 2020 on the structure of the WTO National Committee on Technical Barriers to Trade",
+    "Draft law on the Investment Code",
+    "Draft law governing foreign trade in the Union of the Comoros",
+    "Explanatory text: draft orders on the implementation of certain provisions of the new Customs Code of the Union of the Comoros",
+    "Draft orders on the implementation of certain provisions of Law No. 15-016/AU of 28 December 2015 establishing the Customs Code of the Union of the Comoros",
+    "Draft order laying down conditions for exercising the right to settlement",
+    "Draft order establishing the procedure for authorizing the handling of goods placed in customs warehouses",
+    "Draft order establishing shorter or extended time frames for filing detailed declarations",
+    "Draft order establishing implementing provisions on customs debt",
+    "Draft order establishing time frames and conditions for unloading and transhipment operations involving ships and aircraft",
+    "Draft order establishing rules for implementing the warehouse, clearance area and container terminal regime",
+    "Draft order establishing rules for implementing the ordinary law customs transit procedure and related transit bond provisions",
+    "Draft order establishing procedures for the Comorianization of ships",
+    "Draft order on the destination of abandoned, seized or confiscated goods and goods destroyed upon request",
+    "Draft order establishing the concession procedure and operating conditions for customs warehouses (public or private)",
+    "Draft order establishing the concession procedure and operating conditions for special warehouses used to store petroleum products",
+    "Draft order laying down conditions for the application of Customs Code Article 155 on relief consignments",
+    "Draft order laying down conditions for sampling in the context of the right to access premises used for professional purposes",
+    "Draft order laying down conditions for filing customs declarations electronically",
+    "Draft order laying down conditions for the use and functioning of simplified clearance procedures",
+    "Draft order on the temporary admission procedure",
+    "Draft order on public auctions",
+    "Draft order on customs value determination",
+    "Service note of 13 March 2018 on the discontinuation of the use of ASYCUDA++",
+    "17/06/2021",
+    "WT/ACC/COM/28",
+    "Law No. 17-004/AU of 10 June 2017 on plant protection in the Comoros",
+    "Law No. 17-005/AU of 10 June 2017 on food legislation in the Union of the Comoros",
+    "Decree No. 11-147/PR of 21 July 2011 enacting Law No. 11-005/AU of 7 April 2011 on decentralization within the Union of the Comoros",
+    "Decree No. 20-093/PR of 2 July 2020 enacting Law No. 20-004/AU of 23 June 2020 on copyright and neighbouring rights in the Union of the Comoros",
+    "Decree No. 20-164/PR of 28 December 2020 enacting Law No. 20-020/AU of 12 December 2020 on the organization of the judiciary in the Union of the Comoros",
+    "Decree No. 21-006/PR of 30 January 2021 enacting Law No. 20-035/AU of 28 December 2020 on the Investment Code",
+    "Order No. 19-032/MFBSB/CAB of 8 October 2019 laying down the conditions for the application of Customs Code Article 155 on relief consignments",
+    "Order No. 19-033/MFBSB/CAB of 8 October 2019 establishing time frames and conditions for unloading and transhipment operations involving ships and aircraft",
+    "Order No. 19-034/MFBSB/CAB of 8 October 2019 establishing the concession procedure and operating conditions for special warehouses used to store petroleum products",
+    "Order No. 19-035/MFBSB/CAB of 8 October 2019 establishing rules for implementing the ordinary law customs transit procedure and related transit bond provisions",
+    "Order No. 19-036/MFBSB/CAB of 8 October 2019 on public auction",
+    "Order No. 19-037/MFBSB/CAB of 8 October 2019 establishing shorter or extended time frames for filing detailed declarations",
+    "Order No. 19-038/MFBSB/CAB of 8 October 2019 establishing the concession procedure and operating conditions for customs warehouses (public or private)",
+    "Order No. 19-039/MFBSB/CAB of 8 October 2019 laying down conditions for the use and functioning of simplified clearance procedures",
+    "Order No. 19-040/MFBSB/CAB of 8 October 2019 on the temporary admission procedure",
+    "Order No. 19-041/MFB/CAB of 8 October 2019 establishing rules for implementing the warehouse, clearance area and container terminal regime",
+    "Order No. 19-043/MFBSB/CAB of 8 October 2019 laying down conditions for filing customs declarations electronically",
+    "Order No. 19-044/MFBSB/CAB of 8 October 2019 on the destination of abandoned, seized or confiscated goods and goods destroyed upon request",
+    "Order No. 19-046/MFBSB/CAB of 8 October 2019 establishing the procedure for authorizing the handling of goods placed in customs warehouses",
+    "Order No. 19-047/MFBSB/CAB of 8 October 2019 laying down conditions for exercising the right to settlement",
+    "Order No. 19-048/MFBSB/CAB of 8 October 2019 laying down conditions for sampling in the context of the right to access premises used for professional purposes",
+    "Order No. 19-049/MFBSB/CAB of 8 October 2019 on customs value determination",
+    "Notes of ratification No. 20-534/PR of 8 December 2020 of the Performances and Phonograms Treaty (WPPT), known as the Internet Treaty",
+    "Notes of ratification No. 20-536/PR of 8 December 2020 of the Marrakesh Treaty to Facilitate Access to Published Works for Persons Who Are Blind, Visually Impaired, or Otherwise Print Disabled",
+    "Notes of ratification No. 20-538/PR of 8 December 2020 of the Beijing Treaty on Audiovisual Performances",
+    "24/03/2022",
+    "WT/ACC/COM/32",
+    "Order No. N21-113/MAPETA/CAB of 26 November 2021 repealing the order prohibiting imports of Zea Mays corn",
+    "Order No. 21-060/MFBSB/CAB of 29 November 2021 establishing the timetable for dismantling certain fiscal and parafiscal taxes at the customs cordon",
+    "Circular Letter No. 007/2009/COB on foreign exchange transactions (purchases and sales) in EUR and USD",
+    "Service Note No. 20-011/MEIEIETAPPG/SG of 5 March 2021 on the suppression of professional cards",
+    "Rules of Procedure of the National Competition Commission",
+    "14/09/2022",
+    "WT/ACC/COM/36",
+    "Draft Law supplementing and amending certain provisions of the Customs Code regarding the",
+    "customs valuation of goods",
+    "13/10/2022",
+    "WT/ACC/COM/37",
+    "Draft decree No. 22 -/PR on procedures for technical import and export controls, and the bodies authorized to carry out such controls",
+    "Draft decree No. 22 -/MEIIE/CAB establishing an Anti-dumping and Subsidies Committee",
+    "Draft decree No. 22 -/MEIIE/CAB on procedures, conditions and implementation methods for anti-dumping and countervailing measures",
+    "Draft decree No. 22 -/MEIEIE/CAB on conditions for entry in the registers of importers and exporters",
+    "Draft decree No. 22 -/MEIEIE/CAB on import and export declarations",
+    "Draft decree No. 22 -/MEIEIE/CAB on special import and export authorizations",
+    "Draft decree No. 22 -/MEIEIE/CAB on products excluded from the import and export regime",
+    "Draft Law on the Livestock Code",
+    "12/06/2023",
+    "WT/ACC/COM/39",
+    "Decision No. 22-08/MFBSB/DGD on the migration from the 2017 version of the Harmonized System (HS) to the new version, HS 2022",
+    "Service Note No. 23-008/MEIIIE/SG of 28 February 2023 on the Notification Authority and the Notification Enquiry Point",
+    "Service Note No. 22-028/MEIIIE/DG of 18 October 2022 on the suppression of the professional card",
+    "Draft Law No. 22-_____ /AU supplementing and amending Customs Code provisions relating to the customs valuation of goods",
+    "Opinion No. 06/2017/AC of the Common Court of Justice and Arbitration of the Organization for the Harmonization of Business Law in Africa (OHADA)",
+    "Explanatory Note on the OHADA regime applicable to branches",
+    "11/07/2023",
+    "WT/ACC/COM/41",
+    "Decree No. 23-060/PR of 30 June 2023 on the new statutes for the National Office for the Importation and Marketing of Rice (ONICOR)",
+    "Preliminary draft law No. 23-_____ /AU supplementing and amending Customs Code provisions relating to the valuation of goods for customs purposes and implementation of the procedure for electronic advance transmission of the manifest",
+    "Draft Order No. 18- /VP/-MEEIATISPAF/CAB on the establishment, composition and mission of the WTO National Committee on Technical Barriers to Trade (CNOTC-OTC)",
+    "Draft Order No. 23- /MFBSB/CAB abolishing the fee due to the Chambers of Commerce, Industry and Agriculture (CCIA) at the customs cordon",
+    "18/09/2023",
+    "WT/ACC/COM/43",
+    "Draft Law No. -/AU on copyright and related rights in the Union of the Comoros",
+    "Draft Decision No. 23- /MFBSB/DGD amending and supplementing certain provisions of the Customs Code relating to the transaction value in application of Decision 4.1 of the Technical Committee on Customs Valuation On the Valuation of Carrier Media Bearing Software for Data Processing Equipment",
+    "18/10/2023",
+    "WT/ACC/COM/44",
+    "Decree No. 23-101/PR enacting Law No. 23-011/AU of 27 June 2023 on preventing and combating corruption",
+    "Order No. 23-544/MFBSB/CAB of 3 October 2023 abolishing the fee due to the Chambers of Commerce, Industry and Agriculture (CCIA) at the customs cordon",
+    "Opinion No. 002/2016 of 18 October 2016 of the Common Court of Justice and Arbitration of OHADA — Opinion Request No. 01/2016/AC of 18 July 2016 from the Chair of the OHADA Council of Ministers on the interpretation of Articles 120 and 916 of the Uniform Act on Commercial Companies and Economic Interest Groups of 30 January 2014",
+    "26/10/2023",
+    "WT/ACC/COM/45",
+    "Preliminary Draft Law on the Livestock Code",
+    "14/11/2023",
+    "WT/ACC/COM/46",
+    "Order No. 22 013/MFBSB/CAB of 2 March 2022 amending certain provisions of Order No. 21 060/MFBSB/CAB of 29 November 2021 establishing the timetable for dismantling certain fiscal and parafiscal taxes at the customs cordon",
+    "08/01/2024",
+    "WT/ACC/COM/50",
+    "Law No. 23- ___/AU relating to the Finance Law for 2024",
+    "Law No. 23- ___/AU amending and supplementing certain provisions of Law No. 15- 016/AU of 28 December 2015 establishing the Customs Code of the Comoros",
+    "Order No. 23- ___/MFBSB/CAB of 1 December 2023 amending certain provisions of Order No. 22- 013/MFBSB/CAB of 2 March 2022 establishing the timetable for dismantling certain fiscal and parafiscal taxes at the customs cordon",
+    "Decision No. 23- 61/MFBSB/DGD of 1 December 2023 applying certain provisions of the Customs Code relating to the transaction value, in application of WTO Decision 4.1 on the Valuation of Carrier Media Bearing Software for Data Processing Equipment",
+    "Consultation documents",
+    "Click for details",
+    "Hide details",
+    "Consultation notice",
+    "Notified consultation document",
+    "07/10/2016",
+    "WT/ACC/COM/13",
+    "Strategy for Accelerated Growth and Sustainable Development (SCA2D) 2015-2019;",
+    "Diagnostic Trade Integration Study, December 2007",
+    "20/02/2017",
+    "WT/ACC/COM/15",
+    "Diagnostic Trade Integration Study for the Union of the Comoros (DTIS 2015-2019), interim report, April 2015",
+    "17/06/2021",
+    "WT/ACC/COM/29",
+    "National Quality Policy of the Union of the Comoros of December 2020",
+    "National Justice Sector Policy (2016-2025) of December 2015",
+    "24/03/2022",
+    "WT/ACC/COM/33",
+    "Accession de l'union des Comores � l'OMC: Plan pour l�Assistance Technique et Besoins en Renforcement des Capacit�s",
+    "Plan Comores �mergent 2030",
+    "12/06/2023",
+    "WT/ACC/COM/40",
+    "OIE Performance of Veterinary Services (PVS) Evaluation Report of the Union of the Comoros",
+    "PVS Gap-Analysis Report of the Union of the Comoros",
+    "Towards the liberalization of ordinary rice imports in the Union of the Comoros, World Bank Group",
+    "Progress on implementation of the Trade Facilitation Agreement and the Agreement on the Application of Sanitary and Phytosanitary Measures of the WTO in the Union of the Comoros",
+    "01/12/2023",
+    "WT/ACC/COM/47",
+    "Note by the Directorate-General of Taxation on the Introduction of Value Added Tax, N� 23/MFBSB/DGI/M dated 30 November 2023",
+    "III. Bilateral Market Access Negotiations",
+    "Goods Offer(s)",
+    "07/10/2016",
+    "WT/ACC/SPEC/COM/1",
+    "(+",
+    "revisions",
+    ")",
+    "Services Offer(s)",
+    "07/10/2016",
+    "WT/ACC/SPEC/COM/2",
+    "(+",
+    "revisions",
+    ")",
+    "Register of Bilateral Market Access Agreements",
+    "Draft Goods Schedule",
+    "27/03/2023",
+    "WT/ACC/SPEC/COM/6",
+    "(+",
+    "revisions",
+    ")",
+    "Draft Services Schedule",
+    "27/03/2023",
+    "WT/ACC/SPEC/COM/7",
+    "(+",
+    "revisions",
+    ")",
+    "Goods and Services Technical Verification Meetings",
+    "On goods and services",
+    "04/05/2023",
+    "IV. Summary of Final Meeting of the Working Party",
+    "V. Accession Package (�Terms of Accession�, de-restricted)",
+    "Ministerial Conference/General Council Decision on the Accession",
+    "04/03/2024",
+    "WT/MIN(24)/31; WT/L/1186",
+    "Protocol of Accession",
+    "04/03/2024",
+    "WT/MIN(24)/31; WT/L/1186",
+    "Report of the Working Party",
+    "18/01/2024",
+    "WT/ACC/COM/51; WT/MIN(24)/3",
+    "Goods Schedule (Schedule of Concessions and Commitments Annexed to the GATT 1994)",
+    "18/01/2024",
+    "WT/ACC/COM/51/Add.1; WT/MIN(24)/3/Add.1",
+    "Services Schedule (Schedule of Specific Commitments Annexed to the GATS)",
+    "18/01/2024",
+    "WT/ACC/COM/51/Add.2; WT/MIN(34)/3/Add.2",
+    "VI. Accessions Commitments Database (ACDB)",
+    "Specific Accession Commitments",
+    "VII. Instrument of Acceptance",
+    "Notification of Acceptance and Entry Into Force of the Protocol of Accession",
+    "22/07/2024",
+    "News item",
+    "VIII. Date of Membership",
+    "21/08/2024",
+    "165th WTO member",
+    "News item",
+    "IX. Since 1995, this is the…",
+    "37th economy that joined the WTO pursuant to Article XII of the Marrakesh Agreement.",
+    "All",
+    "documents on the accession of Comoros in Documents Online by date of circulation",
+    "help",
+    "Note:",
+    "The de-restriction of documents is a key component of the transparency obligations of the Multilateral Trading System. Paragraphs 1 and 2(e) of the Ministerial Council Decision",
+    "WT/L/452",
+    "of 14 May 2002 provide that “documents relating to working parties on accession shall be restricted and shall be automatically de-restricted upon the adoption of the report of the working party” by the Ministerial Conference/General Council. The time of completion of the de-restriction process depends on the amount and complexities of the documents involved. Prior to 2002, the de-restriction of accession-related documents was governed by a different set of rules (i.e. General Council Decision",
+    "WT/L/160/Rev.1",
+    "of 26 July 1996), which only affect documents circulated prior to 2002."
+  ],
+  "raw_text": "WTO | Accessions: Comoros\nhome\nwto membership\naccessions\ncomoros\nACCESSIONS\nComoros\nThis page gathers key information on Comoros' negotiations to join the WTO. Comoros became the 165th WTO member on 21 August 2024.\nPage for Comoros as a Member\nProfiles\nJargon buster\nUser guide to WTO Accession Jargon\nNews\nCurrent status in the accession process\nFormal working party meetings\nPhotos\nMore photos\nProblems viewing this page?\nIf so, please contact\n[email protected]\ngiving details of the operating system and web browser you are using.\nComoros' Timeline\nI. Overview\nApplication received\n22/02/2007\nWT/ACC/COM/1\nAccession Working Party established\n09/10/2007\nWT/GC/M/110\nTerms of reference & accession Working Party membership\n11/10/2007\nWT/ACC/COM/2\n(+\nrevisions\n)\nChairperson of the Accession Working Party\n2nd\n03/2021 — present\nAmbassador Omar ZNIBER (Morocco)\n1st\n10/2013 — 12/2020\nAmbassador Luis Enrique CHÁVEZ BASAGOITIA (Peru)\nFormal Meetings of the Working Party\nDate of the meeting\nConvening notice\nStatement(s) by the Head of the Delegation\nStatement(s) by Working Party members\nDelegation list\nOther documents for the meeting\nNews item\n1st\n02/12/2016\n—\nDocuments\nNews item\n2nd\n01/06/2017\n—\nDocuments\nNews item\n3rd\n12/10/2017\n—\nDocuments\nNews item\n4th\n28/03/2018\n—\nDocuments\nNews item\n5th\n14/09/2020\n—\nDocuments\nNews item\n6th\n21/09/2021\n—\nDocuments\nNews item\n7th\n19/05/2022\n—\nDocuments\nNews item\n8th\n19/01/2023\n—\nDocuments\nNews item\n9th\n05/10/2023\n—\nDocuments\nNews item\n10th\n09/01/2024\n—\nDocuments\nNews item\nInformal Meetings of the Working Party\nDate of the meeting\nConvening fax\nStatement(s) by the Head of the Delegation\n—\n—\n—\n—\nPlurilateral Meetings\nDate of the meeting\nConvening fax\nStatement(s) by the Head of the Delegation\n—\n—\n—\n—\nII. Multilateral Negotiations\nMemorandum on the Foreign Trade Regime (MFTR)\n25/10/2013\nWT/ACC/COM/3\nInitial cycle(s) of Questions and Replies, following the circulation of the MFTR\n07/10/2016\nWT/ACC/COM/14\nFactual Summary of Points Raised\n26/04/2017\nAdditional Questions & Replies\n28/04/2017\nWT/ACC/COM/17\n01/09/2017\nWT/ACC/COM/21\n11/09/2017\nWT/ACC/COM/22\n20/02/2018\nWT/ACC/COM/24\n23/06/2020\nWT/ACC/COM/27\n21/06/2021\nWT/ACC/COM/30\n24/03/2022\nWT/ACC/COM/31\n05/05/2022\nWT/ACC/COM/34\n14/10/2022\nWT/ACC/COM/38\n06/09/2023\nWT/ACC/COM/42\n06/12/2023\nWT/ACC/COM/48\n06/12/2023\nWT/ACC/COM/49\nElements of a Draft Report of the Working Party\n01/09/2017\nWT/ACC/SPEC/COM/4\nDraft Report of the Working Party\n22/02/2018\nWT/ACC/SPEC/COM/5\n(+\nrevisions\n)\nAgriculture\n(\nWT/ACC/22/Add.1\n), including Questions and Replies\n07/10/2016\nWT/ACC/SPEC/COM/3\n(+\nrevisions\n)\nSPS Checklist\n(\nWT/ACC/22/Add.2\n)\n07/10/2016\nWT/ACC/COM/11\nTBT Checklist\n(\nWT/ACC/22/Add.2\n)\n07/10/2016\nWT/ACC/COM/7\nTRIPS Questionnaire\n(\nWT/ACC/22/Add.2\n)\n07/10/2016\nWT/ACC/COM/8\n(+\nrevisions\n)\nImport Licensing Procedures Questionnaire\n(\nWT/ACC/22\n+\nrevisions\n)\n07/10/2016\nWT/ACC/COM/5\n(+\nrevisions\n)\nCustoms Valuation Checklist\n(\nWT/ACC/22\n+\nrevisions\n)\n07/10/2016\nWT/ACC/COM/6\nState-Trading Questionnaire\n(\nWT/ACC/22\n+\nrevisions\n)\n07/10/2016\nWT/ACC/COM/10\n(+\nrevisions\n)\nDraft Subsidies Notification\n(\nWT/ACC/22/Add.2\n)\nComprehensive Legislative Action Plan (LAP)\n07/10/2016\nWT/ACC/COM/9\n(+\nrevisions\n)\nRule-specific Action Plans\n15/09/2017\nWT/ACC/COM/23\n(+\nrevisions\n)\nLegislation and implementing regulations\nClick for details\nHide details\nLegislation notice\nNotified legislation\n01/11/2013\nWT/ACC/COM/4\nCustoms Code (Ordinance No. 92-008/PR of 7 September 1992)\nCustoms Code, updated 2002\n07/10/2016\nWT/ACC/COM/12\nLaw on the Investment Code;\nDecree No. 08-063/PR on the Establishment of a National Investment Promotion Agency, dated 5 June 2008;\nDecree No. 12-094/PR promulgating Law No. 11-024-AU of 29 December 2011, Tourism;\nOrder No. 13-002 containing the statutes of the National Tourism Office;\nLaw on Economic Citizenship in the Union of the Comoros;\nLaw No. 13-/AU on Competition in the Union of the Comoros;\nCompendium of texts relating to the banking sector;\nDecree No. 15-240/PR promulgating Law No. 15-012/AU of 28 December 2015 containing the Finance Law for the financial year 2016;\nUniform Act on Arbitration under the OHADA Treaty;\nOrder No. 04-005/VP on the Creation of the National Development and Trade Policy Forum (FNDPC) responsible for the negotiation of EPAs;\nUniform Act relating to the Commercial Companies and Economic Interest Groups, adopted on 17 April 1997 and published in Official Journal OHADA No. 2 of 1 October 1997;\nRules of Mediation of the Court of Arbitration of the Comoros (CACOM);\nDecree No. 11-151/PR promulgating Law No. 11-007bis/AU of 3 May 2011 on the General Tax Code;\nOrdinance on the Customs Code No. 92-008/PR of 7 September 1992;\nCOMESA Rules of Origin;\nGovernment Procurement Code dated 4 February 2012;\nAct of the Bangui Agreement Establishing the African Intellectual Property Organization (OAPI); dated 14 December 2015;\nDecree No. 10-173/PR on the Establishment, Powers, Organization and Operation of the Comorian Intellectual Property Office (OCPI), dated 26 November 2010;\nLaw No. 86-017 on the Urban Planning and Habitat Code;\nTrade Agreement between the Comorian State and the Democratic Republic of Madagascar;\nCooperation Framework Agreement between the Government of the United Republic of Tanzania and the Government of the Union of the Comoros;\nDecree No. 99-087/CE on the creation, mandate and organization of the consumer product standardization and quality service, dated 22 July 1999;\nDecree No. 08-064/PR laying down the procedure for the granting of benefits under the Investment Code, dated 5 June 2008;\nLaw of 11 March 1957 on literary and artistic property, made applicable in the Comoros by order of 8 April 1957;\nOrder No. 09-013/VP-MAPEEIA/CAB creating the National Codex Alimentarius Committee;\nLaw No. 95-009 of 20 June 1995 on the creation, organization and operation of the National Institute for Research in Agriculture, Fisheries and the Environment (INRAPE);\nDecree No. 13-007/PR promulgating Law No. 12-016/AU of 20 December 2012 on the Metrology Law;\nDecree No. 06-220/PR promulgating Organic Law No. 06-10/AU of 2 December 2006 on plant protection in the Comoros;\nDecree No. 87-018/PR regulating animal health protection in the Federal Islamic Republic of the Comoros;\nCooperation agreement in the fields of trade between the Government of the State of Kuwait and the Government of the Union of the Comoros; and\nTechnical cooperation protocol between the Union of the Comoros and the Government of the Republic of Turkey.\n20/02/2017\nWT/ACC/COM/16\nGeneral Agreement for Economic, Technical and Commercial Cooperation among Member States of the Organization of the Islamic Conference\nTreaty Establishing the Common Market for Eastern and Southern Africa (COMESA)\nCustoms Code of the Union of the Comoros, 2015\nCompendium of texts on the exercise of banking and financial activities, Central Bank of the Comoros, dated 10 December 2015\nOrder No. 09-013/VP establishing the National Codex Alimentarius Committee\nLaw No. 95-009/AF on the creation, organization and operation of the National Institute for Research in Agriculture, Fisheries and the Environment (INRAPE)\nDecree No. 13-007/PR implementing Law No. 12-16/AU of 20 December 2012 on metrology\nDecree No. 06-220/PR implementing Organic Law No. 06-010/AU of 2 December 2006 establishing plant protection in the Comoros\nDecree No. 87-018/PR regulating animal health protection in the Federal Islamic Republic of the Comoros\nDecree No. 10/173/PR of 26 November 2010 on the establishment, powers, organization and operation of the Comorian Intellectual Property Office\nDecree No. 09-065/PR of 23 May 2009 on the creation, organization, and operation of the National Information and Communications Technologies Regulatory Authority\nLaw No. 12-018/AU of 25 December 2012 on food legislation\nLaw No. 06 010/AU of 2 December 2006 establishing the finance law of the Union of the Comoros for 2006\nPartnership Agreement in the fisheries sector between the European Community and the Union of the Comoros of 24 November 2004\n26/04/2017\nWT/ACC/COM/16/Add.1\nDecree No. 10/173/PR of 26 November 2010 on the establishment, powers, organization and operation of the Comorian Intellectual Property Office\nDecree No. 09-065/PR of 23 May 2009 on the creation, organization, and operation of the National Information and Communications Technologies Regulatory Authority\nLaw No. 12-018/AU of 25 December 2012 on food legislation\nLaw No. 06 010/AU of 2 December 2006 establishing the finance law of the Union of the Comoros for 2006\n16/05/2017\nWT/ACC/COM/18\nLaw No. 12-016/AU of 20 December 2012 on metrology\nDecree No. 15-052/PR of 15 April 2015 on ascertaining violations of the sanitary regulations and administrative measures taken in respect of the sale and safety of fishery products\nPreliminary draft decree on ascertaining violations of the sanitary regulations and administrative measures taken in respect of the sale and safety of fishery products, dated 6 July 2015\nDecree No. 15-050/PR of 15 April 2015, implementing Law No. 07-011/AU of 29 August 2007 on the Fisheries and Aquaculture Code of the Union of the Comoros\nDraft decree on the revision of Decree No. 15-050/PR of 15 April 2015 implementing Law No. 07-011/AU of 29 August 2007 on the Fisheries and Aquaculture Code of the Union of the Comoros, dated 5 March 2017\nDecree No. 99-087/CE of 22 July 1999 on the creation, mandate and organization of the consumer products standardization and quality service\nOrder No. 17-/VP-MEPEIATISPAF/CAB of 10 May 2017 on the establishment of a trade information system and a trade enquiry point within the Foreign Trade Directorate\nDraft law revising Law No. 07-010/AU of 31 August 2007 on the Investment Code, dated 1 May 2016 (explanatory note in Annex)\nDraft law on trade defence measures against unlawful business practices\nDraft law on the management of pesticides in the Comoros\nDraft law on phytosanitary protection in the Comoros\nDraft law on the National System of Protected Areas, dated 23 March 2017\nDraft decree establishing the composition and operating procedures of the National Competition Commission\nDraft decree creating the National Codex Alimentarius Committee (CNCA)\nDraft order on procedures for the payment of annual small-scale fishing licence fees, dated 4 April 2017\nPreliminary draft decree establishing the National Fishery Product Quality Control and Certification Office (ONCQCPH), dated 31 March 2015\nPreliminary draft order establishing the rules of hygiene applicable to fishery products for export to the European Union, dated 13 March 2015\nPreliminary draft order on official controls on fishery products for export to the European Union, dated 13 March 2015\nPreliminary draft order on the applicable microbiological criteria, dated 13 March 2015\nPreliminary draft order on the sampling methods to be used for the analysis of certain contaminants in fishery products, dated 13 March 2015\nPreliminary draft order on the quality of water for human consumption, dated 13 March 2015\nPreliminary draft order on maximum authorized limits for certain residues and contaminants in fishery products, dated 13 March 2015\n28/08/2017\nWT/ACC/COM/19\nLaw No. 17-007/AU of 19 June 2017 on the establishment, organization and functioning of commercial courts in the Union of the Comoros\nRevised Uniform Act on Commercial Companies and Economic Interest Groups of the Organization for the Harmonization of Business Law in Africa (OHADA), 2014\nRules of Arbitration of the Court of Arbitration of the Comoros (CACOM)\nRules of Mediation of the Court of Arbitration of the Comoros (CACOM)\nDecree No. 13-087/PR of 2 August 2013 promulgating Law No. 13-005/AU on the Regulations governing the General Tax and Property Administration (AGID)\nDecree No. 16-275/PR of 31 December 2016 promulgating Law No.16-003/AU of 29 December 2016 containing the Finance Law for financial year 2017\nDecree No. 12-210/PR of 2 December 2012 establishing the National Standards Council (CNN)\nOrder No. 14-028/MPEEIA/CAB appointing the members of the National Standards Council\nDecision No. 12-155/CFBECIPPIPE/CAB of 25 August 2012 establishing the list of staple products subject to approval and price control\n28/08/2017\nWT/ACC/COM/20\nTreaty establishing the Common Market for Eastern and Southern Africa (COMESA)\nTreaty establishing the East African Community (EAC)\n22/02/2018\nWT/ACC/COM/25\nLaw No. 17-011/AU prohibiting the production, import, marketing and distribution of non-biodegradable plastic bags and wrapping\nDecree No. 17-080/PR of 10 July 2017 on the organization and working arrangements of the National Competition Commission\nDecree No. 17-129/PR of 30 December 2017 promulgating Law No. 17-018/AU of 25 December 2017 authorizing the President of the Union of the Comoros to ratify the Bangui Agreement Relating to the Creation of an African Intellectual Property Organization, Act of 14 December 2015\nNotes of Ratification No. 18-002/PR of 3 January 2018 of the Bangui Agreement Relating to the Creation of an African Intellectual Property Organization, Act of 14 December 2015\nDraft Law on copyright and neighbouring rights within the Union of the Comoros\n20/04/2020\nWT/ACC/COM/26\nDecree No. 17-011/PR of 24 January 2017 on the National Drug and Medical Evacuation Agency\nOrder No. 18-016/VP-MEEIATISPAF/CAB of 16 March 2018 designating a WTO TBT national enquiry point\nOrder No. 19-001/MEIEIETAPPG/CAB of 6 January 2020 on the structure of the WTO National Committee on Technical Barriers to Trade\nDraft law on the Investment Code\nDraft law governing foreign trade in the Union of the Comoros\nExplanatory text: draft orders on the implementation of certain provisions of the new Customs Code of the Union of the Comoros\nDraft orders on the implementation of certain provisions of Law No. 15-016/AU of 28 December 2015 establishing the Customs Code of the Union of the Comoros\nDraft order laying down conditions for exercising the right to settlement\nDraft order establishing the procedure for authorizing the handling of goods placed in customs warehouses\nDraft order establishing shorter or extended time frames for filing detailed declarations\nDraft order establishing implementing provisions on customs debt\nDraft order establishing time frames and conditions for unloading and transhipment operations involving ships and aircraft\nDraft order establishing rules for implementing the warehouse, clearance area and container terminal regime\nDraft order establishing rules for implementing the ordinary law customs transit procedure and related transit bond provisions\nDraft order establishing procedures for the Comorianization of ships\nDraft order on the destination of abandoned, seized or confiscated goods and goods destroyed upon request\nDraft order establishing the concession procedure and operating conditions for customs warehouses (public or private)\nDraft order establishing the concession procedure and operating conditions for special warehouses used to store petroleum products\nDraft order laying down conditions for the application of Customs Code Article 155 on relief consignments\nDraft order laying down conditions for sampling in the context of the right to access premises used for professional purposes\nDraft order laying down conditions for filing customs declarations electronically\nDraft order laying down conditions for the use and functioning of simplified clearance procedures\nDraft order on the temporary admission procedure\nDraft order on public auctions\nDraft order on customs value determination\nService note of 13 March 2018 on the discontinuation of the use of ASYCUDA++\n17/06/2021\nWT/ACC/COM/28\nLaw No. 17-004/AU of 10 June 2017 on plant protection in the Comoros\nLaw No. 17-005/AU of 10 June 2017 on food legislation in the Union of the Comoros\nDecree No. 11-147/PR of 21 July 2011 enacting Law No. 11-005/AU of 7 April 2011 on decentralization within the Union of the Comoros\nDecree No. 20-093/PR of 2 July 2020 enacting Law No. 20-004/AU of 23 June 2020 on copyright and neighbouring rights in the Union of the Comoros\nDecree No. 20-164/PR of 28 December 2020 enacting Law No. 20-020/AU of 12 December 2020 on the organization of the judiciary in the Union of the Comoros\nDecree No. 21-006/PR of 30 January 2021 enacting Law No. 20-035/AU of 28 December 2020 on the Investment Code\nOrder No. 19-032/MFBSB/CAB of 8 October 2019 laying down the conditions for the application of Customs Code Article 155 on relief consignments\nOrder No. 19-033/MFBSB/CAB of 8 October 2019 establishing time frames and conditions for unloading and transhipment operations involving ships and aircraft\nOrder No. 19-034/MFBSB/CAB of 8 October 2019 establishing the concession procedure and operating conditions for special warehouses used to store petroleum products\nOrder No. 19-035/MFBSB/CAB of 8 October 2019 establishing rules for implementing the ordinary law customs transit procedure and related transit bond provisions\nOrder No. 19-036/MFBSB/CAB of 8 October 2019 on public auction\nOrder No. 19-037/MFBSB/CAB of 8 October 2019 establishing shorter or extended time frames for filing detailed declarations\nOrder No. 19-038/MFBSB/CAB of 8 October 2019 establishing the concession procedure and operating conditions for customs warehouses (public or private)\nOrder No. 19-039/MFBSB/CAB of 8 October 2019 laying down conditions for the use and functioning of simplified clearance procedures\nOrder No. 19-040/MFBSB/CAB of 8 October 2019 on the temporary admission procedure\nOrder No. 19-041/MFB/CAB of 8 October 2019 establishing rules for implementing the warehouse, clearance area and container terminal regime\nOrder No. 19-043/MFBSB/CAB of 8 October 2019 laying down conditions for filing customs declarations electronically\nOrder No. 19-044/MFBSB/CAB of 8 October 2019 on the destination of abandoned, seized or confiscated goods and goods destroyed upon request\nOrder No. 19-046/MFBSB/CAB of 8 October 2019 establishing the procedure for authorizing the handling of goods placed in customs warehouses\nOrder No. 19-047/MFBSB/CAB of 8 October 2019 laying down conditions for exercising the right to settlement\nOrder No. 19-048/MFBSB/CAB of 8 October 2019 laying down conditions for sampling in the context of the right to access premises used for professional purposes\nOrder No. 19-049/MFBSB/CAB of 8 October 2019 on customs value determination\nNotes of ratification No. 20-534/PR of 8 December 2020 of the Performances and Phonograms Treaty (WPPT), known as the Internet Treaty\nNotes of ratification No. 20-536/PR of 8 December 2020 of the Marrakesh Treaty to Facilitate Access to Published Works for Persons Who Are Blind, Visually Impaired, or Otherwise Print Disabled\nNotes of ratification No. 20-538/PR of 8 December 2020 of the Beijing Treaty on Audiovisual Performances\n24/03/2022\nWT/ACC/COM/32\nOrder No. N21-113/MAPETA/CAB of 26 November 2021 repealing the order prohibiting imports of Zea Mays corn\nOrder No. 21-060/MFBSB/CAB of 29 November 2021 establishing the timetable for dismantling certain fiscal and parafiscal taxes at the customs cordon\nCircular Letter No. 007/2009/COB on foreign exchange transactions (purchases and sales) in EUR and USD\nService Note No. 20-011/MEIEIETAPPG/SG of 5 March 2021 on the suppression of professional cards\nRules of Procedure of the National Competition Commission\n14/09/2022\nWT/ACC/COM/36\nDraft Law supplementing and amending certain provisions of the Customs Code regarding the\ncustoms valuation of goods\n13/10/2022\nWT/ACC/COM/37\nDraft decree No. 22 -/PR on procedures for technical import and export controls, and the bodies authorized to carry out such controls\nDraft decree No. 22 -/MEIIE/CAB establishing an Anti-dumping and Subsidies Committee\nDraft decree No. 22 -/MEIIE/CAB on procedures, conditions and implementation methods for anti-dumping and countervailing measures\nDraft decree No. 22 -/MEIEIE/CAB on conditions for entry in the registers of importers and exporters\nDraft decree No. 22 -/MEIEIE/CAB on import and export declarations\nDraft decree No. 22 -/MEIEIE/CAB on special import and export authorizations\nDraft decree No. 22 -/MEIEIE/CAB on products excluded from the import and export regime\nDraft Law on the Livestock Code\n12/06/2023\nWT/ACC/COM/39\nDecision No. 22-08/MFBSB/DGD on the migration from the 2017 version of the Harmonized System (HS) to the new version, HS 2022\nService Note No. 23-008/MEIIIE/SG of 28 February 2023 on the Notification Authority and the Notification Enquiry Point\nService Note No. 22-028/MEIIIE/DG of 18 October 2022 on the suppression of the professional card\nDraft Law No. 22-_____ /AU supplementing and amending Customs Code provisions relating to the customs valuation of goods\nOpinion No. 06/2017/AC of the Common Court of Justice and Arbitration of the Organization for the Harmonization of Business Law in Africa (OHADA)\nExplanatory Note on the OHADA regime applicable to branches\n11/07/2023\nWT/ACC/COM/41\nDecree No. 23-060/PR of 30 June 2023 on the new statutes for the National Office for the Importation and Marketing of Rice (ONICOR)\nPreliminary draft law No. 23-_____ /AU supplementing and amending Customs Code provisions relating to the valuation of goods for customs purposes and implementation of the procedure for electronic advance transmission of the manifest\nDraft Order No. 18- /VP/-MEEIATISPAF/CAB on the establishment, composition and mission of the WTO National Committee on Technical Barriers to Trade (CNOTC-OTC)\nDraft Order No. 23- /MFBSB/CAB abolishing the fee due to the Chambers of Commerce, Industry and Agriculture (CCIA) at the customs cordon\n18/09/2023\nWT/ACC/COM/43\nDraft Law No. -/AU on copyright and related rights in the Union of the Comoros\nDraft Decision No. 23- /MFBSB/DGD amending and supplementing certain provisions of the Customs Code relating to the transaction value in application of Decision 4.1 of the Technical Committee on Customs Valuation On the Valuation of Carrier Media Bearing Software for Data Processing Equipment\n18/10/2023\nWT/ACC/COM/44\nDecree No. 23-101/PR enacting Law No. 23-011/AU of 27 June 2023 on preventing and combating corruption\nOrder No. 23-544/MFBSB/CAB of 3 October 2023 abolishing the fee due to the Chambers of Commerce, Industry and Agriculture (CCIA) at the customs cordon\nOpinion No. 002/2016 of 18 October 2016 of the Common Court of Justice and Arbitration of OHADA — Opinion Request No. 01/2016/AC of 18 July 2016 from the Chair of the OHADA Council of Ministers on the interpretation of Articles 120 and 916 of the Uniform Act on Commercial Companies and Economic Interest Groups of 30 January 2014\n26/10/2023\nWT/ACC/COM/45\nPreliminary Draft Law on the Livestock Code\n14/11/2023\nWT/ACC/COM/46\nOrder No. 22 013/MFBSB/CAB of 2 March 2022 amending certain provisions of Order No. 21 060/MFBSB/CAB of 29 November 2021 establishing the timetable for dismantling certain fiscal and parafiscal taxes at the customs cordon\n08/01/2024\nWT/ACC/COM/50\nLaw No. 23- ___/AU relating to the Finance Law for 2024\nLaw No. 23- ___/AU amending and supplementing certain provisions of Law No. 15- 016/AU of 28 December 2015 establishing the Customs Code of the Comoros\nOrder No. 23- ___/MFBSB/CAB of 1 December 2023 amending certain provisions of Order No. 22- 013/MFBSB/CAB of 2 March 2022 establishing the timetable for dismantling certain fiscal and parafiscal taxes at the customs cordon\nDecision No. 23- 61/MFBSB/DGD of 1 December 2023 applying certain provisions of the Customs Code relating to the transaction value, in application of WTO Decision 4.1 on the Valuation of Carrier Media Bearing Software for Data Processing Equipment\nConsultation documents\nClick for details\nHide details\nConsultation notice\nNotified consultation document\n07/10/2016\nWT/ACC/COM/13\nStrategy for Accelerated Growth and Sustainable Development (SCA2D) 2015-2019;\nDiagnostic Trade Integration Study, December 2007\n20/02/2017\nWT/ACC/COM/15\nDiagnostic Trade Integration Study for the Union of the Comoros (DTIS 2015-2019), interim report, April 2015\n17/06/2021\nWT/ACC/COM/29\nNational Quality Policy of the Union of the Comoros of December 2020\nNational Justice Sector Policy (2016-2025) of December 2015\n24/03/2022\nWT/ACC/COM/33\nAccession de l'union des Comores � l'OMC: Plan pour l�Assistance Technique et Besoins en Renforcement des Capacit�s\nPlan Comores �mergent 2030\n12/06/2023\nWT/ACC/COM/40\nOIE Performance of Veterinary Services (PVS) Evaluation Report of the Union of the Comoros\nPVS Gap-Analysis Report of the Union of the Comoros\nTowards the liberalization of ordinary rice imports in the Union of the Comoros, World Bank Group\nProgress on implementation of the Trade Facilitation Agreement and the Agreement on the Application of Sanitary and Phytosanitary Measures of the WTO in the Union of the Comoros\n01/12/2023\nWT/ACC/COM/47\nNote by the Directorate-General of Taxation on the Introduction of Value Added Tax, N� 23/MFBSB/DGI/M dated 30 November 2023\nIII. Bilateral Market Access Negotiations\nGoods Offer(s)\n07/10/2016\nWT/ACC/SPEC/COM/1\n(+\nrevisions\n)\nServices Offer(s)\n07/10/2016\nWT/ACC/SPEC/COM/2\n(+\nrevisions\n)\nRegister of Bilateral Market Access Agreements\nDraft Goods Schedule\n27/03/2023\nWT/ACC/SPEC/COM/6\n(+\nrevisions\n)\nDraft Services Schedule\n27/03/2023\nWT/ACC/SPEC/COM/7\n(+\nrevisions\n)\nGoods and Services Technical Verification Meetings\nOn goods and services\n04/05/2023\nIV. Summary of Final Meeting of the Working Party\nV. Accession Package (�Terms of Accession�, de-restricted)\nMinisterial Conference/General Council Decision on the Accession\n04/03/2024\nWT/MIN(24)/31; WT/L/1186\nProtocol of Accession\n04/03/2024\nWT/MIN(24)/31; WT/L/1186\nReport of the Working Party\n18/01/2024\nWT/ACC/COM/51; WT/MIN(24)/3\nGoods Schedule (Schedule of Concessions and Commitments Annexed to the GATT 1994)\n18/01/2024\nWT/ACC/COM/51/Add.1; WT/MIN(24)/3/Add.1\nServices Schedule (Schedule of Specific Commitments Annexed to the GATS)\n18/01/2024\nWT/ACC/COM/51/Add.2; WT/MIN(34)/3/Add.2\nVI. Accessions Commitments Database (ACDB)\nSpecific Accession Commitments\nVII. Instrument of Acceptance\nNotification of Acceptance and Entry Into Force of the Protocol of Accession\n22/07/2024\nNews item\nVIII. Date of Membership\n21/08/2024\n165th WTO member\nNews item\nIX. Since 1995, this is the…\n37th economy that joined the WTO pursuant to Article XII of the Marrakesh Agreement.\nAll\ndocuments on the accession of Comoros in Documents Online by date of circulation\nhelp\nNote:\nThe de-restriction of documents is a key component of the transparency obligations of the Multilateral Trading System. Paragraphs 1 and 2(e) of the Ministerial Council Decision\nWT/L/452\nof 14 May 2002 provide that “documents relating to working parties on accession shall be restricted and shall be automatically de-restricted upon the adoption of the report of the working party” by the Ministerial Conference/General Council. The time of completion of the de-restriction process depends on the amount and complexities of the documents involved. Prior to 2002, the de-restriction of accession-related documents was governed by a different set of rules (i.e. General Council Decision\nWT/L/160/Rev.1\nof 26 July 1996), which only affect documents circulated prior to 2002."
+}

@@ -1,0 +1,1440 @@
+{
+  "source_id": "wto_timor_leste",
+  "url": "https://www.wto.org/english/thewto_e/acc_e/a1_timor_leste_e.htm",
+  "cutoff": "2026-12-04",
+  "parser": "wto_html",
+  "table_rows": [
+    {
+      "row_index": 0,
+      "cells": [
+        "Application received",
+        "07/04/2015",
+        "WT/ACC/TLS/1"
+      ],
+      "date_iso": null,
+      "raw_row": "Application received | 07/04/2015 | WT/ACC/TLS/1"
+    },
+    {
+      "row_index": 1,
+      "cells": [
+        "Accession Working Party established",
+        "07/12/2016",
+        "WT/GC/M/165"
+      ],
+      "date_iso": null,
+      "raw_row": "Accession Working Party established | 07/12/2016 | WT/GC/M/165"
+    },
+    {
+      "row_index": 2,
+      "cells": [
+        "Terms of reference & accession Working Party membership",
+        "16/12/2016",
+        "WT/ACC/TLS/2 (+ revisions )"
+      ],
+      "date_iso": null,
+      "raw_row": "Terms of reference & accession Working Party membership | 16/12/2016 | WT/ACC/TLS/2 (+ revisions )"
+    },
+    {
+      "row_index": 3,
+      "cells": [
+        "Chairperson of the Accession Working Party",
+        "",
+        ""
+      ],
+      "date_iso": null,
+      "raw_row": "Chairperson of the Accession Working Party |  | "
+    },
+    {
+      "row_index": 4,
+      "cells": [
+        "2nd",
+        "03/2019 — present",
+        "H.E. Mr. Rui Macieira (Portugal)"
+      ],
+      "date_iso": null,
+      "raw_row": "2nd | 03/2019 — present | H.E. Mr. Rui Macieira (Portugal)"
+    },
+    {
+      "row_index": 5,
+      "cells": [
+        "1st",
+        "09/2017 — 12/2018",
+        "H.E. Mr. Pedro Nuno B�rtolo (Portugal)"
+      ],
+      "date_iso": null,
+      "raw_row": "1st | 09/2017 — 12/2018 | H.E. Mr. Pedro Nuno B�rtolo (Portugal)"
+    },
+    {
+      "row_index": 6,
+      "cells": [
+        "Formal Meetings of the Working Party",
+        "Date of the meeting",
+        "Convening notice",
+        "Statement(s) by the Head of the Delegation",
+        "Statement(s) by Working Party members",
+        "Delegation list",
+        "Other documents for the meeting",
+        "News item"
+      ],
+      "date_iso": null,
+      "raw_row": "Formal Meetings of the Working Party | Date of the meeting | Convening notice | Statement(s) by the Head of the Delegation | Statement(s) by Working Party members | Delegation list | Other documents for the meeting | News item"
+    },
+    {
+      "row_index": 7,
+      "cells": [
+        "1st",
+        "01/10/2020",
+        "",
+        "",
+        "—",
+        "",
+        "Documents",
+        "News item"
+      ],
+      "date_iso": null,
+      "raw_row": "1st | 01/10/2020 |  |  | — |  | Documents | News item"
+    },
+    {
+      "row_index": 8,
+      "cells": [
+        "2nd",
+        "29/07/2021",
+        "",
+        "",
+        "—",
+        "",
+        "Documents",
+        "News item"
+      ],
+      "date_iso": null,
+      "raw_row": "2nd | 29/07/2021 |  |  | — |  | Documents | News item"
+    },
+    {
+      "row_index": 9,
+      "cells": [
+        "3rd",
+        "29/04/2022",
+        "",
+        "",
+        "—",
+        "",
+        "Documents",
+        "News item"
+      ],
+      "date_iso": null,
+      "raw_row": "3rd | 29/04/2022 |  |  | — |  | Documents | News item"
+    },
+    {
+      "row_index": 10,
+      "cells": [
+        "4th",
+        "30/09/2022",
+        "",
+        "",
+        "—",
+        "",
+        "Documents",
+        "News item"
+      ],
+      "date_iso": null,
+      "raw_row": "4th | 30/09/2022 |  |  | — |  | Documents | News item"
+    },
+    {
+      "row_index": 11,
+      "cells": [
+        "5th",
+        "20/04/2023",
+        "",
+        "",
+        "—",
+        "",
+        "Documents",
+        "News item"
+      ],
+      "date_iso": null,
+      "raw_row": "5th | 20/04/2023 |  |  | — |  | Documents | News item"
+    },
+    {
+      "row_index": 12,
+      "cells": [
+        "6th",
+        "11/10/2023",
+        "",
+        "",
+        "—",
+        "",
+        "Documents",
+        "News item"
+      ],
+      "date_iso": null,
+      "raw_row": "6th | 11/10/2023 |  |  | — |  | Documents | News item"
+    },
+    {
+      "row_index": 13,
+      "cells": [
+        "7th",
+        "11/01/2024",
+        "",
+        "",
+        "—",
+        "",
+        "Documents",
+        "News item"
+      ],
+      "date_iso": null,
+      "raw_row": "7th | 11/01/2024 |  |  | — |  | Documents | News item"
+    },
+    {
+      "row_index": 14,
+      "cells": [
+        "Informal Meetings of the Working Party",
+        "Date of the meeting",
+        "Convening fax",
+        "Statement(s) by the Head of the Delegation"
+      ],
+      "date_iso": null,
+      "raw_row": "Informal Meetings of the Working Party | Date of the meeting | Convening fax | Statement(s) by the Head of the Delegation"
+    },
+    {
+      "row_index": 15,
+      "cells": [
+        "—",
+        "—",
+        "—",
+        "—"
+      ],
+      "date_iso": null,
+      "raw_row": "— | — | — | —"
+    },
+    {
+      "row_index": 16,
+      "cells": [
+        "Plurilateral Meetings",
+        "Date of the meeting",
+        "Convening fax",
+        "Statement(s) by the Head of the Delegation"
+      ],
+      "date_iso": null,
+      "raw_row": "Plurilateral Meetings | Date of the meeting | Convening fax | Statement(s) by the Head of the Delegation"
+    },
+    {
+      "row_index": 17,
+      "cells": [
+        "—",
+        "—",
+        "—",
+        "—"
+      ],
+      "date_iso": null,
+      "raw_row": "— | — | — | —"
+    },
+    {
+      "row_index": 18,
+      "cells": [
+        "Memorandum on the Foreign Trade Regime (MFTR)",
+        "23/06/2017",
+        "WT/ACC/TLS/3 (+ corrigenda/revisions )"
+      ],
+      "date_iso": null,
+      "raw_row": "Memorandum on the Foreign Trade Regime (MFTR) | 23/06/2017 | WT/ACC/TLS/3 (+ corrigenda/revisions )"
+    },
+    {
+      "row_index": 19,
+      "cells": [
+        "Initial cycle(s) of Questions and Replies, following the circulation of the MFTR",
+        "",
+        ""
+      ],
+      "date_iso": null,
+      "raw_row": "Initial cycle(s) of Questions and Replies, following the circulation of the MFTR |  | "
+    },
+    {
+      "row_index": 20,
+      "cells": [
+        "03/06/2020",
+        "WT/ACC/TLS/4"
+      ],
+      "date_iso": null,
+      "raw_row": "03/06/2020 | WT/ACC/TLS/4"
+    },
+    {
+      "row_index": 21,
+      "cells": [
+        "Factual Summary of Points Raised",
+        "15/06/2021",
+        "JOB/ACC/TLS/4"
+      ],
+      "date_iso": null,
+      "raw_row": "Factual Summary of Points Raised | 15/06/2021 | JOB/ACC/TLS/4"
+    },
+    {
+      "row_index": 22,
+      "cells": [
+        "Additional Questions & Replies",
+        "31/05/2021",
+        "WT/ACC/TLS/16 (+ revisions )"
+      ],
+      "date_iso": null,
+      "raw_row": "Additional Questions & Replies | 31/05/2021 | WT/ACC/TLS/16 (+ revisions )"
+    },
+    {
+      "row_index": 23,
+      "cells": [
+        "28/02/2022",
+        "WT/ACC/TLS/20 (+ revisions )"
+      ],
+      "date_iso": null,
+      "raw_row": "28/02/2022 | WT/ACC/TLS/20 (+ revisions )"
+    },
+    {
+      "row_index": 24,
+      "cells": [
+        "05/08/2022",
+        "WT/ACC/TLS/24 (+ revisions )"
+      ],
+      "date_iso": null,
+      "raw_row": "05/08/2022 | WT/ACC/TLS/24 (+ revisions )"
+    },
+    {
+      "row_index": 25,
+      "cells": [
+        "Elements of a Draft Report of the Working Party",
+        "04/03/2022",
+        "WT/ACC/SPEC/TLS/4 (+ revisions )"
+      ],
+      "date_iso": null,
+      "raw_row": "Elements of a Draft Report of the Working Party | 04/03/2022 | WT/ACC/SPEC/TLS/4 (+ revisions )"
+    },
+    {
+      "row_index": 26,
+      "cells": [
+        "Draft Report of the Working Party",
+        "05/08/2022",
+        "WT/ACC/SPEC/TLS/5 (+ revisions )"
+      ],
+      "date_iso": null,
+      "raw_row": "Draft Report of the Working Party | 05/08/2022 | WT/ACC/SPEC/TLS/5 (+ revisions )"
+    },
+    {
+      "row_index": 27,
+      "cells": [
+        "Agriculture ( WT/ACC/22/Add.1 ), including Questions and Replies",
+        "",
+        ""
+      ],
+      "date_iso": null,
+      "raw_row": "Agriculture ( WT/ACC/22/Add.1 ), including Questions and Replies |  | "
+    },
+    {
+      "row_index": 28,
+      "cells": [
+        "SPS Checklist ( WT/ACC/22/Add.2 )",
+        "31/05/2021",
+        "WT/ACC/TLS/13 (+ revisions )"
+      ],
+      "date_iso": null,
+      "raw_row": "SPS Checklist ( WT/ACC/22/Add.2 ) | 31/05/2021 | WT/ACC/TLS/13 (+ revisions )"
+    },
+    {
+      "row_index": 29,
+      "cells": [
+        "TBT Checklist ( WT/ACC/22/Add.2 )",
+        "",
+        ""
+      ],
+      "date_iso": null,
+      "raw_row": "TBT Checklist ( WT/ACC/22/Add.2 ) |  | "
+    },
+    {
+      "row_index": 30,
+      "cells": [
+        "TRIPS Questionnaire ( WT/ACC/22/Add.2 )",
+        "",
+        ""
+      ],
+      "date_iso": null,
+      "raw_row": "TRIPS Questionnaire ( WT/ACC/22/Add.2 ) |  | "
+    },
+    {
+      "row_index": 31,
+      "cells": [
+        "Import Licensing Procedures Questionnaire ( WT/ACC/22 + revisions )",
+        "31/05/2021",
+        "WT/ACC/TLS/10 (+ revisions )"
+      ],
+      "date_iso": null,
+      "raw_row": "Import Licensing Procedures Questionnaire ( WT/ACC/22 + revisions ) | 31/05/2021 | WT/ACC/TLS/10 (+ revisions )"
+    },
+    {
+      "row_index": 32,
+      "cells": [
+        "Customs Valuation Checklist ( WT/ACC/22 + revisions )",
+        "26/06/2020",
+        "WT/ACC/TLS/8"
+      ],
+      "date_iso": null,
+      "raw_row": "Customs Valuation Checklist ( WT/ACC/22 + revisions ) | 26/06/2020 | WT/ACC/TLS/8"
+    },
+    {
+      "row_index": 33,
+      "cells": [
+        "State-Trading Questionnaire ( WT/ACC/22 + revisions )",
+        "",
+        ""
+      ],
+      "date_iso": null,
+      "raw_row": "State-Trading Questionnaire ( WT/ACC/22 + revisions ) |  | "
+    },
+    {
+      "row_index": 34,
+      "cells": [
+        "Draft Subsidies Notification ( WT/ACC/22/Add.2 )",
+        "",
+        ""
+      ],
+      "date_iso": null,
+      "raw_row": "Draft Subsidies Notification ( WT/ACC/22/Add.2 ) |  | "
+    },
+    {
+      "row_index": 35,
+      "cells": [
+        "Comprehensive Legislative Action Plan (LAP)",
+        "04/06/2020",
+        "WT/ACC/TLS/6 (+ revisions )"
+      ],
+      "date_iso": null,
+      "raw_row": "Comprehensive Legislative Action Plan (LAP) | 04/06/2020 | WT/ACC/TLS/6 (+ revisions )"
+    },
+    {
+      "row_index": 36,
+      "cells": [
+        "Rule-specific Action Plans",
+        "",
+        ""
+      ],
+      "date_iso": null,
+      "raw_row": "Rule-specific Action Plans |  | "
+    },
+    {
+      "row_index": 37,
+      "cells": [
+        "Technical Barriers to Trade (TBT) Agreement",
+        "31/05/2021",
+        "WT/ACC/TLS/11 (+ revisions )"
+      ],
+      "date_iso": null,
+      "raw_row": "Technical Barriers to Trade (TBT) Agreement | 31/05/2021 | WT/ACC/TLS/11 (+ revisions )"
+    },
+    {
+      "row_index": 38,
+      "cells": [
+        "Sanitary and Phytosanitary (SPS) Agreement",
+        "31/05/2021",
+        "WT/ACC/TLS/12 (+ revisions )"
+      ],
+      "date_iso": null,
+      "raw_row": "Sanitary and Phytosanitary (SPS) Agreement | 31/05/2021 | WT/ACC/TLS/12 (+ revisions )"
+    },
+    {
+      "row_index": 39,
+      "cells": [
+        "Trade-Related Aspects of Intellectual Property Rights (TRIPS)",
+        "31/05/2021",
+        "WT/ACC/TLS/14 (+ revisions )"
+      ],
+      "date_iso": null,
+      "raw_row": "Trade-Related Aspects of Intellectual Property Rights (TRIPS) | 31/05/2021 | WT/ACC/TLS/14 (+ revisions )"
+    },
+    {
+      "row_index": 40,
+      "cells": [
+        "Legislation and implementing regulations",
+        "Click for details Hide details",
+        "Legislation notice",
+        "Notified legislation"
+      ],
+      "date_iso": null,
+      "raw_row": "Legislation and implementing regulations | Click for details Hide details | Legislation notice | Notified legislation"
+    },
+    {
+      "row_index": 41,
+      "cells": [
+        "",
+        "03/06/2020",
+        "WT/ACC/TLS/5",
+        "Indonesian Civil Code S. No. 23, of April 1847 UNTAET Regulation No. 2000/8 of 25 February 2000 on “Bank Licensing and Supervision” UNTAET Regulation No. 2001/14 of 20 July 2001 on “Official Currency and Legal Tender of East Timor” UNTAET Executive Order No. 2002/12 of 18 May 2002 on “Trade of Goods Bearing the National Symbols of East Timor” Constitution of The Democratic Republic of Timor-Leste Law No. 1/2002 of 7 August 2002 on “Publication of Acts” Law No. 2/2002 of 7 August 2002 on “Interpretation of Applicable Law on 19 May 2002” Law No. 1/2003 of 10 March 2003 on “Legal Regime of Real Estate” Law No. 10/2003 of 10 December 2003 on “Interpretation of Section 1 of Law No. 2/2002, of 7 August, and Sources of Law” Law No. 5/2004 of 28 April 2004 on “Status of Members of the Parliament” Law No. 4/2005 of 7 June 2005 on “Domestic Investment” Law No. 5/2005 of 7 June 2005 on “Foreign Investment” Law No. 6/2005 of 6 July 2005 on “Regime for Licensing, Oversight and Regulation of Insurance Companies and Insurance Intermediaries” Law No. 8/2005 of 3 August 2005 on “Petroleum Taxation Law” Law No. 13/2005 of 2 September 2005 on “Petroleum Activities” Law No. 8/2008 of 30 June 2008 “Taxes and Duties Act” Law No. 6/2009 of 15 July 2009 on “First Amendment, by Parliamentary Consideration, to the Penal Code (adopted by Decree-Law No. 19/2009 of 8 April)” Law No. 11/2009 of 7 October 2009 on “Administrative Division of Territory” Law No. 4/2011 of 1 July 2011 on “Crimes of Monopolization and Speculation” Law No. 5/2011 of 15 June 2011 on “Organic Law of the Central Bank of Timor-Leste” Law No. 10/2011 of 14 September 2011 “Civil Code” Law No. 14/2011 of 28 September 2011 on “Private Investment” Law No. 17/2011 of 28 December 2011 on “Legal Regime for the Prevention of and Combat against Money Laundering and Financing of Terrorism” Law No. 4/2012 of 21 February 2012 “Labour Code” Law No. 5/2012 of 29 February 2012 on “Strike” Law No. 3/2014 of 18 June 2014 on “Creation of the Special Administrative Region Oe-Cusse Ambeno and Establishment of the Special Zone of Social Market Economy” Law No. 8/2016 of 8 July 2016 on “Consumer Protection” Law No. 10/2017 of 17 May 2017 on “Commercial Companies” Law No. 13/2017 of 5 June 2017 on “Special Regime for Determination of Ownership of Immovable Property” Law No. 15/2017 of 23 August 2017 on “Private Investment” Law No. 4/2019 of 27 August 2019 on “Special Labour and Migration Regime Applicable to the Bayu-Undan Project” Parliament Resolution No. 16/2017 of 25 July 2017 “On Ratification, for Accession, of the International Convention Establishing the World Organization for the Protection of Intellectual Property” Parliament Resolution on “Timor-Leste's accession to the 1958 New York Convention on the Recognition and Enforcement of Foreign Arbitral Awards” (draft) Decree-Law No. 2/2003 of 10 March 2003 on “Bases for the Road Transport System” Decree-Law No. 11/2003 of 29 July 2003 on “Establishment of the Bases for the Telecommunications Sector” Decree-Law No. 14/2003 of 24 September 2003 on “Public Companies” Decree-Law No. 18/2003 of 8 October 2003 on “Road Transport Contracts” Decree-Law No. 19/2003 of 8 October 2003 on “Regulation of Port Fees and Charges” Decree-Law No. 20/2003 of 13 November 2003 on “Legal Tender in Timor-Leste” Decree-Law No. 21/2003 of 31 December 2003 on “Quarantine and Sanitary Control on Imported and Exported Goods” Decree-Law No. 6/2004 of 21 April 2004 on “General Bases of the Legal Regime for the Management and Regulation of Fisheries and Aquaculture” Decree-Law No. 12/2004 of 26 May 2004 on “Pharmaceutical Activities” Decree-Law No. 17/2004 of 3 November 2004 on “Bases for Postal Services” Decree-Law No. 18/2004 of 1 December 2004 on “Private Health Units” Decree-Law No. 19/2004 of 29 December 2004 on “Legal Regime of Real Estate: Official Allocation and Lease of Real Estate in the Private Domain of the State” Decree-Law No. 4/2005 of 20 July 2005 on “Amendment to Decree-Law No. 6/2004 of 21 April 2004” (General Bases of the Legal Regime for the Management and Regulation of Fisheries and Aquaculture) Decree-Law No. 7/2005 of 18 October 2005 on “Public Tendering in respect of Petroleum Contract Awards” Decree-Law No. 10/2005 of 21 November 2005 on “Legal Regime for Procurement” Decree-Law No. 11/2005 of 21 November 2005 on “Administrative Infractions of the Legal Regime for Procurement and the Legal Regime for Public Contracts” Decree-Law No. 12/2005 of 21 November 2005 on “Legal Regime for Public Contracts” Decree-Law No. 13/2005 of 1 December 2005 “Approval of the Criminal Procedure Code” Decree-Law No. 5/2006 of 1 March 2006 on “Legal Regime for Certification of Air Transportation Operators” Decree-Law No. 8/2006 of 15 March 2006 on “Regulation of Customs Duties of Timor-Leste” Decree-Law No. 14/2006 of 27 September 2006 on �First Amendment to the Legal Regime for Procurement” Decree-Law No. 20/2008 of 19 June 2008 on “National Petroleum Authority (NPA)” Decree-Law No. 24/2008 of 23 July 2008 on “Changes to the Legal Regime for Procurement” Decree-Law No. 28/2008 of 13 August 2008 on “Public Supply of Essential Goods and Management of Negative Effects of Inflation” Decree-Law No. 32/2008 of 27 August 2008 on “Administrative Procedure” Decree-Law No. 2/2009 of 15 January 2009 on “Special Legal Regime for the Provision of the Autonomous Service of Medicines and Health Equipment (SAMES)” Decree-Law No. 5/2009 of 15 January 2009 on “Regulations for Licensing, Sale and Quality of Drinking Water” Decree-Law No. 6/2009 of 15 January 2009 on “Regulation on Recreational and Social Gambling” Decree-Law No. 7/2009 of 15 January 2009 on “Regulation on Restaurants and Similar Establishments” Decree-Law No. 9/2009 of 18 February 2009 “Organic Law on the National Police” Decree-Law No. 19/2009 of 8 April 2009 on “Approval of Penal Code”, based on the legislative authorization granted by Law No. 13/2008 of 13 October 2008 and amended by Law No. 6/2009 of 15 July 2009 Decree-Law No. 21/2009 of 6 May 2009 on “Funeral Transport Service” Decree-Law No. 23/2009 of 5 August 2009 on “Regime for Administrative Offences against Economy and Food Safety” Decree-Law No. 29/2009 of 28 October 2009 on “Special Procurement for Priority Projects” Decree-Law No. 1/2010 of 18 February 2010 on “Changes in the Legal Regime for Procurement” Decree-Law No. 2/2010 of 18 February 2010 on “Special Procedure for Awarding Construction Work Worth up to USD 250,000 to Local Companies Based in Sub-Districts” Decree-Law No. 3/2010 of 18 February 2010 on “Structure of the Commission for Monitoring of the Procurement Process and the Technical Secretariat for Procurement” Decree-Law No. 14/2010 of 26 August 2010 on “Temporary Procurement Measures” Decree-Law No. 26/2010 of 22 December 2010 in “Registration of Individual Entrepreneurs from the Building and Construction Sector” Decree-Law No. 27/2010 of 22 December 2010 on “Legal Regime Governing the Certification and Registration of Civil Construction and Technical Consulting Companies” Decree-Law No. 3/2011 of 26 January 2011 on “Converting the Microfinance Institution onto a Public Incorporated Company” Decree-Law No. 5/2011 of 9 February 2011 on “Environmental Licensing” Decree-Law No. 11/2011 of 23 March 2011 on “National Development Agency” Decree-Law No. 14/2011 of 29 March 2011 on “Establishment of the National Procurement Commission” Decree-Law No. 15/2011 of 29 March 2011 on “4th Amendment to Decree-Law No. 10/2005 of 21 November Approving the Legal Regime for Procurement” Decree-Law No. 18/2011 of 6 May 2011 on “Decentralized Development Programmes I and II” Decree-Law No. 24/2011 of 8 June 2011 on “Licensing of Commercial Activities” Decree-Law No. 28/2011 of 20 July 2011 on “Regulation on Industry and Marketing of Food” Decree-Law No. 29/2011 of 20 July 2011 on “Fair Price” Decree-Law No. 38/2011 of 17 August 2011 on “5th Amendment to Decree-Law No. 10/2005 of 21 November Approving the Legal Regime of Procurement” Decree-Law No. 1/2012 of 1 February 2012 on “Downstream Sector” Decree-Law No. 12/2012 of 29 February 2012 on “Agency Agreement” Decree-Law No. 15/2012 of 28 March 2012 on “Regulation of the Telecommunications Sector” Decree-Law No. 26/2012 of 4 July 2012 “Framework Law on Environment” Decree-Law No. 42/2012 of 7 September 2012 on “Legal Regime of the Public-Private Partnerships” Decree-Law No. 5/2013 of 28 December 2013 on “First Amendment to Law No. 17/2011 of 28 December on Approval of the Legal Regime for the Prevention of and Combat against Money Laundering and Financing of Terrorism, and Third Amendment to the Penal Code, approved by Decree-Law No. 19/2009 of 8 April” Decree-Law No. 11/2013 of 7 August 2013 on “Legal Regime for Procurement of the PDID” Decree-Law No. 16/2014 of 18 June 2014 on “Financial Intelligence Unit” Decree-Law No. 8/2014 of 19 March 2014 on “Legal Regime for Public-Private Partnerships” Decree-Law No. 43/2015 of 28 December 2015 on “Legal Regime of the Public Private Partnership for Tibar Port” Decree-Law No. 1/2016 of 9 February 2016 on “First Amendment to Decree-Law No. 20/2008 of 19 June 2008, which Created the National Petroleum Authority” Decree-Law No. 28/2014 of 24 September 2014 on “Special Procurement Regime for the Oe-Cussie Ambeno Special Administrative Region” Decree-Law No. 15/2016 of 8 June 2016 on “First Amendment to Decree-Law No. 11/2013 of 7 August Approving the Legal Regime for Procurement of the PDID” Decree-Law No. 19/2016 of 22 June 2016 on “Legal Regime for Licensing and Functioning of Travel and Tourism Agencies” Decree-Law No. 26/2016 of 29 June 2016 on “Establishment of the Authority for Inspection and Supervision of Economic, Sanitary and Food Activities” Decree-Law No. 32/2016 of 17 August 2016 on “Offshore Petroleum Operations in Timor-Leste” Decree-Law No. 7/2017 of 22 March 2017 on “Business Registration and Verification Service” Decree-Law No. 9/2017 of 29 March 2017 on “Organic Statute of the Customs Authority” Decree-Law No. 13/2017 of 5 April 2017 on “Organic Structure of the Tax Authority” Decree-Law No. 14/2017 of 5 April 2017 “Customs Code” Decree-Law No. 16/2017 of 17 May 2017 on “Business Registration” Decree-Law No. 23/2017 of 12 July 2017 on “Credit Guarantee System for Small and Medium-Sized Enterprises” Decree-Law No. 34/2017 of 27 September 2017 on “Licensing of Economic Activities” Decree-Law on “Plant Health and Quarantine — Recommendations” (draft) Decree-Law on “Animal Health and Quarantine” (draft) Government Decree No. 5/2004 of 21 July 2004 on “Regulation on Fishing” Government Decree No. 6/2005 of 27 July 2005 on “Rules of Procedure for Foreign Investment” Government Decree No. 1/2006 of 20 September 2006 on “General Quarantine Regulations” Government Decree No. 13/2008 of 13 August 2008 on “Regulation on Intervention in Public Supply and Prices” Government Resolution No. 16/2017 of 5 April 2017 on “National Tourism Policy” Government Decree No. 27/2017 of 12 July 2012 on “Establishment of the Criteria for the Obligation of Supervisory Body or External Auditor in Commercial Companies” Government Decree No. 28/2017 of 12 July 2017 on “Model Constitutive Acts of Commercial Companies” Government Resolution No. 44/2017 of 12 July 2017 on “National Employment Strategy (2017 — 2030)” Government Decree No. 2/2018 of 21 February 2018 on “Regulation of Procedure for Private Investment” Ministerial Order No. 6/2008 of 24 December 2008 on “Price Stabilization Measures to Fight Inflation and Speculative Prevention” Ministerial Order No. 1/2009 of 8 April 2009 “Specific Regulation on the Popular Lottery” Resolution of the Governing Board of the Banking and Payments Authority No. 6/2007 of 17 August 2007 concerning the Approval of the Instruction No. 1/2007 on “Licensing of General Insurance Companies” Resolution of the Governing Board of the Banking and Payments Authority No. 7/2007 of 17 August 2007 concerning the Approval of the Instruction No. 2/2007 on “Licensing of Insurance Intermediaries” Resolution by the Governing Board of the Banking and Payments Authority No. 8/2009 of 2 September 2009 on “Approval of Public Instruction No. 4/2009 on the Importation and Exportation of Cash” Resolution of the Governing Board of the Banking and Payments Authority No. 11/2010 of 17 December 2010 on “Approval of Public Instruction No. 6/2010 on ‘Licensing and Supervision of Other Deposit Taking Institutions (ODTIs)’” BCTL Instruction No. 1/2013 of 27 September 2013 on “Licensing and Supervision of Money Transfer Operators” Timor-Leste Index of Laws"
+      ],
+      "date_iso": "2000-02-25",
+      "raw_row": " | 03/06/2020 | WT/ACC/TLS/5 | Indonesian Civil Code S. No. 23, of April 1847 UNTAET Regulation No. 2000/8 of 25 February 2000 on “Bank Licensing and Supervision” UNTAET Regulation No. 2001/14 of 20 July 2001 on “Official Currency and Legal Tender of East Timor” UNTAET Executive Order No. 2002/12 of 18 May 2002 on “Trade of Goods Bearing the National Symbols of East Timor” Constitution of The Democratic Republic of Timor-Leste Law No. 1/2002 of 7 August 2002 on “Publication of Acts” Law No. 2/2002 of 7 August 2002 on “Interpretation of Applicable Law on 19 May 2002” Law No. 1/2003 of 10 March 2003 on “Legal Regime of Real Estate” Law No. 10/2003 of 10 December 2003 on “Interpretation of Section 1 of Law No. 2/2002, of 7 August, and Sources of Law” Law No. 5/2004 of 28 April 2004 on “Status of Members of the Parliament” Law No. 4/2005 of 7 June 2005 on “Domestic Investment” Law No. 5/2005 of 7 June 2005 on “Foreign Investment” Law No. 6/2005 of 6 July 2005 on “Regime for Licensing, Oversight and Regulation of Insurance Companies and Insurance Intermediaries” Law No. 8/2005 of 3 August 2005 on “Petroleum Taxation Law” Law No. 13/2005 of 2 September 2005 on “Petroleum Activities” Law No. 8/2008 of 30 June 2008 “Taxes and Duties Act” Law No. 6/2009 of 15 July 2009 on “First Amendment, by Parliamentary Consideration, to the Penal Code (adopted by Decree-Law No. 19/2009 of 8 April)” Law No. 11/2009 of 7 October 2009 on “Administrative Division of Territory” Law No. 4/2011 of 1 July 2011 on “Crimes of Monopolization and Speculation” Law No. 5/2011 of 15 June 2011 on “Organic Law of the Central Bank of Timor-Leste” Law No. 10/2011 of 14 September 2011 “Civil Code” Law No. 14/2011 of 28 September 2011 on “Private Investment” Law No. 17/2011 of 28 December 2011 on “Legal Regime for the Prevention of and Combat against Money Laundering and Financing of Terrorism” Law No. 4/2012 of 21 February 2012 “Labour Code” Law No. 5/2012 of 29 February 2012 on “Strike” Law No. 3/2014 of 18 June 2014 on “Creation of the Special Administrative Region Oe-Cusse Ambeno and Establishment of the Special Zone of Social Market Economy” Law No. 8/2016 of 8 July 2016 on “Consumer Protection” Law No. 10/2017 of 17 May 2017 on “Commercial Companies” Law No. 13/2017 of 5 June 2017 on “Special Regime for Determination of Ownership of Immovable Property” Law No. 15/2017 of 23 August 2017 on “Private Investment” Law No. 4/2019 of 27 August 2019 on “Special Labour and Migration Regime Applicable to the Bayu-Undan Project” Parliament Resolution No. 16/2017 of 25 July 2017 “On Ratification, for Accession, of the International Convention Establishing the World Organization for the Protection of Intellectual Property” Parliament Resolution on “Timor-Leste's accession to the 1958 New York Convention on the Recognition and Enforcement of Foreign Arbitral Awards” (draft) Decree-Law No. 2/2003 of 10 March 2003 on “Bases for the Road Transport System” Decree-Law No. 11/2003 of 29 July 2003 on “Establishment of the Bases for the Telecommunications Sector” Decree-Law No. 14/2003 of 24 September 2003 on “Public Companies” Decree-Law No. 18/2003 of 8 October 2003 on “Road Transport Contracts” Decree-Law No. 19/2003 of 8 October 2003 on “Regulation of Port Fees and Charges” Decree-Law No. 20/2003 of 13 November 2003 on “Legal Tender in Timor-Leste” Decree-Law No. 21/2003 of 31 December 2003 on “Quarantine and Sanitary Control on Imported and Exported Goods” Decree-Law No. 6/2004 of 21 April 2004 on “General Bases of the Legal Regime for the Management and Regulation of Fisheries and Aquaculture” Decree-Law No. 12/2004 of 26 May 2004 on “Pharmaceutical Activities” Decree-Law No. 17/2004 of 3 November 2004 on “Bases for Postal Services” Decree-Law No. 18/2004 of 1 December 2004 on “Private Health Units” Decree-Law No. 19/2004 of 29 December 2004 on “Legal Regime of Real Estate: Official Allocation and Lease of Real Estate in the Private Domain of the State” Decree-Law No. 4/2005 of 20 July 2005 on “Amendment to Decree-Law No. 6/2004 of 21 April 2004” (General Bases of the Legal Regime for the Management and Regulation of Fisheries and Aquaculture) Decree-Law No. 7/2005 of 18 October 2005 on “Public Tendering in respect of Petroleum Contract Awards” Decree-Law No. 10/2005 of 21 November 2005 on “Legal Regime for Procurement” Decree-Law No. 11/2005 of 21 November 2005 on “Administrative Infractions of the Legal Regime for Procurement and the Legal Regime for Public Contracts” Decree-Law No. 12/2005 of 21 November 2005 on “Legal Regime for Public Contracts” Decree-Law No. 13/2005 of 1 December 2005 “Approval of the Criminal Procedure Code” Decree-Law No. 5/2006 of 1 March 2006 on “Legal Regime for Certification of Air Transportation Operators” Decree-Law No. 8/2006 of 15 March 2006 on “Regulation of Customs Duties of Timor-Leste” Decree-Law No. 14/2006 of 27 September 2006 on �First Amendment to the Legal Regime for Procurement” Decree-Law No. 20/2008 of 19 June 2008 on “National Petroleum Authority (NPA)” Decree-Law No. 24/2008 of 23 July 2008 on “Changes to the Legal Regime for Procurement” Decree-Law No. 28/2008 of 13 August 2008 on “Public Supply of Essential Goods and Management of Negative Effects of Inflation” Decree-Law No. 32/2008 of 27 August 2008 on “Administrative Procedure” Decree-Law No. 2/2009 of 15 January 2009 on “Special Legal Regime for the Provision of the Autonomous Service of Medicines and Health Equipment (SAMES)” Decree-Law No. 5/2009 of 15 January 2009 on “Regulations for Licensing, Sale and Quality of Drinking Water” Decree-Law No. 6/2009 of 15 January 2009 on “Regulation on Recreational and Social Gambling” Decree-Law No. 7/2009 of 15 January 2009 on “Regulation on Restaurants and Similar Establishments” Decree-Law No. 9/2009 of 18 February 2009 “Organic Law on the National Police” Decree-Law No. 19/2009 of 8 April 2009 on “Approval of Penal Code”, based on the legislative authorization granted by Law No. 13/2008 of 13 October 2008 and amended by Law No. 6/2009 of 15 July 2009 Decree-Law No. 21/2009 of 6 May 2009 on “Funeral Transport Service” Decree-Law No. 23/2009 of 5 August 2009 on “Regime for Administrative Offences against Economy and Food Safety” Decree-Law No. 29/2009 of 28 October 2009 on “Special Procurement for Priority Projects” Decree-Law No. 1/2010 of 18 February 2010 on “Changes in the Legal Regime for Procurement” Decree-Law No. 2/2010 of 18 February 2010 on “Special Procedure for Awarding Construction Work Worth up to USD 250,000 to Local Companies Based in Sub-Districts” Decree-Law No. 3/2010 of 18 February 2010 on “Structure of the Commission for Monitoring of the Procurement Process and the Technical Secretariat for Procurement” Decree-Law No. 14/2010 of 26 August 2010 on “Temporary Procurement Measures” Decree-Law No. 26/2010 of 22 December 2010 in “Registration of Individual Entrepreneurs from the Building and Construction Sector” Decree-Law No. 27/2010 of 22 December 2010 on “Legal Regime Governing the Certification and Registration of Civil Construction and Technical Consulting Companies” Decree-Law No. 3/2011 of 26 January 2011 on “Converting the Microfinance Institution onto a Public Incorporated Company” Decree-Law No. 5/2011 of 9 February 2011 on “Environmental Licensing” Decree-Law No. 11/2011 of 23 March 2011 on “National Development Agency” Decree-Law No. 14/2011 of 29 March 2011 on “Establishment of the National Procurement Commission” Decree-Law No. 15/2011 of 29 March 2011 on “4th Amendment to Decree-Law No. 10/2005 of 21 November Approving the Legal Regime for Procurement” Decree-Law No. 18/2011 of 6 May 2011 on “Decentralized Development Programmes I and II” Decree-Law No. 24/2011 of 8 June 2011 on “Licensing of Commercial Activities” Decree-Law No. 28/2011 of 20 July 2011 on “Regulation on Industry and Marketing of Food” Decree-Law No. 29/2011 of 20 July 2011 on “Fair Price” Decree-Law No. 38/2011 of 17 August 2011 on “5th Amendment to Decree-Law No. 10/2005 of 21 November Approving the Legal Regime of Procurement” Decree-Law No. 1/2012 of 1 February 2012 on “Downstream Sector” Decree-Law No. 12/2012 of 29 February 2012 on “Agency Agreement” Decree-Law No. 15/2012 of 28 March 2012 on “Regulation of the Telecommunications Sector” Decree-Law No. 26/2012 of 4 July 2012 “Framework Law on Environment” Decree-Law No. 42/2012 of 7 September 2012 on “Legal Regime of the Public-Private Partnerships” Decree-Law No. 5/2013 of 28 December 2013 on “First Amendment to Law No. 17/2011 of 28 December on Approval of the Legal Regime for the Prevention of and Combat against Money Laundering and Financing of Terrorism, and Third Amendment to the Penal Code, approved by Decree-Law No. 19/2009 of 8 April” Decree-Law No. 11/2013 of 7 August 2013 on “Legal Regime for Procurement of the PDID” Decree-Law No. 16/2014 of 18 June 2014 on “Financial Intelligence Unit” Decree-Law No. 8/2014 of 19 March 2014 on “Legal Regime for Public-Private Partnerships” Decree-Law No. 43/2015 of 28 December 2015 on “Legal Regime of the Public Private Partnership for Tibar Port” Decree-Law No. 1/2016 of 9 February 2016 on “First Amendment to Decree-Law No. 20/2008 of 19 June 2008, which Created the National Petroleum Authority” Decree-Law No. 28/2014 of 24 September 2014 on “Special Procurement Regime for the Oe-Cussie Ambeno Special Administrative Region” Decree-Law No. 15/2016 of 8 June 2016 on “First Amendment to Decree-Law No. 11/2013 of 7 August Approving the Legal Regime for Procurement of the PDID” Decree-Law No. 19/2016 of 22 June 2016 on “Legal Regime for Licensing and Functioning of Travel and Tourism Agencies” Decree-Law No. 26/2016 of 29 June 2016 on “Establishment of the Authority for Inspection and Supervision of Economic, Sanitary and Food Activities” Decree-Law No. 32/2016 of 17 August 2016 on “Offshore Petroleum Operations in Timor-Leste” Decree-Law No. 7/2017 of 22 March 2017 on “Business Registration and Verification Service” Decree-Law No. 9/2017 of 29 March 2017 on “Organic Statute of the Customs Authority” Decree-Law No. 13/2017 of 5 April 2017 on “Organic Structure of the Tax Authority” Decree-Law No. 14/2017 of 5 April 2017 “Customs Code” Decree-Law No. 16/2017 of 17 May 2017 on “Business Registration” Decree-Law No. 23/2017 of 12 July 2017 on “Credit Guarantee System for Small and Medium-Sized Enterprises” Decree-Law No. 34/2017 of 27 September 2017 on “Licensing of Economic Activities” Decree-Law on “Plant Health and Quarantine — Recommendations” (draft) Decree-Law on “Animal Health and Quarantine” (draft) Government Decree No. 5/2004 of 21 July 2004 on “Regulation on Fishing” Government Decree No. 6/2005 of 27 July 2005 on “Rules of Procedure for Foreign Investment” Government Decree No. 1/2006 of 20 September 2006 on “General Quarantine Regulations” Government Decree No. 13/2008 of 13 August 2008 on “Regulation on Intervention in Public Supply and Prices” Government Resolution No. 16/2017 of 5 April 2017 on “National Tourism Policy” Government Decree No. 27/2017 of 12 July 2012 on “Establishment of the Criteria for the Obligation of Supervisory Body or External Auditor in Commercial Companies” Government Decree No. 28/2017 of 12 July 2017 on “Model Constitutive Acts of Commercial Companies” Government Resolution No. 44/2017 of 12 July 2017 on “National Employment Strategy (2017 — 2030)” Government Decree No. 2/2018 of 21 February 2018 on “Regulation of Procedure for Private Investment” Ministerial Order No. 6/2008 of 24 December 2008 on “Price Stabilization Measures to Fight Inflation and Speculative Prevention” Ministerial Order No. 1/2009 of 8 April 2009 “Specific Regulation on the Popular Lottery” Resolution of the Governing Board of the Banking and Payments Authority No. 6/2007 of 17 August 2007 concerning the Approval of the Instruction No. 1/2007 on “Licensing of General Insurance Companies” Resolution of the Governing Board of the Banking and Payments Authority No. 7/2007 of 17 August 2007 concerning the Approval of the Instruction No. 2/2007 on “Licensing of Insurance Intermediaries” Resolution by the Governing Board of the Banking and Payments Authority No. 8/2009 of 2 September 2009 on “Approval of Public Instruction No. 4/2009 on the Importation and Exportation of Cash” Resolution of the Governing Board of the Banking and Payments Authority No. 11/2010 of 17 December 2010 on “Approval of Public Instruction No. 6/2010 on ‘Licensing and Supervision of Other Deposit Taking Institutions (ODTIs)’” BCTL Instruction No. 1/2013 of 27 September 2013 on “Licensing and Supervision of Money Transfer Operators” Timor-Leste Index of Laws"
+    },
+    {
+      "row_index": 42,
+      "cells": [
+        "",
+        "26/06/2020",
+        "WT/ACC/TLS/7",
+        "Law No. 4/2016 of 25 May 2016 on “First Amendment to Law No. 11/2009 of 7 October 2009 on \"Administrative Division of Territory” Law No. 1/2019 of 18 January 2019 on “First Amendment to Law No. 13/2005 of 2 September 2005 (Law on Petroleum Activities)” Law No. 3/2019 of 15 August 2019 on “First Amendment to Law No. 3/2014 on the Creation of the Special Administrative Region of Oe-Cusse Ambeno and the Establishment of the Special Economic Zone \"Social Market of Oe-Cusse Ambeno and Ata�ro” Law No. 5/2019 of 27 August 2019 on “First Amendment to Law No. 8/2008 of 30 June 2008, on the Approval of the Tax Law, First Amendment to Law No. 3/2003 of 1 July 2003 on the Taxation of Bayu-Undan Contractors and First Amendment to Law No. 4/2003 of 1 July 2003 on the Petroleum Development of Timor Sea (Tax Stability)” Parliament Resolution No. 14/2016 of 31 August 2016 on “Ratification of the Convention on the Settlement of Investment Disputes between States and Nationals of Other States” Decree-Law No. 1/2006 of 21 February 2006 on “Approval of the Civil Procedure Code” Decree-Law No. 2/2014 of 15 January 2014 on “First Amendment to Decree-Law No. 42/2012 of 7 September 2012 on the Approval of the Legal Framework for Public Private Partnerships” Decree-Law No. 24/2014 of 3 September 2014 on “Legal Regime Establishing the Basis for Tourism Policy of Timor-Leste” Decree-Law No. 17/2015 of 24 June 2015 on “National Payment System” Decree-Law No. 28/2015 of 19 August 2015 on “First Amendment to Decree-Law No. 19/2003 of 8 October 2003 (Ports Tariff Regulation of Timor-Leste)” Decree-Law No. 45/2015 of 30 December 2015 on “Investment and Export Promotion Agency of Timor-Leste” Decree-Law No. 5/2016 of 16 March 2016 on “National System of Protected Areas” Decree-Law No. 13/2016 of 21 September 2016 on “Regulation on the Process of Opening Escrow Bank Accounts and Signing of Escrow Deposit Agreements within the Scope of the Public Private Partnership for the Port of T�bar” Decree-Law No. 26/2016 of 29 June 2016 on “Inspecting Authority of Economic, Sanitary and Food Activity” Decree-Law No. 33/2016 of 17 August 2016 on “Electricity Licensing and Tariff Regulation” Decree-Law No. 2/2017 of 22 March 2017 on “Urban Solid Waste Management System” Decree-Law No. 6/2017 of 19 April 2017 on “Bases for Territorial Planning” Decree-Law No. 10/2018 of 9 April 2018 on “Statute of the Institute for Quality of Timor-Leste” Decree-Law No. 16/2019 of 10 July 2019 on “First Amendment to Decree-Law No. 3/2011 of 26 January 2011 and to the Statutes of the National Bank of Commerce of Timor-Leste” Decree-Law No. 27/2019 of 27 August 2019 on “Second Amendment to Decree-Law No. 8/2008 of 19 June 2008 creating the National Petroleum and Minerals Authority” Decree-Law No. 30/2019 of 10 December 2019 on “Approval of the Sixth Amendment to Decree-Law No. 10/2005 of 21 November 2019 on the Legal Regime for Procurement” Government Resolution No. 2/2004 of 28 January 2004 on “Approval of the Agreement between Timor-Leste and Portugal on Promotion and Reciprocal Protection of Investments” Government Resolution No. 20/2008 of 13 August 2008 on “Public Supply of Essential Goods” Government Decree No. 9/2008 of 16 April 2009 on “Regulation of the Provision of Telecommunications Services on the Mobile Network” Government Decree No. 8/2009 of 18 November 2009 Regulating Decree-Law No. 29/2009 of 28 October 2009 on “Special Procurement for Priority Projects” Government Resolution No. 8/2011 of 16 March 2011 on “Approval of the Agreement between Germany and Timor-Leste on the Promotion and Reciprocal Protection of Investments and Protocol to the Agreement” Government Resolution No. 9/2012 of 28 March 2012 on “Approval of the Transaction Agreement between the State and Timor Telecom” Government Resolution No. 13/2012 of 9 May 2012 on “Establishment of the Regime for Setting Maximum Marketing Margins for Certain Essential Goods and Other Measures to Combat Inflation” Government Resolution No. 18/2014 of 24 July 2014 on “Approval of the Economic and Technical Cooperation Agreement between the Government of Timor-Leste and the Government of China” Government Resolution No. 37/2014 of 17 December 2014 on “Approval of the Heineken Investment Project and the Draft Special Investment Agreement” Government Resolution No. 33/2015 of 5 October 2015 on “Approval of the Land Transfer for the Construction of a Hotel Complex” (Pelican Paradise) Government Resolution No. 44/2015 of 22 December 2015 on “Participation of Timor Gap in Oil Operations in the Exclusive Area of Timor-Leste” Government Resolution No. 6/2016 of 17 February 2016 on “Establishment of the National Commission for Trade Facilitation (CONFAC)” Government Decree No. 7/2016 of 15 June 2016 on “National Labour Council” Government Resolution No. 39/2016 of 23 November 2016 on “Onshore Block Subdivision” Government Resolution No. 41/2016 of 23 November 2016 on “Approval of the State's Participation in the Business Corporation “TL Cement” and the Draft of the Contract Promising to Increase Share Capital and to Transform the Company” Government Resolution No. 42/2016 of 6 December 2016 on “Adoption of the Rules of the Revised Arusha Declaration of the World Customs Organization” Government Resolution No. 45/2016 of 26 October 2016 on “Trade Cooperation Agreement between the Government of Timor-Leste and the Government of Kuwait” Government Resolution No. 12/2017 of 8 March 2017 on “National Policy on Food and Nutrition Safety” Government Resolution No. 36/2017 of 21 June 2017 on “Amendment to Government Resolution No. 33/2016 of 5 October 2016” (Pelican Paradise) Government Resolution No. 39/2017 of 27 July 2017 on “Legal regime for Procurement, Public Contracts and its Infringement” Government Resolution No. 51/2017 of 13 December 2017 on “Rules of Procedure of Council of Ministers” Government Resolution No. 24/2017 of 17 May 2017 on “Adoption of the ASYCUDA World Computer System as a Platform for Implementing Single Electronic Window in Timor-Leste” Government Decree No. 4/2019 of 29 May 2019 on “Approval of the First Amendment to Government Decree No. 2/2018 of 21 February 2018 Approving the Regulation on Private Investment Procedures” Ministerial Diploma No. 1/2009 of 18 September 2009 on “Procedures for Certification of Origin for Coffee from Timor-Leste” Ministerial Diploma No. 6/MTCI/III/2011 of 23 March 2011 on “Sale and Distribution Price of Locally Produced Corn” Ministerial Diploma No. 11/MTCI/VI/2011 of 7 June 2011 on “Rice” Ministerial Diploma No. 14/2012 of 30 May 2012 on “Intervention in the Public Supply of Rice” Ministerial Diploma No. 1/2013 of 23 January 2013 on “Intervention in the Public Supply of Rice and Standardization of Prices” Ministerial Diploma No. 2/2013 of 27 February 2013 on “Intervention in the Public Supply Rice in Oecussi” Ministerial Diploma No. 2/2014 of 18 February 2014 on “Mines and Quarries” Joint Ministerial Diploma No. 32/2017 of 17 May 2017 on “Regulation of Price of Rice for Re-sale” Joint Ministerial Diploma No. 42/2017 of 21 June 2017 on “Regulation of the Competencies of Municipal Authorities and Municipal Administrations in the Field of Public Works” Joint Ministerial Diploma No. 43/2017 of 21 June 2017 on “Regulation on the Competencies of Municipal Authorities and Municipal Administrations in the Field of Water and Sanitation” BCTL Regulation No. 3/2017 of 29 August 2017 on “Issue and Use of Coins in Timor-Leste”"
+      ],
+      "date_iso": "2016-05-25",
+      "raw_row": " | 26/06/2020 | WT/ACC/TLS/7 | Law No. 4/2016 of 25 May 2016 on “First Amendment to Law No. 11/2009 of 7 October 2009 on \"Administrative Division of Territory” Law No. 1/2019 of 18 January 2019 on “First Amendment to Law No. 13/2005 of 2 September 2005 (Law on Petroleum Activities)” Law No. 3/2019 of 15 August 2019 on “First Amendment to Law No. 3/2014 on the Creation of the Special Administrative Region of Oe-Cusse Ambeno and the Establishment of the Special Economic Zone \"Social Market of Oe-Cusse Ambeno and Ata�ro” Law No. 5/2019 of 27 August 2019 on “First Amendment to Law No. 8/2008 of 30 June 2008, on the Approval of the Tax Law, First Amendment to Law No. 3/2003 of 1 July 2003 on the Taxation of Bayu-Undan Contractors and First Amendment to Law No. 4/2003 of 1 July 2003 on the Petroleum Development of Timor Sea (Tax Stability)” Parliament Resolution No. 14/2016 of 31 August 2016 on “Ratification of the Convention on the Settlement of Investment Disputes between States and Nationals of Other States” Decree-Law No. 1/2006 of 21 February 2006 on “Approval of the Civil Procedure Code” Decree-Law No. 2/2014 of 15 January 2014 on “First Amendment to Decree-Law No. 42/2012 of 7 September 2012 on the Approval of the Legal Framework for Public Private Partnerships” Decree-Law No. 24/2014 of 3 September 2014 on “Legal Regime Establishing the Basis for Tourism Policy of Timor-Leste” Decree-Law No. 17/2015 of 24 June 2015 on “National Payment System” Decree-Law No. 28/2015 of 19 August 2015 on “First Amendment to Decree-Law No. 19/2003 of 8 October 2003 (Ports Tariff Regulation of Timor-Leste)” Decree-Law No. 45/2015 of 30 December 2015 on “Investment and Export Promotion Agency of Timor-Leste” Decree-Law No. 5/2016 of 16 March 2016 on “National System of Protected Areas” Decree-Law No. 13/2016 of 21 September 2016 on “Regulation on the Process of Opening Escrow Bank Accounts and Signing of Escrow Deposit Agreements within the Scope of the Public Private Partnership for the Port of T�bar” Decree-Law No. 26/2016 of 29 June 2016 on “Inspecting Authority of Economic, Sanitary and Food Activity” Decree-Law No. 33/2016 of 17 August 2016 on “Electricity Licensing and Tariff Regulation” Decree-Law No. 2/2017 of 22 March 2017 on “Urban Solid Waste Management System” Decree-Law No. 6/2017 of 19 April 2017 on “Bases for Territorial Planning” Decree-Law No. 10/2018 of 9 April 2018 on “Statute of the Institute for Quality of Timor-Leste” Decree-Law No. 16/2019 of 10 July 2019 on “First Amendment to Decree-Law No. 3/2011 of 26 January 2011 and to the Statutes of the National Bank of Commerce of Timor-Leste” Decree-Law No. 27/2019 of 27 August 2019 on “Second Amendment to Decree-Law No. 8/2008 of 19 June 2008 creating the National Petroleum and Minerals Authority” Decree-Law No. 30/2019 of 10 December 2019 on “Approval of the Sixth Amendment to Decree-Law No. 10/2005 of 21 November 2019 on the Legal Regime for Procurement” Government Resolution No. 2/2004 of 28 January 2004 on “Approval of the Agreement between Timor-Leste and Portugal on Promotion and Reciprocal Protection of Investments” Government Resolution No. 20/2008 of 13 August 2008 on “Public Supply of Essential Goods” Government Decree No. 9/2008 of 16 April 2009 on “Regulation of the Provision of Telecommunications Services on the Mobile Network” Government Decree No. 8/2009 of 18 November 2009 Regulating Decree-Law No. 29/2009 of 28 October 2009 on “Special Procurement for Priority Projects” Government Resolution No. 8/2011 of 16 March 2011 on “Approval of the Agreement between Germany and Timor-Leste on the Promotion and Reciprocal Protection of Investments and Protocol to the Agreement” Government Resolution No. 9/2012 of 28 March 2012 on “Approval of the Transaction Agreement between the State and Timor Telecom” Government Resolution No. 13/2012 of 9 May 2012 on “Establishment of the Regime for Setting Maximum Marketing Margins for Certain Essential Goods and Other Measures to Combat Inflation” Government Resolution No. 18/2014 of 24 July 2014 on “Approval of the Economic and Technical Cooperation Agreement between the Government of Timor-Leste and the Government of China” Government Resolution No. 37/2014 of 17 December 2014 on “Approval of the Heineken Investment Project and the Draft Special Investment Agreement” Government Resolution No. 33/2015 of 5 October 2015 on “Approval of the Land Transfer for the Construction of a Hotel Complex” (Pelican Paradise) Government Resolution No. 44/2015 of 22 December 2015 on “Participation of Timor Gap in Oil Operations in the Exclusive Area of Timor-Leste” Government Resolution No. 6/2016 of 17 February 2016 on “Establishment of the National Commission for Trade Facilitation (CONFAC)” Government Decree No. 7/2016 of 15 June 2016 on “National Labour Council” Government Resolution No. 39/2016 of 23 November 2016 on “Onshore Block Subdivision” Government Resolution No. 41/2016 of 23 November 2016 on “Approval of the State's Participation in the Business Corporation “TL Cement” and the Draft of the Contract Promising to Increase Share Capital and to Transform the Company” Government Resolution No. 42/2016 of 6 December 2016 on “Adoption of the Rules of the Revised Arusha Declaration of the World Customs Organization” Government Resolution No. 45/2016 of 26 October 2016 on “Trade Cooperation Agreement between the Government of Timor-Leste and the Government of Kuwait” Government Resolution No. 12/2017 of 8 March 2017 on “National Policy on Food and Nutrition Safety” Government Resolution No. 36/2017 of 21 June 2017 on “Amendment to Government Resolution No. 33/2016 of 5 October 2016” (Pelican Paradise) Government Resolution No. 39/2017 of 27 July 2017 on “Legal regime for Procurement, Public Contracts and its Infringement” Government Resolution No. 51/2017 of 13 December 2017 on “Rules of Procedure of Council of Ministers” Government Resolution No. 24/2017 of 17 May 2017 on “Adoption of the ASYCUDA World Computer System as a Platform for Implementing Single Electronic Window in Timor-Leste” Government Decree No. 4/2019 of 29 May 2019 on “Approval of the First Amendment to Government Decree No. 2/2018 of 21 February 2018 Approving the Regulation on Private Investment Procedures” Ministerial Diploma No. 1/2009 of 18 September 2009 on “Procedures for Certification of Origin for Coffee from Timor-Leste” Ministerial Diploma No. 6/MTCI/III/2011 of 23 March 2011 on “Sale and Distribution Price of Locally Produced Corn” Ministerial Diploma No. 11/MTCI/VI/2011 of 7 June 2011 on “Rice” Ministerial Diploma No. 14/2012 of 30 May 2012 on “Intervention in the Public Supply of Rice” Ministerial Diploma No. 1/2013 of 23 January 2013 on “Intervention in the Public Supply of Rice and Standardization of Prices” Ministerial Diploma No. 2/2013 of 27 February 2013 on “Intervention in the Public Supply Rice in Oecussi” Ministerial Diploma No. 2/2014 of 18 February 2014 on “Mines and Quarries” Joint Ministerial Diploma No. 32/2017 of 17 May 2017 on “Regulation of Price of Rice for Re-sale” Joint Ministerial Diploma No. 42/2017 of 21 June 2017 on “Regulation of the Competencies of Municipal Authorities and Municipal Administrations in the Field of Public Works” Joint Ministerial Diploma No. 43/2017 of 21 June 2017 on “Regulation on the Competencies of Municipal Authorities and Municipal Administrations in the Field of Water and Sanitation” BCTL Regulation No. 3/2017 of 29 August 2017 on “Issue and Use of Coins in Timor-Leste”"
+    },
+    {
+      "row_index": 43,
+      "cells": [
+        "",
+        "03/09/2020",
+        "WT/ACC/TLS/9",
+        "Law No. 5/2014 of 19 November 2014 on “Media” Law No. 11/2017 of 24 May 2017 on “Immigration and Asylum” Law No. 14/2017 of 2 August 2017 on “Legal Regime for Forestry” Law No. 6/2019 of 4 December 2019 on “Second Amendment to Law No. 13/2005 of 2 September 2019 (Law on Petroleum Activities)” Rules of Procedure of the National Parliament No. 1/2016 of 11 May 2016 Decree-Law No. 13/2003 of 22 July 2003 on “Bases for the National Electricity System” Decree-Law No. 4/2004 of 11 February 2004 on “Water Supply for Public Consumption” Decree-Law No. 31/2011 of 27 July 2011 on “Timor Gap — Timor Gas & Petroleum” Decree-Law No. 51/2011 of 21 December 2011 on “Legal Regime for Advertising Activities” Decree-Law No. 35/2012 of 18 July 2012 on “Business Registration and Verification Service (SERVE)” and establishment of the �New Business Registration System� Decree-Law No. 10/2014 of 14 May 2014 on “Slaughterhouse Licensing Regime” Decree-Law No. 13/2014 of 14 May 2014 on “Hygienic and Sanitary Conditions for Preparation, Transport and Sale of Meat and Meat Products” Decree-Law No. 32/2014 on “Private Security” Decree-Law No. 5/2015 of 22 January 2015 on “Statute of the Special Administrative Region of Oe-Cusse Ambeno” Decree-Law No. 6/2016 of 20 April 2016 on “Legal Regime for Licensing, Operation and Control of the Activity of Games and Entertainment, Gaming Machines and Traditional Games” Decree-Law No. 12/2016 of 11 May 2016 on “First Amendment to Decree-Law No. 2/2009 of 15 January 2009 on “Provision of the Autonomous Service of Medicines and Health Equipment (SAMES)”” Decree-Law No. 35/2016 of 7 September 2016 on “Installation Commission of the Authority for Inspection, Supervision of Economic, Food and Sanitary Activity” Decree-Law No. 8/2017 of 26 April 2017 on “Expropriation for Public Purposes” Decree-Law No. 28/2017 of 2 August 2017 on “Vehicle Movement Control Regime at the Entry and Exit from the National Territory” Decree-Law No. 14/2018 of 17 August 2018 on “Structure of the VIII Constitutional Government” Decree-Law No. 27/2020 of 19 June 2020 on “Second Amendment to Decree-Law No. 14/2018 “Organic Structure of the VIII Constitutional Government”” Government Decree No. 4/2005 of 27 July 2005 on “Rules of Procedure for National Investment” Government Decree No. 1/2015 of 7 January 2015 on “Public Finance Procedures and Rules for Execution of the General Budget of the State for 2015” Government Resolution No. 43/2017 of 5 July 2017 on “Preparation of Technical Documents on Procedures for Procurement for Execution of Public Works” Government Resolution No. 9/2017 of 15 February 2017 on “National Policy for Information and Communication Technologies (ICT) (2017 to 2019)” Ministerial Diploma No. 64/2016 of 16 November 2016 on “Specific Licensing Rules for Mining Activities” ANPM Regulation No. 2/2016 of 28 December 2016 on “Downstream Commercial Activities” BCTL Regulation No. 1/2013 of 6 September 2013 on “Licensing and Supervision of Money Transfer Operators” BCTL Instruction No. 4/2017 of 28 March 2017 on “Importation and Exportation of Cash” Law on “Approval of the Legal Regime for Voluntary Arbitration and changes to the Civil Procedure Code” (draft) Decree-Law on “Animal Health and Quarantine” (draft, as of December 2019) Decree-Law on “Plant Health and Quarantine” (draft, as of December 2019)"
+      ],
+      "date_iso": "2014-11-19",
+      "raw_row": " | 03/09/2020 | WT/ACC/TLS/9 | Law No. 5/2014 of 19 November 2014 on “Media” Law No. 11/2017 of 24 May 2017 on “Immigration and Asylum” Law No. 14/2017 of 2 August 2017 on “Legal Regime for Forestry” Law No. 6/2019 of 4 December 2019 on “Second Amendment to Law No. 13/2005 of 2 September 2019 (Law on Petroleum Activities)” Rules of Procedure of the National Parliament No. 1/2016 of 11 May 2016 Decree-Law No. 13/2003 of 22 July 2003 on “Bases for the National Electricity System” Decree-Law No. 4/2004 of 11 February 2004 on “Water Supply for Public Consumption” Decree-Law No. 31/2011 of 27 July 2011 on “Timor Gap — Timor Gas & Petroleum” Decree-Law No. 51/2011 of 21 December 2011 on “Legal Regime for Advertising Activities” Decree-Law No. 35/2012 of 18 July 2012 on “Business Registration and Verification Service (SERVE)” and establishment of the �New Business Registration System� Decree-Law No. 10/2014 of 14 May 2014 on “Slaughterhouse Licensing Regime” Decree-Law No. 13/2014 of 14 May 2014 on “Hygienic and Sanitary Conditions for Preparation, Transport and Sale of Meat and Meat Products” Decree-Law No. 32/2014 on “Private Security” Decree-Law No. 5/2015 of 22 January 2015 on “Statute of the Special Administrative Region of Oe-Cusse Ambeno” Decree-Law No. 6/2016 of 20 April 2016 on “Legal Regime for Licensing, Operation and Control of the Activity of Games and Entertainment, Gaming Machines and Traditional Games” Decree-Law No. 12/2016 of 11 May 2016 on “First Amendment to Decree-Law No. 2/2009 of 15 January 2009 on “Provision of the Autonomous Service of Medicines and Health Equipment (SAMES)”” Decree-Law No. 35/2016 of 7 September 2016 on “Installation Commission of the Authority for Inspection, Supervision of Economic, Food and Sanitary Activity” Decree-Law No. 8/2017 of 26 April 2017 on “Expropriation for Public Purposes” Decree-Law No. 28/2017 of 2 August 2017 on “Vehicle Movement Control Regime at the Entry and Exit from the National Territory” Decree-Law No. 14/2018 of 17 August 2018 on “Structure of the VIII Constitutional Government” Decree-Law No. 27/2020 of 19 June 2020 on “Second Amendment to Decree-Law No. 14/2018 “Organic Structure of the VIII Constitutional Government”” Government Decree No. 4/2005 of 27 July 2005 on “Rules of Procedure for National Investment” Government Decree No. 1/2015 of 7 January 2015 on “Public Finance Procedures and Rules for Execution of the General Budget of the State for 2015” Government Resolution No. 43/2017 of 5 July 2017 on “Preparation of Technical Documents on Procedures for Procurement for Execution of Public Works” Government Resolution No. 9/2017 of 15 February 2017 on “National Policy for Information and Communication Technologies (ICT) (2017 to 2019)” Ministerial Diploma No. 64/2016 of 16 November 2016 on “Specific Licensing Rules for Mining Activities” ANPM Regulation No. 2/2016 of 28 December 2016 on “Downstream Commercial Activities” BCTL Regulation No. 1/2013 of 6 September 2013 on “Licensing and Supervision of Money Transfer Operators” BCTL Instruction No. 4/2017 of 28 March 2017 on “Importation and Exportation of Cash” Law on “Approval of the Legal Regime for Voluntary Arbitration and changes to the Civil Procedure Code” (draft) Decree-Law on “Animal Health and Quarantine” (draft, as of December 2019) Decree-Law on “Plant Health and Quarantine” (draft, as of December 2019)"
+    },
+    {
+      "row_index": 44,
+      "cells": [
+        "",
+        "31/05/2021",
+        "WT/ACC/TLS/15",
+        "Law No. 3/2021 of 2 March 2021 “Authorizing the Government to Proceed with Amending the Code of Civil Procedure” Law No. 7/2020 of 26 August 2020 on “Measures to Prevent and Combat Corruption” Law No. 6/2021 of 31 March 2021 on “Approval of the Judicial System for Voluntary Arbitration and Proceeding with the First Amendment to the Code of Civil Procedure” Law No. 8/2021 of 3 May 2021 on “First Amendment to Law No. 14/2020 of 29 December 2020 on General State Budget for 2021 and Approval of Socio-Economic Support Measures” Decree-Law No. 29/2020 of 22 July 2020 on “Creation of the State-Owned Electricity Company of Timor-Leste and Approval of its Statutes” Decree-Law No. 40/2020 of 25 September 2020 on “Creation of the National Authority for Electricity and Approval of its Statutes” Government Resolution No. 9/2020 of 19 March 2020 on “Creation of the Eventual Technical Commission for the Preparation of an Integrated Strategy for the Implementation of a Unique Identifier System for Timorese Citizens” Government Resolution No. 31/2020 of 2 September 2020 on “Creation of the Inter-Ministerial Commission for Tax Reform and Public Finance Management and the Inter-Ministerial Sub-Committee for State Asset Management Reform” National Parliament Resolution No. 8/2021 of 17 March 2021 on “Accession of Timor-Leste to the 1958 New York Convention on the Recognition and Enforcement of Foreign Arbitral Awards” Export Promotion Law (draft) Pesticides Law (draft) Quarantine Requirements of Timor-Leste (draft) Negative List of Activities and Sectors Excluded from the Private Investment, as published by TradeInvest on 28 May 2021 2017 Investment Guide of Timor-Leste"
+      ],
+      "date_iso": "2021-03-02",
+      "raw_row": " | 31/05/2021 | WT/ACC/TLS/15 | Law No. 3/2021 of 2 March 2021 “Authorizing the Government to Proceed with Amending the Code of Civil Procedure” Law No. 7/2020 of 26 August 2020 on “Measures to Prevent and Combat Corruption” Law No. 6/2021 of 31 March 2021 on “Approval of the Judicial System for Voluntary Arbitration and Proceeding with the First Amendment to the Code of Civil Procedure” Law No. 8/2021 of 3 May 2021 on “First Amendment to Law No. 14/2020 of 29 December 2020 on General State Budget for 2021 and Approval of Socio-Economic Support Measures” Decree-Law No. 29/2020 of 22 July 2020 on “Creation of the State-Owned Electricity Company of Timor-Leste and Approval of its Statutes” Decree-Law No. 40/2020 of 25 September 2020 on “Creation of the National Authority for Electricity and Approval of its Statutes” Government Resolution No. 9/2020 of 19 March 2020 on “Creation of the Eventual Technical Commission for the Preparation of an Integrated Strategy for the Implementation of a Unique Identifier System for Timorese Citizens” Government Resolution No. 31/2020 of 2 September 2020 on “Creation of the Inter-Ministerial Commission for Tax Reform and Public Finance Management and the Inter-Ministerial Sub-Committee for State Asset Management Reform” National Parliament Resolution No. 8/2021 of 17 March 2021 on “Accession of Timor-Leste to the 1958 New York Convention on the Recognition and Enforcement of Foreign Arbitral Awards” Export Promotion Law (draft) Pesticides Law (draft) Quarantine Requirements of Timor-Leste (draft) Negative List of Activities and Sectors Excluded from the Private Investment, as published by TradeInvest on 28 May 2021 2017 Investment Guide of Timor-Leste"
+    },
+    {
+      "row_index": 45,
+      "cells": [
+        "",
+        "09/06/2021",
+        "WT/ACC/TLS/17",
+        "Law No. 2/2009 of 6 May 2009 on “Protection of Witnesses” Law No. 2/2016 of 3 February 2016, First Amendment to Law No. 3/2004 of 14 April 2004 on “Political Parties” Resolution of the National Parliament No. 25/2008 of 10 December 2008 on “Ratification, for Accession, of the United Nations Convention against Corruption” Decree-Law No. 30/2011 of 27 July 2011 on “Conditions and Procedures to be Observed in relation to the Import of Motor Vehicles” Decree-Law No. 36/2012 of 18 July 2012 on “Control of Imports and Exports of Substances that Deplete the Ozone Layer” Decree-Law No. 7/2020 of 19 February 2020 on “Import, Transport, Storage and Use of Explosive Products for Civil Construction, Petroleum and Mineral Activities” Government Resolution No. 12/2019 of 13 March 2019 on “Approval of the Code of Conduct for Members of the Government” Government Resolution No. 38/2020 of 23 September 2020 on “Approval of the Public Administration Reform Program 2019-2023 and Establishment of the Mechanisms for Monitoring of Its Implementation” Ministerial Order No. 4/2004 of 14 July 2004 on “Percentage of Insurance of Imported Goods” Ministerial Diploma No. 10/2004 of 22 September 2004 on “Licensing Fees for Pharmaceutical Activities” Ministerial Decree No. 12/2004 of 6 October 2004 on “Classification of Medicines” Ministerial Decree No. 34/2018 of 31 October 2018 on “Table of Emoluments of SERVE, IP” Ministerial Circular Note No. 3/2017/X/MS of 5 October 2017 on “Import of Narcotics or Psychotropic Substances” Ministerial Circular Note No. 9 11/2017/XII/MS of 18 December 2017 on “Natural Medicines”"
+      ],
+      "date_iso": "2009-05-06",
+      "raw_row": " | 09/06/2021 | WT/ACC/TLS/17 | Law No. 2/2009 of 6 May 2009 on “Protection of Witnesses” Law No. 2/2016 of 3 February 2016, First Amendment to Law No. 3/2004 of 14 April 2004 on “Political Parties” Resolution of the National Parliament No. 25/2008 of 10 December 2008 on “Ratification, for Accession, of the United Nations Convention against Corruption” Decree-Law No. 30/2011 of 27 July 2011 on “Conditions and Procedures to be Observed in relation to the Import of Motor Vehicles” Decree-Law No. 36/2012 of 18 July 2012 on “Control of Imports and Exports of Substances that Deplete the Ozone Layer” Decree-Law No. 7/2020 of 19 February 2020 on “Import, Transport, Storage and Use of Explosive Products for Civil Construction, Petroleum and Mineral Activities” Government Resolution No. 12/2019 of 13 March 2019 on “Approval of the Code of Conduct for Members of the Government” Government Resolution No. 38/2020 of 23 September 2020 on “Approval of the Public Administration Reform Program 2019-2023 and Establishment of the Mechanisms for Monitoring of Its Implementation” Ministerial Order No. 4/2004 of 14 July 2004 on “Percentage of Insurance of Imported Goods” Ministerial Diploma No. 10/2004 of 22 September 2004 on “Licensing Fees for Pharmaceutical Activities” Ministerial Decree No. 12/2004 of 6 October 2004 on “Classification of Medicines” Ministerial Decree No. 34/2018 of 31 October 2018 on “Table of Emoluments of SERVE, IP” Ministerial Circular Note No. 3/2017/X/MS of 5 October 2017 on “Import of Narcotics or Psychotropic Substances” Ministerial Circular Note No. 9 11/2017/XII/MS of 18 December 2017 on “Natural Medicines”"
+    },
+    {
+      "row_index": 46,
+      "cells": [
+        "",
+        "15/06/2021",
+        "WT/ACC/TLS/18",
+        "Law No. 6/2020 of 6 February 2020 on “Legal Framework for the Protection and Conservation of Biodiversity”"
+      ],
+      "date_iso": "2020-02-06",
+      "raw_row": " | 15/06/2021 | WT/ACC/TLS/18 | Law No. 6/2020 of 6 February 2020 on “Legal Framework for the Protection and Conservation of Biodiversity”"
+    },
+    {
+      "row_index": 47,
+      "cells": [
+        "",
+        "16/06/2021",
+        "WT/ACC/TLS/19",
+        "Seventh Amendment to Decree-Law No. 10/2005 of 21 November 2005 on “Approval of the Procurement Legal Regime” CBTL Instruction No. 08/2009 of 2 September 2009 on “Approval of Public Instruction No. 4/2009 om \"Importation and Exportation of Cash” CBTL Instruction No. 5/2017 of 25 August 2017 on “Customer Identification, Record Keeping and Transaction Report” Economic Recovery Plan of Timor-Leste for 2020-2023"
+      ],
+      "date_iso": "2005-11-21",
+      "raw_row": " | 16/06/2021 | WT/ACC/TLS/19 | Seventh Amendment to Decree-Law No. 10/2005 of 21 November 2005 on “Approval of the Procurement Legal Regime” CBTL Instruction No. 08/2009 of 2 September 2009 on “Approval of Public Instruction No. 4/2009 om \"Importation and Exportation of Cash” CBTL Instruction No. 5/2017 of 25 August 2017 on “Customer Identification, Record Keeping and Transaction Report” Economic Recovery Plan of Timor-Leste for 2020-2023"
+    },
+    {
+      "row_index": 48,
+      "cells": [
+        "",
+        "03/03/2022",
+        "WT/ACC/TLS/21",
+        "Decree-Law No. 26/2014 of 10 September 2014 on “Establishment of the National Logistics Center” Decree Law No. 2/2020 of 8 January 2020 on “Establishment of the Structure of the Customs Authority” Law No. 10/2021 of 16 June 2021 on First Amendment to Law No. 11/2017 of 24 May 2017 on “Migration and Asylum” Law No. 23/2021 of 10 November 2021 on “Local Governments and Administrative Decentralization” Law No. 25/2021 of 2 December 2021 on “System of Courts” Government Resolution No. 29/2020 of 19 August 2020 on “Establishment of the Commission for Coordination and Monitoring of Institutional Reforms” 2017 Timor-Leste Investment Guide"
+      ],
+      "date_iso": "2014-09-10",
+      "raw_row": " | 03/03/2022 | WT/ACC/TLS/21 | Decree-Law No. 26/2014 of 10 September 2014 on “Establishment of the National Logistics Center” Decree Law No. 2/2020 of 8 January 2020 on “Establishment of the Structure of the Customs Authority” Law No. 10/2021 of 16 June 2021 on First Amendment to Law No. 11/2017 of 24 May 2017 on “Migration and Asylum” Law No. 23/2021 of 10 November 2021 on “Local Governments and Administrative Decentralization” Law No. 25/2021 of 2 December 2021 on “System of Courts” Government Resolution No. 29/2020 of 19 August 2020 on “Establishment of the Commission for Coordination and Monitoring of Institutional Reforms” 2017 Timor-Leste Investment Guide"
+    },
+    {
+      "row_index": 49,
+      "cells": [
+        "",
+        "29/07/2022",
+        "WT/ACC/TLS/23",
+        "Law No. 12/2021 of 30 June 2021 on “Mining Code” Law No. 4/2022 of 23 March 2022 on “Legal Regime of Public Professional Associations” Decree-Law No. 15/2021 of 15 September 2021 on “First Amendment to Decree-Law No. 10/2018 of 9 April 2018 on the Statute of the Institute for Quality of Timor-Leste” Decree-Law No. 9/2022 of 24 February 2022 on “Legal Regime of Building and Urbanization” Decree-Law No. 14/2022 of 6 April 2022 on “Land Registry Code” Decree-Law No. 22/2022 of 11 May 2022 on “Legal Regime of Procurement, Public Contracts and Respective Interactions” Decree-Law No. 39/2022 of 1 June 2022 on “First Amendment to Decree-Law No. 5/2011 of 9 February 2011 on \"Environmental Licensing” Decree-Law No. 41/2022 of 8 June 2022 on “Establishment of the National Environmental Licensing Authority, I.P. and the Approval of its Statutes” Decree-Law No. 42/2022 of 8 June 2022 on “Establishment of the Designated Authority to Combat Climate Change. I.P. and the Approval of its Statutes” Decree-Law No. 43/2022 of 8 June 2022 on “Mining Company of Timor-Leste” Decree-Law No. 44/2022 of 8 June 2022 on “Legal Framework for Industrial Parks” Industrial Property Code (draft) Copyright Code (draft) Decree-Law on “Establishment of the Institute of Industrial Property” (draft) Decree-Law on “Industrial Licensing” (draft) Decree-Law on “General Regime on Rules of Origin” (draft) Law on “Legislative Authorisation in the Area of Company and Insolvency” (draft) Decree-Law on “Electronic Commerce” (draft) Decree-Law on “First Amendment to Decree-Law No. 34/2017 of 27 September 2017 on “Licensing of Economic Activities”” (draft) Government Decree on “National Secretariat on Accession to the World Trade Organization” (draft) Government Resolution on “First Amendment to the Statutes of the National Commission on Trade Facilitation (CONFAC), approved by Government Resolution No. 6/2016 of 17 February 2016” (draft) Industrial Policy (draft)"
+      ],
+      "date_iso": "2021-06-30",
+      "raw_row": " | 29/07/2022 | WT/ACC/TLS/23 | Law No. 12/2021 of 30 June 2021 on “Mining Code” Law No. 4/2022 of 23 March 2022 on “Legal Regime of Public Professional Associations” Decree-Law No. 15/2021 of 15 September 2021 on “First Amendment to Decree-Law No. 10/2018 of 9 April 2018 on the Statute of the Institute for Quality of Timor-Leste” Decree-Law No. 9/2022 of 24 February 2022 on “Legal Regime of Building and Urbanization” Decree-Law No. 14/2022 of 6 April 2022 on “Land Registry Code” Decree-Law No. 22/2022 of 11 May 2022 on “Legal Regime of Procurement, Public Contracts and Respective Interactions” Decree-Law No. 39/2022 of 1 June 2022 on “First Amendment to Decree-Law No. 5/2011 of 9 February 2011 on \"Environmental Licensing” Decree-Law No. 41/2022 of 8 June 2022 on “Establishment of the National Environmental Licensing Authority, I.P. and the Approval of its Statutes” Decree-Law No. 42/2022 of 8 June 2022 on “Establishment of the Designated Authority to Combat Climate Change. I.P. and the Approval of its Statutes” Decree-Law No. 43/2022 of 8 June 2022 on “Mining Company of Timor-Leste” Decree-Law No. 44/2022 of 8 June 2022 on “Legal Framework for Industrial Parks” Industrial Property Code (draft) Copyright Code (draft) Decree-Law on “Establishment of the Institute of Industrial Property” (draft) Decree-Law on “Industrial Licensing” (draft) Decree-Law on “General Regime on Rules of Origin” (draft) Law on “Legislative Authorisation in the Area of Company and Insolvency” (draft) Decree-Law on “Electronic Commerce” (draft) Decree-Law on “First Amendment to Decree-Law No. 34/2017 of 27 September 2017 on “Licensing of Economic Activities”” (draft) Government Decree on “National Secretariat on Accession to the World Trade Organization” (draft) Government Resolution on “First Amendment to the Statutes of the National Commission on Trade Facilitation (CONFAC), approved by Government Resolution No. 6/2016 of 17 February 2016” (draft) Industrial Policy (draft)"
+    },
+    {
+      "row_index": 50,
+      "cells": [
+        "",
+        "28/09/2022",
+        "WT/ACC/TLS/25",
+        "Decree-Law on Customs Valuation (draft) Land Transport Law (draft)"
+      ],
+      "date_iso": null,
+      "raw_row": " | 28/09/2022 | WT/ACC/TLS/25 | Decree-Law on Customs Valuation (draft) Land Transport Law (draft)"
+    },
+    {
+      "row_index": 51,
+      "cells": [
+        "",
+        "16/11/2022",
+        "WT/ACC/TLS/26",
+        "Export Promotion Law (draft) Decree-Law on Legal Regime for Administrative Offences (draft) Decree-Law on Organic Regulation of SERVE (draft) Decree-Law on Procedure for Import Licensing (draft) Decree-Law on Recovery and Insolvency Code (draft) Decree-Law on Safety, Health and Hygiene at Work (draft)"
+      ],
+      "date_iso": null,
+      "raw_row": " | 16/11/2022 | WT/ACC/TLS/26 | Export Promotion Law (draft) Decree-Law on Legal Regime for Administrative Offences (draft) Decree-Law on Organic Regulation of SERVE (draft) Decree-Law on Procedure for Import Licensing (draft) Decree-Law on Recovery and Insolvency Code (draft) Decree-Law on Safety, Health and Hygiene at Work (draft)"
+    },
+    {
+      "row_index": 52,
+      "cells": [
+        "",
+        "14/02/2023",
+        "WT/ACC/TLS/27",
+        "Law No. 1/2023 of 18 January 2023 on “Insolvency Law” Law No. 15/2022 of 21 December 2022 on “State Budget for 2023” (Article 3) Copyright Law No. 14/2022 of 21 December 2022 Decree-Law No. 95/2022 of 28 December 2022 on “Rules of Origin” Law No. 12/2022 of 21 December 2022 \"First Amendment to the Law No. 25/2021 on “System of Courts” Decree-Law No. 87/2022 of 14 December 2022 “First amendment to Decree-Law No. 14/2017 of 5 April 2017 on “Customs Code”” Decree-Law No. 83/2022 of 23 November 2022 “First Amendment to Decree-Law No. 34/2017 on “Licensing of Economic Activities”” Government Resolution No. 34/2022 of 16 November 2022 on “Private Sector Support” Decree-Law No. 70/2022 of 28 September 2022 on “Management of Industrial Parks” Public Financial Management Reform Strategy, endorsed by the Council of Ministers on 28 December 2022 Decree-Law No. 35/2021 of 29 December 2021 on “Territorial Planning” Decree Law No. 16/2021 of 15 September 2021 on “General Structure of the Public Administration” Decree-Law No. 8/2021 of 30 June 2021 establishing the “Legal Regime for Classification and Qualification of Soil” Government Decree No. 4/2019 of 29 May 2019 on “Regulation and Implementation of Private Investment Law (First amendment)” National Strategic Development Plan 2011-2030, endorsed by the Council of Ministers in April 2010 Decree-Law on “Industrial Property Code” (draft) Decree-Law on “Regulation on Business Registration Procedure” — Amendment to Decree Law No. 16/2017 (draft) Decree-Law on “Commercial and Industrial Licensing Activities” (draft) Decree-Law on “Regulation for Organization of Ship Inspection Services” (draft) Decree-Law on “National Registry of Ships and Vessels” (draft) Policy on “Trade Remedies” (draft) Law on “Bar Association” (draft)"
+      ],
+      "date_iso": "2023-01-18",
+      "raw_row": " | 14/02/2023 | WT/ACC/TLS/27 | Law No. 1/2023 of 18 January 2023 on “Insolvency Law” Law No. 15/2022 of 21 December 2022 on “State Budget for 2023” (Article 3) Copyright Law No. 14/2022 of 21 December 2022 Decree-Law No. 95/2022 of 28 December 2022 on “Rules of Origin” Law No. 12/2022 of 21 December 2022 \"First Amendment to the Law No. 25/2021 on “System of Courts” Decree-Law No. 87/2022 of 14 December 2022 “First amendment to Decree-Law No. 14/2017 of 5 April 2017 on “Customs Code”” Decree-Law No. 83/2022 of 23 November 2022 “First Amendment to Decree-Law No. 34/2017 on “Licensing of Economic Activities”” Government Resolution No. 34/2022 of 16 November 2022 on “Private Sector Support” Decree-Law No. 70/2022 of 28 September 2022 on “Management of Industrial Parks” Public Financial Management Reform Strategy, endorsed by the Council of Ministers on 28 December 2022 Decree-Law No. 35/2021 of 29 December 2021 on “Territorial Planning” Decree Law No. 16/2021 of 15 September 2021 on “General Structure of the Public Administration” Decree-Law No. 8/2021 of 30 June 2021 establishing the “Legal Regime for Classification and Qualification of Soil” Government Decree No. 4/2019 of 29 May 2019 on “Regulation and Implementation of Private Investment Law (First amendment)” National Strategic Development Plan 2011-2030, endorsed by the Council of Ministers in April 2010 Decree-Law on “Industrial Property Code” (draft) Decree-Law on “Regulation on Business Registration Procedure” — Amendment to Decree Law No. 16/2017 (draft) Decree-Law on “Commercial and Industrial Licensing Activities” (draft) Decree-Law on “Regulation for Organization of Ship Inspection Services” (draft) Decree-Law on “National Registry of Ships and Vessels” (draft) Policy on “Trade Remedies” (draft) Law on “Bar Association” (draft)"
+    },
+    {
+      "row_index": 53,
+      "cells": [
+        "",
+        "19/04/2023",
+        "WT/ACC/TLS/29",
+        "Tax Law (draft)"
+      ],
+      "date_iso": null,
+      "raw_row": " | 19/04/2023 | WT/ACC/TLS/29 | Tax Law (draft)"
+    },
+    {
+      "row_index": 54,
+      "cells": [
+        "",
+        "25/07/2023",
+        "WT/ACC/TLS/30",
+        "Decree-Law No. 41/2023 of 31 May 2023 on “Animal Health and Quarantine” Decree-Law No. 36/2023 of 31 May 2023 on “Phytosanitary and Quarantine” Decree-Law No. 37/2023 of 31 May 2023 on “First Amendment to Decree-Law No. 16/2017 of 17 May 2017 on “Business Registration”; First Amendment to Decree-Law No. 7/2017 of 22 March 2017 on “Business Registration and Verification Service, I.P. (SERVE)” and Second Amendment to Decree-Law No. 16/2004 of 1 October 2004 “Law on Cooperatives” Government Resolution No. 24/2023 of 24 May 2023 on “First Amendment to the Government Resolution No. 6/2016 of 17 February 2016 on “Establishment of the National Commission for Trade Facilitation (CONFAC)” Government Decree No. 3/2023 of 17 May 2023 on “Establishment of the National Secretariat for Accession to the World Trade Organization” Law No. 11/2023 of 19 April 2023 on “Safety, Health and Hygiene at Work” Decree-Law No. 10/2022 of 4 March 2022 on “Approval of Measures to Strengthen the Distribution of Basic Food Baskets to the Timorese Families in Most Need and to Support Local Economic Operators and Creation of a Special Procurement Regime for this Purpose, under the Economic Recovery Plan” Government Resolution No. 20/2022 of 18 May 2022 on the “Establishment of the Inter-Ministerial Commission for Coordination of the Value Chain and Stimulation of Local Production” Timor-Leste Investment Guide (revision) and the Investment Reform Map (draft) Parliament Resolution on “Ratification of the International Convention on the Harmonized Commodity Description and Coding System” (draft) Decree-Law on “Commercial Licensing” (draft)"
+      ],
+      "date_iso": "2023-05-31",
+      "raw_row": " | 25/07/2023 | WT/ACC/TLS/30 | Decree-Law No. 41/2023 of 31 May 2023 on “Animal Health and Quarantine” Decree-Law No. 36/2023 of 31 May 2023 on “Phytosanitary and Quarantine” Decree-Law No. 37/2023 of 31 May 2023 on “First Amendment to Decree-Law No. 16/2017 of 17 May 2017 on “Business Registration”; First Amendment to Decree-Law No. 7/2017 of 22 March 2017 on “Business Registration and Verification Service, I.P. (SERVE)” and Second Amendment to Decree-Law No. 16/2004 of 1 October 2004 “Law on Cooperatives” Government Resolution No. 24/2023 of 24 May 2023 on “First Amendment to the Government Resolution No. 6/2016 of 17 February 2016 on “Establishment of the National Commission for Trade Facilitation (CONFAC)” Government Decree No. 3/2023 of 17 May 2023 on “Establishment of the National Secretariat for Accession to the World Trade Organization” Law No. 11/2023 of 19 April 2023 on “Safety, Health and Hygiene at Work” Decree-Law No. 10/2022 of 4 March 2022 on “Approval of Measures to Strengthen the Distribution of Basic Food Baskets to the Timorese Families in Most Need and to Support Local Economic Operators and Creation of a Special Procurement Regime for this Purpose, under the Economic Recovery Plan” Government Resolution No. 20/2022 of 18 May 2022 on the “Establishment of the Inter-Ministerial Commission for Coordination of the Value Chain and Stimulation of Local Production” Timor-Leste Investment Guide (revision) and the Investment Reform Map (draft) Parliament Resolution on “Ratification of the International Convention on the Harmonized Commodity Description and Coding System” (draft) Decree-Law on “Commercial Licensing” (draft)"
+    },
+    {
+      "row_index": 55,
+      "cells": [
+        "",
+        "07/12/2023",
+        "WT/ACC/TLS/32",
+        "Resolution by the National Parliament, approved on 15 November 2023 on “Ratification of the International Convention on the Harmonized Commodity Description and Coding System (HS)” Decree-Law on “Commercial Licensing”, approved by the Council of Ministers on 18 November 2023 Decree-Law on “Industrial Licensing”, approved by the Council of Ministers on 18 November 2023 Decree-Law on “Regulation for the Organization of Ship Inspection Services”, approved by the Council of Ministers on 18 November 2023 Decree-Law on “E-commerce”, approved by the Council of Ministers on 18 November 2023 Decree-Law on “National Registry of Ships and Vessels”, approved by the Council of Ministers on 18 November 2023 Industrial Policy, approved by the Council of Ministers on 18 November 2023 Decree-Law on “Establishment of the Industrial Property (IP) Institute”, approved by the Council of Ministers on 6 December 2023 Decree-Law on “Trade Remedies”, approved by the Council of Ministers on 6 December 2023 Trade Remedies Regime (Policy on Trade Remedies), endorsed by the MCAE on 18 November 2023 Timor-Leste Investment Reform Map: “Modernizing Timor-Leste's investment policy and promotion framework to attract investment in priority sectors, stimulate growth and support diversification of the economy”, approved by the MCAE on 1 October 2023 Timor-Leste Investment Guide — 2023 Edition, approved by the MCAE on 1 October 2023 Decree-Law No. 40/2023 of 31 May 2023 on “Legal Metrology” Competition Law (draft) VAT Law (draft)"
+      ],
+      "date_iso": "2023-11-15",
+      "raw_row": " | 07/12/2023 | WT/ACC/TLS/32 | Resolution by the National Parliament, approved on 15 November 2023 on “Ratification of the International Convention on the Harmonized Commodity Description and Coding System (HS)” Decree-Law on “Commercial Licensing”, approved by the Council of Ministers on 18 November 2023 Decree-Law on “Industrial Licensing”, approved by the Council of Ministers on 18 November 2023 Decree-Law on “Regulation for the Organization of Ship Inspection Services”, approved by the Council of Ministers on 18 November 2023 Decree-Law on “E-commerce”, approved by the Council of Ministers on 18 November 2023 Decree-Law on “National Registry of Ships and Vessels”, approved by the Council of Ministers on 18 November 2023 Industrial Policy, approved by the Council of Ministers on 18 November 2023 Decree-Law on “Establishment of the Industrial Property (IP) Institute”, approved by the Council of Ministers on 6 December 2023 Decree-Law on “Trade Remedies”, approved by the Council of Ministers on 6 December 2023 Trade Remedies Regime (Policy on Trade Remedies), endorsed by the MCAE on 18 November 2023 Timor-Leste Investment Reform Map: “Modernizing Timor-Leste's investment policy and promotion framework to attract investment in priority sectors, stimulate growth and support diversification of the economy”, approved by the MCAE on 1 October 2023 Timor-Leste Investment Guide — 2023 Edition, approved by the MCAE on 1 October 2023 Decree-Law No. 40/2023 of 31 May 2023 on “Legal Metrology” Competition Law (draft) VAT Law (draft)"
+    },
+    {
+      "row_index": 56,
+      "cells": [
+        "Consultation documents",
+        "Click for details Hide details",
+        "Consultation notice",
+        "Notified consultation document"
+      ],
+      "date_iso": null,
+      "raw_row": "Consultation documents | Click for details Hide details | Consultation notice | Notified consultation document"
+    },
+    {
+      "row_index": 58,
+      "cells": [
+        "Goods Offer(s)",
+        "28/05/2021",
+        "WT/ACC/SPEC/TLS/2 (+ revisions )"
+      ],
+      "date_iso": null,
+      "raw_row": "Goods Offer(s) | 28/05/2021 | WT/ACC/SPEC/TLS/2 (+ revisions )"
+    },
+    {
+      "row_index": 59,
+      "cells": [
+        "Services Offer(s)",
+        "01/06/2021",
+        "WT/ACC/SPEC/TLS/3 (+ revisions )"
+      ],
+      "date_iso": null,
+      "raw_row": "Services Offer(s) | 01/06/2021 | WT/ACC/SPEC/TLS/3 (+ revisions )"
+    },
+    {
+      "row_index": 60,
+      "cells": [
+        "Register of Bilateral Market Access Agreements",
+        ""
+      ],
+      "date_iso": null,
+      "raw_row": "Register of Bilateral Market Access Agreements | "
+    },
+    {
+      "row_index": 61,
+      "cells": [
+        "Draft Goods Schedule",
+        "07/12/2023",
+        "WT/ACC/SPEC/TLS/6/Rev.1 (+ revisions )"
+      ],
+      "date_iso": null,
+      "raw_row": "Draft Goods Schedule | 07/12/2023 | WT/ACC/SPEC/TLS/6/Rev.1 (+ revisions )"
+    },
+    {
+      "row_index": 62,
+      "cells": [
+        "Draft Services Schedule",
+        "07/12/2023",
+        "WT/ACC/SPEC/TLS/7/Rev.1 (+ revisions )"
+      ],
+      "date_iso": null,
+      "raw_row": "Draft Services Schedule | 07/12/2023 | WT/ACC/SPEC/TLS/7/Rev.1 (+ revisions )"
+    },
+    {
+      "row_index": 63,
+      "cells": [
+        "Goods and Services Technical Verification Meetings",
+        "",
+        ""
+      ],
+      "date_iso": null,
+      "raw_row": "Goods and Services Technical Verification Meetings |  | "
+    },
+    {
+      "row_index": 65,
+      "cells": [
+        "Ministerial Conference/General Council Decision on the Accession",
+        "04/03/2024",
+        "WT/MIN(24)/32, WT/L/1187"
+      ],
+      "date_iso": null,
+      "raw_row": "Ministerial Conference/General Council Decision on the Accession | 04/03/2024 | WT/MIN(24)/32, WT/L/1187"
+    },
+    {
+      "row_index": 66,
+      "cells": [
+        "Protocol of Accession",
+        "04/03/2024",
+        "WT/MIN(24)/32, WT/L/1187"
+      ],
+      "date_iso": null,
+      "raw_row": "Protocol of Accession | 04/03/2024 | WT/MIN(24)/32, WT/L/1187"
+    },
+    {
+      "row_index": 67,
+      "cells": [
+        "Report of the Working Party",
+        "18/01/2024",
+        "WT/ACC/TLS/34, WT/MIN(24)/4"
+      ],
+      "date_iso": null,
+      "raw_row": "Report of the Working Party | 18/01/2024 | WT/ACC/TLS/34, WT/MIN(24)/4"
+    },
+    {
+      "row_index": 68,
+      "cells": [
+        "Goods Schedule (Schedule of Concessions and Commitments Annexed to the GATT 1994)",
+        "18/01/2024",
+        "WT/ACC/TLS/34/Add.1, WT/MIN(24)/4/Add.1"
+      ],
+      "date_iso": null,
+      "raw_row": "Goods Schedule (Schedule of Concessions and Commitments Annexed to the GATT 1994) | 18/01/2024 | WT/ACC/TLS/34/Add.1, WT/MIN(24)/4/Add.1"
+    },
+    {
+      "row_index": 69,
+      "cells": [
+        "Services Schedule (Schedule of Specific Commitments Annexed to the GATS)",
+        "18/01/2024",
+        "WT/ACC/TLS/34/Add.2, WT/MIN(34)/4/Add.2"
+      ],
+      "date_iso": null,
+      "raw_row": "Services Schedule (Schedule of Specific Commitments Annexed to the GATS) | 18/01/2024 | WT/ACC/TLS/34/Add.2, WT/MIN(34)/4/Add.2"
+    },
+    {
+      "row_index": 70,
+      "cells": [
+        "Specific Accession Commitments",
+        ""
+      ],
+      "date_iso": null,
+      "raw_row": "Specific Accession Commitments | "
+    },
+    {
+      "row_index": 71,
+      "cells": [
+        "Notification of Acceptance and Entry Into Force of the Protocol of Accession",
+        "31/07/2024",
+        "",
+        "News item"
+      ],
+      "date_iso": null,
+      "raw_row": "Notification of Acceptance and Entry Into Force of the Protocol of Accession | 31/07/2024 |  | News item"
+    },
+    {
+      "row_index": 72,
+      "cells": [
+        "",
+        "30/08/2024",
+        "166th WTO member",
+        "News item"
+      ],
+      "date_iso": null,
+      "raw_row": " | 30/08/2024 | 166th WTO member | News item"
+    },
+    {
+      "row_index": 73,
+      "cells": [
+        "38th economy that joined the WTO pursuant to Article XII of the Marrakesh Agreement."
+      ],
+      "date_iso": null,
+      "raw_row": "38th economy that joined the WTO pursuant to Article XII of the Marrakesh Agreement."
+    }
+  ],
+  "text_lines": [
+    "WTO | Accessions: Timor-Leste",
+    "home",
+    "wto membership",
+    "accessions",
+    "timor-leste",
+    "ACCESSIONS",
+    "Timor-Leste",
+    "This page gathers key information on Timor-Leste's negotiations to join the WTO. Timor-Leste became the 166th WTO member on 30 August 2024.",
+    "Page for Timor-Leste as a Member",
+    "Profiles",
+    "Jargon buster",
+    "User guide to WTO Accession Jargon",
+    "News",
+    "Current status in the accession process",
+    "Formal working party meetings",
+    "Photos",
+    "More photos",
+    "Problems viewing this page?",
+    "If so, please contact",
+    "[email protected]",
+    "giving details of the operating system and web browser you are using.",
+    "Timor-Leste's Timeline",
+    "I. Overview",
+    "Application received",
+    "07/04/2015",
+    "WT/ACC/TLS/1",
+    "Accession Working Party established",
+    "07/12/2016",
+    "WT/GC/M/165",
+    "Terms of reference & accession Working Party membership",
+    "16/12/2016",
+    "WT/ACC/TLS/2",
+    "(+",
+    "revisions",
+    ")",
+    "Chairperson of the Accession Working Party",
+    "2nd",
+    "03/2019 — present",
+    "H.E. Mr. Rui Macieira (Portugal)",
+    "1st",
+    "09/2017 — 12/2018",
+    "H.E. Mr. Pedro Nuno B�rtolo (Portugal)",
+    "Formal Meetings of the Working Party",
+    "Date of the meeting",
+    "Convening notice",
+    "Statement(s) by the Head of the Delegation",
+    "Statement(s) by Working Party members",
+    "Delegation list",
+    "Other documents for the meeting",
+    "News item",
+    "1st",
+    "01/10/2020",
+    "—",
+    "Documents",
+    "News item",
+    "2nd",
+    "29/07/2021",
+    "—",
+    "Documents",
+    "News item",
+    "3rd",
+    "29/04/2022",
+    "—",
+    "Documents",
+    "News item",
+    "4th",
+    "30/09/2022",
+    "—",
+    "Documents",
+    "News item",
+    "5th",
+    "20/04/2023",
+    "—",
+    "Documents",
+    "News item",
+    "6th",
+    "11/10/2023",
+    "—",
+    "Documents",
+    "News item",
+    "7th",
+    "11/01/2024",
+    "—",
+    "Documents",
+    "News item",
+    "Informal Meetings of the Working Party",
+    "Date of the meeting",
+    "Convening fax",
+    "Statement(s) by the Head of the Delegation",
+    "—",
+    "—",
+    "—",
+    "—",
+    "Plurilateral Meetings",
+    "Date of the meeting",
+    "Convening fax",
+    "Statement(s) by the Head of the Delegation",
+    "—",
+    "—",
+    "—",
+    "—",
+    "II. Multilateral Negotiations",
+    "Memorandum on the Foreign Trade Regime (MFTR)",
+    "23/06/2017",
+    "WT/ACC/TLS/3",
+    "(+",
+    "corrigenda/revisions",
+    ")",
+    "Initial cycle(s) of Questions and Replies, following the circulation of the MFTR",
+    "03/06/2020",
+    "WT/ACC/TLS/4",
+    "Factual Summary of Points Raised",
+    "15/06/2021",
+    "JOB/ACC/TLS/4",
+    "Additional Questions & Replies",
+    "31/05/2021",
+    "WT/ACC/TLS/16",
+    "(+",
+    "revisions",
+    ")",
+    "28/02/2022",
+    "WT/ACC/TLS/20",
+    "(+",
+    "revisions",
+    ")",
+    "05/08/2022",
+    "WT/ACC/TLS/24",
+    "(+",
+    "revisions",
+    ")",
+    "Elements of a Draft Report of the Working Party",
+    "04/03/2022",
+    "WT/ACC/SPEC/TLS/4",
+    "(+",
+    "revisions",
+    ")",
+    "Draft Report of the Working Party",
+    "05/08/2022",
+    "WT/ACC/SPEC/TLS/5",
+    "(+",
+    "revisions",
+    ")",
+    "Agriculture",
+    "(",
+    "WT/ACC/22/Add.1",
+    "), including Questions and Replies",
+    "SPS Checklist",
+    "(",
+    "WT/ACC/22/Add.2",
+    ")",
+    "31/05/2021",
+    "WT/ACC/TLS/13",
+    "(+",
+    "revisions",
+    ")",
+    "TBT Checklist",
+    "(",
+    "WT/ACC/22/Add.2",
+    ")",
+    "TRIPS Questionnaire",
+    "(",
+    "WT/ACC/22/Add.2",
+    ")",
+    "Import Licensing Procedures Questionnaire",
+    "(",
+    "WT/ACC/22",
+    "+",
+    "revisions",
+    ")",
+    "31/05/2021",
+    "WT/ACC/TLS/10",
+    "(+",
+    "revisions",
+    ")",
+    "Customs Valuation Checklist",
+    "(",
+    "WT/ACC/22",
+    "+",
+    "revisions",
+    ")",
+    "26/06/2020",
+    "WT/ACC/TLS/8",
+    "State-Trading Questionnaire",
+    "(",
+    "WT/ACC/22",
+    "+",
+    "revisions",
+    ")",
+    "Draft Subsidies Notification",
+    "(",
+    "WT/ACC/22/Add.2",
+    ")",
+    "Comprehensive Legislative Action Plan (LAP)",
+    "04/06/2020",
+    "WT/ACC/TLS/6",
+    "(+",
+    "revisions",
+    ")",
+    "Rule-specific Action Plans",
+    "Technical Barriers to Trade (TBT) Agreement",
+    "31/05/2021",
+    "WT/ACC/TLS/11",
+    "(+",
+    "revisions",
+    ")",
+    "Sanitary and Phytosanitary (SPS) Agreement",
+    "31/05/2021",
+    "WT/ACC/TLS/12",
+    "(+",
+    "revisions",
+    ")",
+    "Trade-Related Aspects of Intellectual Property Rights (TRIPS)",
+    "31/05/2021",
+    "WT/ACC/TLS/14",
+    "(+",
+    "revisions",
+    ")",
+    "Legislation and implementing regulations",
+    "Click for details",
+    "Hide details",
+    "Legislation notice",
+    "Notified legislation",
+    "03/06/2020",
+    "WT/ACC/TLS/5",
+    "Indonesian Civil Code S. No. 23, of April 1847",
+    "UNTAET Regulation No. 2000/8 of 25 February 2000 on “Bank Licensing and Supervision”",
+    "UNTAET Regulation No. 2001/14 of 20 July 2001 on “Official Currency and Legal Tender of East Timor”",
+    "UNTAET Executive Order No. 2002/12 of 18 May 2002 on “Trade of Goods Bearing the National Symbols of East Timor”",
+    "Constitution of The Democratic Republic of Timor-Leste",
+    "Law No. 1/2002 of 7 August 2002 on “Publication of Acts”",
+    "Law No. 2/2002 of 7 August 2002 on “Interpretation of Applicable Law on 19 May 2002”",
+    "Law No. 1/2003 of 10 March 2003 on “Legal Regime of Real Estate”",
+    "Law No. 10/2003 of 10 December 2003 on “Interpretation of Section 1 of Law No. 2/2002, of 7 August, and Sources of Law”",
+    "Law No. 5/2004 of 28 April 2004 on “Status of Members of the Parliament”",
+    "Law No. 4/2005 of 7 June 2005 on “Domestic Investment”",
+    "Law No. 5/2005 of 7 June 2005 on “Foreign Investment”",
+    "Law No. 6/2005 of 6 July 2005 on “Regime for Licensing, Oversight and Regulation of Insurance Companies and Insurance Intermediaries”",
+    "Law No. 8/2005 of 3 August 2005 on “Petroleum Taxation Law”",
+    "Law No. 13/2005 of 2 September 2005 on “Petroleum Activities”",
+    "Law No. 8/2008 of 30 June 2008 “Taxes and Duties Act”",
+    "Law No. 6/2009 of 15 July 2009 on “First Amendment, by Parliamentary Consideration, to the Penal Code (adopted by Decree-Law No. 19/2009 of 8 April)”",
+    "Law No. 11/2009 of 7 October 2009 on “Administrative Division of Territory”",
+    "Law No. 4/2011 of 1 July 2011 on “Crimes of Monopolization and Speculation”",
+    "Law No. 5/2011 of 15 June 2011 on “Organic Law of the Central Bank of Timor-Leste”",
+    "Law No. 10/2011 of 14 September 2011 “Civil Code”",
+    "Law No. 14/2011 of 28 September 2011 on “Private Investment”",
+    "Law No. 17/2011 of 28 December 2011 on “Legal Regime for the Prevention of and Combat against Money Laundering and Financing of Terrorism”",
+    "Law No. 4/2012 of 21 February 2012 “Labour Code”",
+    "Law No. 5/2012 of 29 February 2012 on “Strike”",
+    "Law No. 3/2014 of 18 June 2014 on “Creation of the Special Administrative Region Oe-Cusse Ambeno and Establishment of the Special Zone of Social Market Economy”",
+    "Law No. 8/2016 of 8 July 2016 on “Consumer Protection”",
+    "Law No. 10/2017 of 17 May 2017 on “Commercial Companies”",
+    "Law No. 13/2017 of 5 June 2017 on “Special Regime for Determination of Ownership of Immovable Property”",
+    "Law No. 15/2017 of 23 August 2017 on “Private Investment”",
+    "Law No. 4/2019 of 27 August 2019 on “Special Labour and Migration Regime Applicable to the Bayu-Undan Project”",
+    "Parliament Resolution No. 16/2017 of 25 July 2017 “On Ratification, for Accession, of the International Convention Establishing the World Organization for the Protection of Intellectual Property”",
+    "Parliament Resolution on “Timor-Leste's accession to the 1958 New York Convention on the Recognition and Enforcement of Foreign Arbitral Awards” (draft)",
+    "Decree-Law No. 2/2003 of 10 March 2003 on “Bases for the Road Transport System”",
+    "Decree-Law No. 11/2003 of 29 July 2003 on “Establishment of the Bases for the Telecommunications Sector”",
+    "Decree-Law No. 14/2003 of 24 September 2003 on “Public Companies”",
+    "Decree-Law No. 18/2003 of 8 October 2003 on “Road Transport Contracts”",
+    "Decree-Law No. 19/2003 of 8 October 2003 on “Regulation of Port Fees and Charges”",
+    "Decree-Law No. 20/2003 of 13 November 2003 on “Legal Tender in Timor-Leste”",
+    "Decree-Law No. 21/2003 of 31 December 2003 on “Quarantine and Sanitary Control on Imported and Exported Goods”",
+    "Decree-Law No. 6/2004 of 21 April 2004 on “General Bases of the Legal Regime for the Management and Regulation of Fisheries and Aquaculture”",
+    "Decree-Law No. 12/2004 of 26 May 2004 on “Pharmaceutical Activities”",
+    "Decree-Law No. 17/2004 of 3 November 2004 on “Bases for Postal Services”",
+    "Decree-Law No. 18/2004 of 1 December 2004 on “Private Health Units”",
+    "Decree-Law No. 19/2004 of 29 December 2004 on “Legal Regime of Real Estate: Official Allocation and Lease of Real Estate in the Private Domain of the State”",
+    "Decree-Law No. 4/2005 of 20 July 2005 on “Amendment to Decree-Law No. 6/2004 of 21 April 2004” (General Bases of the Legal Regime for the Management and Regulation of Fisheries and Aquaculture)",
+    "Decree-Law No. 7/2005 of 18 October 2005 on “Public Tendering in respect of Petroleum Contract Awards”",
+    "Decree-Law No. 10/2005 of 21 November 2005 on “Legal Regime for Procurement”",
+    "Decree-Law No. 11/2005 of 21 November 2005 on “Administrative Infractions of the Legal Regime for Procurement and the Legal Regime for Public Contracts”",
+    "Decree-Law No. 12/2005 of 21 November 2005 on “Legal Regime for Public Contracts”",
+    "Decree-Law No. 13/2005 of 1 December 2005 “Approval of the Criminal Procedure Code”",
+    "Decree-Law No. 5/2006 of 1 March 2006 on “Legal Regime for Certification of Air Transportation Operators”",
+    "Decree-Law No. 8/2006 of 15 March 2006 on “Regulation of Customs Duties of Timor-Leste”",
+    "Decree-Law No. 14/2006 of 27 September 2006 on �First Amendment to the Legal Regime for Procurement”",
+    "Decree-Law No. 20/2008 of 19 June 2008 on “National Petroleum Authority (NPA)”",
+    "Decree-Law No. 24/2008 of 23 July 2008 on “Changes to the Legal Regime for Procurement”",
+    "Decree-Law No. 28/2008 of 13 August 2008 on “Public Supply of Essential Goods and Management of Negative Effects of Inflation”",
+    "Decree-Law No. 32/2008 of 27 August 2008 on “Administrative Procedure”",
+    "Decree-Law No. 2/2009 of 15 January 2009 on “Special Legal Regime for the Provision of the Autonomous Service of Medicines and Health Equipment (SAMES)”",
+    "Decree-Law No. 5/2009 of 15 January 2009 on “Regulations for Licensing, Sale and Quality of Drinking Water”",
+    "Decree-Law No. 6/2009 of 15 January 2009 on “Regulation on Recreational and Social Gambling”",
+    "Decree-Law No. 7/2009 of 15 January 2009 on “Regulation on Restaurants and Similar Establishments”",
+    "Decree-Law No. 9/2009 of 18 February 2009 “Organic Law on the National Police”",
+    "Decree-Law No. 19/2009 of 8 April 2009 on “Approval of Penal Code”, based on the legislative authorization granted by Law No. 13/2008 of 13 October 2008 and amended by Law No. 6/2009 of 15 July 2009",
+    "Decree-Law No. 21/2009 of 6 May 2009 on “Funeral Transport Service”",
+    "Decree-Law No. 23/2009 of 5 August 2009 on “Regime for Administrative Offences against Economy and Food Safety”",
+    "Decree-Law No. 29/2009 of 28 October 2009 on “Special Procurement for Priority Projects”",
+    "Decree-Law No. 1/2010 of 18 February 2010 on “Changes in the Legal Regime for Procurement”",
+    "Decree-Law No. 2/2010 of 18 February 2010 on “Special Procedure for Awarding Construction Work Worth up to USD 250,000 to Local Companies Based in Sub-Districts”",
+    "Decree-Law No. 3/2010 of 18 February 2010 on “Structure of the Commission for Monitoring of the Procurement Process and the Technical Secretariat for Procurement”",
+    "Decree-Law No. 14/2010 of 26 August 2010 on “Temporary Procurement Measures”",
+    "Decree-Law No. 26/2010 of 22 December 2010 in “Registration of Individual Entrepreneurs from the Building and Construction Sector”",
+    "Decree-Law No. 27/2010 of 22 December 2010 on “Legal Regime Governing the Certification and Registration of Civil Construction and Technical Consulting Companies”",
+    "Decree-Law No. 3/2011 of 26 January 2011 on “Converting the Microfinance Institution onto a Public Incorporated Company”",
+    "Decree-Law No. 5/2011 of 9 February 2011 on “Environmental Licensing”",
+    "Decree-Law No. 11/2011 of 23 March 2011 on “National Development Agency”",
+    "Decree-Law No. 14/2011 of 29 March 2011 on “Establishment of the National Procurement Commission”",
+    "Decree-Law No. 15/2011 of 29 March 2011 on “4th Amendment to Decree-Law No. 10/2005 of 21 November Approving the Legal Regime for Procurement”",
+    "Decree-Law No. 18/2011 of 6 May 2011 on “Decentralized Development Programmes I and II”",
+    "Decree-Law No. 24/2011 of 8 June 2011 on “Licensing of Commercial Activities”",
+    "Decree-Law No. 28/2011 of 20 July 2011 on “Regulation on Industry and Marketing of Food”",
+    "Decree-Law No. 29/2011 of 20 July 2011 on “Fair Price”",
+    "Decree-Law No. 38/2011 of 17 August 2011 on “5th Amendment to Decree-Law No. 10/2005 of 21 November Approving the Legal Regime of Procurement”",
+    "Decree-Law No. 1/2012 of 1 February 2012 on “Downstream Sector”",
+    "Decree-Law No. 12/2012 of 29 February 2012 on “Agency Agreement”",
+    "Decree-Law No. 15/2012 of 28 March 2012 on “Regulation of the Telecommunications Sector”",
+    "Decree-Law No. 26/2012 of 4 July 2012 “Framework Law on Environment”",
+    "Decree-Law No. 42/2012 of 7 September 2012 on “Legal Regime of the Public-Private Partnerships”",
+    "Decree-Law No. 5/2013 of 28 December 2013 on “First Amendment to Law No. 17/2011 of 28 December on Approval of the Legal Regime for the Prevention of and Combat against Money Laundering and Financing of Terrorism, and Third Amendment to the Penal Code, approved by Decree-Law No. 19/2009 of 8 April”",
+    "Decree-Law No. 11/2013 of 7 August 2013 on “Legal Regime for Procurement of the PDID”",
+    "Decree-Law No. 16/2014 of 18 June 2014 on “Financial Intelligence Unit”",
+    "Decree-Law No. 8/2014 of 19 March 2014 on “Legal Regime for Public-Private Partnerships”",
+    "Decree-Law No. 43/2015 of 28 December 2015 on “Legal Regime of the Public Private Partnership for Tibar Port”",
+    "Decree-Law No. 1/2016 of 9 February 2016 on “First Amendment to Decree-Law No. 20/2008 of 19 June 2008, which Created the National Petroleum Authority”",
+    "Decree-Law No. 28/2014 of 24 September 2014 on “Special Procurement Regime for the Oe-Cussie Ambeno Special Administrative Region”",
+    "Decree-Law No. 15/2016 of 8 June 2016 on “First Amendment to Decree-Law No. 11/2013 of 7 August Approving the Legal Regime for Procurement of the PDID”",
+    "Decree-Law No. 19/2016 of 22 June 2016 on “Legal Regime for Licensing and Functioning of Travel and Tourism Agencies”",
+    "Decree-Law No. 26/2016 of 29 June 2016 on “Establishment of the Authority for Inspection and Supervision of Economic, Sanitary and Food Activities”",
+    "Decree-Law No. 32/2016 of 17 August 2016 on “Offshore Petroleum Operations in Timor-Leste”",
+    "Decree-Law No. 7/2017 of 22 March 2017 on “Business Registration and Verification Service”",
+    "Decree-Law No. 9/2017 of 29 March 2017 on “Organic Statute of the Customs Authority”",
+    "Decree-Law No. 13/2017 of 5 April 2017 on “Organic Structure of the Tax Authority”",
+    "Decree-Law No. 14/2017 of 5 April 2017 “Customs Code”",
+    "Decree-Law No. 16/2017 of 17 May 2017 on “Business Registration”",
+    "Decree-Law No. 23/2017 of 12 July 2017 on “Credit Guarantee System for Small and Medium-Sized Enterprises”",
+    "Decree-Law No. 34/2017 of 27 September 2017 on “Licensing of Economic Activities”",
+    "Decree-Law on “Plant Health and Quarantine — Recommendations” (draft)",
+    "Decree-Law on “Animal Health and Quarantine” (draft)",
+    "Government Decree No. 5/2004 of 21 July 2004 on “Regulation on Fishing”",
+    "Government Decree No. 6/2005 of 27 July 2005 on “Rules of Procedure for Foreign Investment”",
+    "Government Decree No. 1/2006 of 20 September 2006 on “General Quarantine Regulations”",
+    "Government Decree No. 13/2008 of 13 August 2008 on “Regulation on Intervention in Public Supply and Prices”",
+    "Government Resolution No. 16/2017 of 5 April 2017 on “National Tourism Policy”",
+    "Government Decree No. 27/2017 of 12 July 2012 on “Establishment of the Criteria for the Obligation of Supervisory Body or External Auditor in Commercial Companies”",
+    "Government Decree No. 28/2017 of 12 July 2017 on “Model Constitutive Acts of Commercial Companies”",
+    "Government Resolution No. 44/2017 of 12 July 2017 on “National Employment Strategy (2017 — 2030)”",
+    "Government Decree No. 2/2018 of 21 February 2018 on “Regulation of Procedure for Private Investment”",
+    "Ministerial Order No. 6/2008 of 24 December 2008 on “Price Stabilization Measures to Fight Inflation and Speculative Prevention”",
+    "Ministerial Order No. 1/2009 of 8 April 2009 “Specific Regulation on the Popular Lottery”",
+    "Resolution of the Governing Board of the Banking and Payments Authority No. 6/2007 of 17 August 2007 concerning the Approval of the Instruction No. 1/2007 on “Licensing of General Insurance Companies”",
+    "Resolution of the Governing Board of the Banking and Payments Authority No. 7/2007 of 17 August 2007 concerning the Approval of the Instruction No. 2/2007 on “Licensing of Insurance Intermediaries”",
+    "Resolution by the Governing Board of the Banking and Payments Authority No. 8/2009 of 2 September 2009 on “Approval of Public Instruction No. 4/2009 on the Importation and Exportation of Cash”",
+    "Resolution of the Governing Board of the Banking and Payments Authority No. 11/2010 of 17 December 2010 on “Approval of Public Instruction No. 6/2010 on ‘Licensing and Supervision of Other Deposit Taking Institutions (ODTIs)’”",
+    "BCTL Instruction No. 1/2013 of 27 September 2013 on “Licensing and Supervision of Money Transfer Operators”",
+    "Timor-Leste Index of Laws",
+    "26/06/2020",
+    "WT/ACC/TLS/7",
+    "Law No. 4/2016 of 25 May 2016 on “First Amendment to Law No. 11/2009 of 7 October 2009 on \"Administrative Division of Territory”",
+    "Law No. 1/2019 of 18 January 2019 on “First Amendment to Law No. 13/2005 of 2 September 2005 (Law on Petroleum Activities)”",
+    "Law No. 3/2019 of 15 August 2019 on “First Amendment to Law No. 3/2014 on the Creation of the Special Administrative Region of Oe-Cusse Ambeno and the Establishment of the Special Economic Zone \"Social Market of Oe-Cusse Ambeno and Ata�ro”",
+    "Law No. 5/2019 of 27 August 2019 on “First Amendment to Law No. 8/2008 of 30 June 2008, on the Approval of the Tax Law, First Amendment to Law No. 3/2003 of 1 July 2003 on the Taxation of Bayu-Undan Contractors and First Amendment to Law No. 4/2003 of 1 July 2003 on the Petroleum Development of Timor Sea (Tax Stability)”",
+    "Parliament Resolution No. 14/2016 of 31 August 2016 on “Ratification of the Convention on the Settlement of Investment Disputes between States and Nationals of Other States”",
+    "Decree-Law No. 1/2006 of 21 February 2006 on “Approval of the Civil Procedure Code”",
+    "Decree-Law No. 2/2014 of 15 January 2014 on “First Amendment to Decree-Law No. 42/2012 of 7 September 2012 on the Approval of the Legal Framework for Public Private Partnerships”",
+    "Decree-Law No. 24/2014 of 3 September 2014 on “Legal Regime Establishing the Basis for Tourism Policy of Timor-Leste”",
+    "Decree-Law No. 17/2015 of 24 June 2015 on “National Payment System”",
+    "Decree-Law No. 28/2015 of 19 August 2015 on “First Amendment to Decree-Law No. 19/2003 of 8 October 2003 (Ports Tariff Regulation of Timor-Leste)”",
+    "Decree-Law No. 45/2015 of 30 December 2015 on “Investment and Export Promotion Agency of Timor-Leste”",
+    "Decree-Law No. 5/2016 of 16 March 2016 on “National System of Protected Areas”",
+    "Decree-Law No. 13/2016 of 21 September 2016 on “Regulation on the Process of Opening Escrow Bank Accounts and Signing of Escrow Deposit Agreements within the Scope of the Public Private Partnership for the Port of T�bar”",
+    "Decree-Law No. 26/2016 of 29 June 2016 on “Inspecting Authority of Economic, Sanitary and Food Activity”",
+    "Decree-Law No. 33/2016 of 17 August 2016 on “Electricity Licensing and Tariff Regulation”",
+    "Decree-Law No. 2/2017 of 22 March 2017 on “Urban Solid Waste Management System”",
+    "Decree-Law No. 6/2017 of 19 April 2017 on “Bases for Territorial Planning”",
+    "Decree-Law No. 10/2018 of 9 April 2018 on “Statute of the Institute for Quality of Timor-Leste”",
+    "Decree-Law No. 16/2019 of 10 July 2019 on “First Amendment to Decree-Law No. 3/2011 of 26 January 2011 and to the Statutes of the National Bank of Commerce of Timor-Leste”",
+    "Decree-Law No. 27/2019 of 27 August 2019 on “Second Amendment to Decree-Law No. 8/2008 of 19 June 2008 creating the National Petroleum and Minerals Authority”",
+    "Decree-Law No. 30/2019 of 10 December 2019 on “Approval of the Sixth Amendment to Decree-Law No. 10/2005 of 21 November 2019 on the Legal Regime for Procurement”",
+    "Government Resolution No. 2/2004 of 28 January 2004 on “Approval of the Agreement between Timor-Leste and Portugal on Promotion and Reciprocal Protection of Investments”",
+    "Government Resolution No. 20/2008 of 13 August 2008 on “Public Supply of Essential Goods”",
+    "Government Decree No. 9/2008 of 16 April 2009 on “Regulation of the Provision of Telecommunications Services on the Mobile Network”",
+    "Government Decree No. 8/2009 of 18 November 2009 Regulating Decree-Law No. 29/2009 of 28 October 2009 on “Special Procurement for Priority Projects”",
+    "Government Resolution No. 8/2011 of 16 March 2011 on “Approval of the Agreement between Germany and Timor-Leste on the Promotion and Reciprocal Protection of Investments and Protocol to the Agreement”",
+    "Government Resolution No. 9/2012 of 28 March 2012 on “Approval of the Transaction Agreement between the State and Timor Telecom”",
+    "Government Resolution No. 13/2012 of 9 May 2012 on “Establishment of the Regime for Setting Maximum Marketing Margins for Certain Essential Goods and Other Measures to Combat Inflation”",
+    "Government Resolution No. 18/2014 of 24 July 2014 on “Approval of the Economic and Technical Cooperation Agreement between the Government of Timor-Leste and the Government of China”",
+    "Government Resolution No. 37/2014 of 17 December 2014 on “Approval of the Heineken Investment Project and the Draft Special Investment Agreement”",
+    "Government Resolution No. 33/2015 of 5 October 2015 on “Approval of the Land Transfer for the Construction of a Hotel Complex” (Pelican Paradise)",
+    "Government Resolution No. 44/2015 of 22 December 2015 on “Participation of Timor Gap in Oil Operations in the Exclusive Area of Timor-Leste”",
+    "Government Resolution No. 6/2016 of 17 February 2016 on “Establishment of the National Commission for Trade Facilitation (CONFAC)”",
+    "Government Decree No. 7/2016 of 15 June 2016 on “National Labour Council”",
+    "Government Resolution No. 39/2016 of 23 November 2016 on “Onshore Block Subdivision”",
+    "Government Resolution No. 41/2016 of 23 November 2016 on “Approval of the State's Participation in the Business Corporation “TL Cement” and the Draft of the Contract Promising to Increase Share Capital and to Transform the Company”",
+    "Government Resolution No. 42/2016 of 6 December 2016 on “Adoption of the Rules of the Revised Arusha Declaration of the World Customs Organization”",
+    "Government Resolution No. 45/2016 of 26 October 2016 on “Trade Cooperation Agreement between the Government of Timor-Leste and the Government of Kuwait”",
+    "Government Resolution No. 12/2017 of 8 March 2017 on “National Policy on Food and Nutrition Safety”",
+    "Government Resolution No. 36/2017 of 21 June 2017 on “Amendment to Government Resolution No. 33/2016 of 5 October 2016” (Pelican Paradise)",
+    "Government Resolution No. 39/2017 of 27 July 2017 on “Legal regime for Procurement, Public Contracts and its Infringement”",
+    "Government Resolution No. 51/2017 of 13 December 2017 on “Rules of Procedure of Council of Ministers”",
+    "Government Resolution No. 24/2017 of 17 May 2017 on “Adoption of the ASYCUDA World Computer System as a Platform for Implementing Single Electronic Window in Timor-Leste”",
+    "Government Decree No. 4/2019 of 29 May 2019 on “Approval of the First Amendment to Government Decree No. 2/2018 of 21 February 2018 Approving the Regulation on Private Investment Procedures”",
+    "Ministerial Diploma No. 1/2009 of 18 September 2009 on “Procedures for Certification of Origin for Coffee from Timor-Leste”",
+    "Ministerial Diploma No. 6/MTCI/III/2011 of 23 March 2011 on “Sale and Distribution Price of Locally Produced Corn”",
+    "Ministerial Diploma No. 11/MTCI/VI/2011 of 7 June 2011 on “Rice”",
+    "Ministerial Diploma No. 14/2012 of 30 May 2012 on “Intervention in the Public Supply of Rice”",
+    "Ministerial Diploma No. 1/2013 of 23 January 2013 on “Intervention in the Public Supply of Rice and Standardization of Prices”",
+    "Ministerial Diploma No. 2/2013 of 27 February 2013 on “Intervention in the Public Supply Rice in Oecussi”",
+    "Ministerial Diploma No. 2/2014 of 18 February 2014 on “Mines and Quarries”",
+    "Joint Ministerial Diploma No. 32/2017 of 17 May 2017 on “Regulation of Price of Rice for Re-sale”",
+    "Joint Ministerial Diploma No. 42/2017 of 21 June 2017 on “Regulation of the Competencies of Municipal Authorities and Municipal Administrations in the Field of Public Works”",
+    "Joint Ministerial Diploma No. 43/2017 of 21 June 2017 on “Regulation on the Competencies of Municipal Authorities and Municipal Administrations in the Field of Water and Sanitation”",
+    "BCTL Regulation No. 3/2017 of 29 August 2017 on “Issue and Use of Coins in Timor-Leste”",
+    "03/09/2020",
+    "WT/ACC/TLS/9",
+    "Law No. 5/2014 of 19 November 2014 on “Media”",
+    "Law No. 11/2017 of 24 May 2017 on “Immigration and Asylum”",
+    "Law No. 14/2017 of 2 August 2017 on “Legal Regime for Forestry”",
+    "Law No. 6/2019 of 4 December 2019 on “Second Amendment to Law No. 13/2005 of 2 September 2019 (Law on Petroleum Activities)”",
+    "Rules of Procedure of the National Parliament No. 1/2016 of 11 May 2016",
+    "Decree-Law No. 13/2003 of 22 July 2003 on “Bases for the National Electricity System”",
+    "Decree-Law No. 4/2004 of 11 February 2004 on “Water Supply for Public Consumption”",
+    "Decree-Law No. 31/2011 of 27 July 2011 on “Timor Gap — Timor Gas & Petroleum”",
+    "Decree-Law No. 51/2011 of 21 December 2011 on “Legal Regime for Advertising Activities”",
+    "Decree-Law No. 35/2012 of 18 July 2012 on “Business Registration and Verification Service (SERVE)” and establishment of the �New Business Registration System�",
+    "Decree-Law No. 10/2014 of 14 May 2014 on “Slaughterhouse Licensing Regime”",
+    "Decree-Law No. 13/2014 of 14 May 2014 on “Hygienic and Sanitary Conditions for Preparation, Transport and Sale of Meat and Meat Products”",
+    "Decree-Law No. 32/2014 on “Private Security”",
+    "Decree-Law No. 5/2015 of 22 January 2015 on “Statute of the Special Administrative Region of Oe-Cusse Ambeno”",
+    "Decree-Law No. 6/2016 of 20 April 2016 on “Legal Regime for Licensing, Operation and Control of the Activity of Games and Entertainment, Gaming Machines and Traditional Games”",
+    "Decree-Law No. 12/2016 of 11 May 2016 on “First Amendment to Decree-Law No. 2/2009 of 15 January 2009 on “Provision of the Autonomous Service of Medicines and Health Equipment (SAMES)””",
+    "Decree-Law No. 35/2016 of 7 September 2016 on “Installation Commission of the Authority for Inspection, Supervision of Economic, Food and Sanitary Activity”",
+    "Decree-Law No. 8/2017 of 26 April 2017 on “Expropriation for Public Purposes”",
+    "Decree-Law No. 28/2017 of 2 August 2017 on “Vehicle Movement Control Regime at the Entry and Exit from the National Territory”",
+    "Decree-Law No. 14/2018 of 17 August 2018 on “Structure of the VIII Constitutional Government”",
+    "Decree-Law No. 27/2020 of 19 June 2020 on “Second Amendment to Decree-Law No. 14/2018 “Organic Structure of the VIII Constitutional Government””",
+    "Government Decree No. 4/2005 of 27 July 2005 on “Rules of Procedure for National Investment”",
+    "Government Decree No. 1/2015 of 7 January 2015 on “Public Finance Procedures and Rules for Execution of the General Budget of the State for 2015”",
+    "Government Resolution No. 43/2017 of 5 July 2017 on “Preparation of Technical Documents on Procedures for Procurement for Execution of Public Works”",
+    "Government Resolution No. 9/2017 of 15 February 2017 on “National Policy for Information and Communication Technologies (ICT) (2017 to 2019)”",
+    "Ministerial Diploma No. 64/2016 of 16 November 2016 on “Specific Licensing Rules for Mining Activities”",
+    "ANPM Regulation No. 2/2016 of 28 December 2016 on “Downstream Commercial Activities”",
+    "BCTL Regulation No. 1/2013 of 6 September 2013 on “Licensing and Supervision of Money Transfer Operators”",
+    "BCTL Instruction No. 4/2017 of 28 March 2017 on “Importation and Exportation of Cash”",
+    "Law on “Approval of the Legal Regime for Voluntary Arbitration and changes to the Civil Procedure Code” (draft)",
+    "Decree-Law on “Animal Health and Quarantine” (draft, as of December 2019)",
+    "Decree-Law on “Plant Health and Quarantine” (draft, as of December 2019)",
+    "31/05/2021",
+    "WT/ACC/TLS/15",
+    "Law No. 3/2021 of 2 March 2021 “Authorizing the Government to Proceed with Amending the Code of Civil Procedure”",
+    "Law No. 7/2020 of 26 August 2020 on “Measures to Prevent and Combat Corruption”",
+    "Law No. 6/2021 of 31 March 2021 on “Approval of the Judicial System for Voluntary Arbitration and Proceeding with the First Amendment to the Code of Civil Procedure”",
+    "Law No. 8/2021 of 3 May 2021 on “First Amendment to Law No. 14/2020 of 29 December 2020 on General State Budget for 2021 and Approval of Socio-Economic Support Measures”",
+    "Decree-Law No. 29/2020 of 22 July 2020 on “Creation of the State-Owned Electricity Company of Timor-Leste and Approval of its Statutes”",
+    "Decree-Law No. 40/2020 of 25 September 2020 on “Creation of the National Authority for Electricity and Approval of its Statutes”",
+    "Government Resolution No. 9/2020 of 19 March 2020 on “Creation of the Eventual Technical Commission for the Preparation of an Integrated Strategy for the Implementation of a Unique Identifier System for Timorese Citizens”",
+    "Government Resolution No. 31/2020 of 2 September 2020 on “Creation of the Inter-Ministerial Commission for Tax Reform and Public Finance Management and the Inter-Ministerial Sub-Committee for State Asset Management Reform”",
+    "National Parliament Resolution No. 8/2021 of 17 March 2021 on “Accession of Timor-Leste to the 1958 New York Convention on the Recognition and Enforcement of Foreign Arbitral Awards”",
+    "Export Promotion Law (draft)",
+    "Pesticides Law (draft)",
+    "Quarantine Requirements of Timor-Leste (draft)",
+    "Negative List of Activities and Sectors Excluded from the Private Investment, as published by TradeInvest on 28 May 2021",
+    "2017 Investment Guide of Timor-Leste",
+    "09/06/2021",
+    "WT/ACC/TLS/17",
+    "Law No. 2/2009 of 6 May 2009 on “Protection of Witnesses”",
+    "Law No. 2/2016 of 3 February 2016, First Amendment to Law No. 3/2004 of 14 April 2004 on “Political Parties”",
+    "Resolution of the National Parliament No. 25/2008 of 10 December 2008 on “Ratification, for Accession, of the United Nations Convention against Corruption”",
+    "Decree-Law No. 30/2011 of 27 July 2011 on “Conditions and Procedures to be Observed in relation to the Import of Motor Vehicles”",
+    "Decree-Law No. 36/2012 of 18 July 2012 on “Control of Imports and Exports of Substances that Deplete the Ozone Layer”",
+    "Decree-Law No. 7/2020 of 19 February 2020 on “Import, Transport, Storage and Use of Explosive Products for Civil Construction, Petroleum and Mineral Activities”",
+    "Government Resolution No. 12/2019 of 13 March 2019 on “Approval of the Code of Conduct for Members of the Government”",
+    "Government Resolution No. 38/2020 of 23 September 2020 on “Approval of the Public Administration Reform Program 2019-2023 and Establishment of the Mechanisms for Monitoring of Its Implementation”",
+    "Ministerial Order No. 4/2004 of 14 July 2004 on “Percentage of Insurance of Imported Goods”",
+    "Ministerial Diploma No. 10/2004 of 22 September 2004 on “Licensing Fees for Pharmaceutical Activities”",
+    "Ministerial Decree No. 12/2004 of 6 October 2004 on “Classification of Medicines”",
+    "Ministerial Decree No. 34/2018 of 31 October 2018 on “Table of Emoluments of SERVE, IP”",
+    "Ministerial Circular Note No. 3/2017/X/MS of 5 October 2017 on “Import of Narcotics or Psychotropic Substances”",
+    "Ministerial Circular Note No. 9 11/2017/XII/MS of 18 December 2017 on “Natural Medicines”",
+    "15/06/2021",
+    "WT/ACC/TLS/18",
+    "Law No. 6/2020 of 6 February 2020 on “Legal Framework for the Protection and Conservation of Biodiversity”",
+    "16/06/2021",
+    "WT/ACC/TLS/19",
+    "Seventh Amendment to Decree-Law No. 10/2005 of 21 November 2005 on “Approval of the Procurement Legal Regime”",
+    "CBTL Instruction No. 08/2009 of 2 September 2009 on “Approval of Public Instruction No. 4/2009 om \"Importation and Exportation of Cash”",
+    "CBTL Instruction No. 5/2017 of 25 August 2017 on “Customer Identification, Record Keeping and Transaction Report”",
+    "Economic Recovery Plan of Timor-Leste for 2020-2023",
+    "03/03/2022",
+    "WT/ACC/TLS/21",
+    "Decree-Law No. 26/2014 of 10 September 2014 on “Establishment of the National Logistics Center”",
+    "Decree Law No. 2/2020 of 8 January 2020 on “Establishment of the Structure of the Customs Authority”",
+    "Law No. 10/2021 of 16 June 2021 on First Amendment to Law No. 11/2017 of 24 May 2017 on “Migration and Asylum”",
+    "Law No. 23/2021 of 10 November 2021 on “Local Governments and Administrative Decentralization”",
+    "Law No. 25/2021 of 2 December 2021 on “System of Courts”",
+    "Government Resolution No. 29/2020 of 19 August 2020 on “Establishment of the Commission for Coordination and Monitoring of Institutional Reforms”",
+    "2017 Timor-Leste Investment Guide",
+    "29/07/2022",
+    "WT/ACC/TLS/23",
+    "Law No. 12/2021 of 30 June 2021 on “Mining Code”",
+    "Law No. 4/2022 of 23 March 2022 on “Legal Regime of Public Professional Associations”",
+    "Decree-Law No. 15/2021 of 15 September 2021 on “First Amendment to Decree-Law No. 10/2018 of 9 April 2018 on the Statute of the Institute for Quality of Timor-Leste”",
+    "Decree-Law No. 9/2022 of 24 February 2022 on “Legal Regime of Building and Urbanization”",
+    "Decree-Law No. 14/2022 of 6 April 2022 on “Land Registry Code”",
+    "Decree-Law No. 22/2022 of 11 May 2022 on “Legal Regime of Procurement, Public Contracts and Respective Interactions”",
+    "Decree-Law No. 39/2022 of 1 June 2022 on “First Amendment to Decree-Law No. 5/2011 of 9 February 2011 on \"Environmental Licensing”",
+    "Decree-Law No. 41/2022 of 8 June 2022 on “Establishment of the National Environmental Licensing Authority, I.P. and the Approval of its Statutes”",
+    "Decree-Law No. 42/2022 of 8 June 2022 on “Establishment of the Designated Authority to Combat Climate Change. I.P. and the Approval of its Statutes”",
+    "Decree-Law No. 43/2022 of 8 June 2022 on “Mining Company of Timor-Leste”",
+    "Decree-Law No. 44/2022 of 8 June 2022 on “Legal Framework for Industrial Parks”",
+    "Industrial Property Code (draft)",
+    "Copyright Code (draft)",
+    "Decree-Law on “Establishment of the Institute of Industrial Property” (draft)",
+    "Decree-Law on “Industrial Licensing” (draft)",
+    "Decree-Law on “General Regime on Rules of Origin” (draft)",
+    "Law on “Legislative Authorisation in the Area of Company and Insolvency” (draft)",
+    "Decree-Law on “Electronic Commerce” (draft)",
+    "Decree-Law on “First Amendment to Decree-Law No. 34/2017 of 27 September 2017 on “Licensing of Economic Activities”” (draft)",
+    "Government Decree on “National Secretariat on Accession to the World Trade Organization” (draft)",
+    "Government Resolution on “First Amendment to the Statutes of the National Commission on Trade Facilitation (CONFAC), approved by Government Resolution No. 6/2016 of 17 February 2016” (draft)",
+    "Industrial Policy (draft)",
+    "28/09/2022",
+    "WT/ACC/TLS/25",
+    "Decree-Law on Customs Valuation (draft)",
+    "Land Transport Law (draft)",
+    "16/11/2022",
+    "WT/ACC/TLS/26",
+    "Export Promotion Law (draft)",
+    "Decree-Law on Legal Regime for Administrative Offences (draft)",
+    "Decree-Law on Organic Regulation of SERVE (draft)",
+    "Decree-Law on Procedure for Import Licensing (draft)",
+    "Decree-Law on Recovery and Insolvency Code (draft)",
+    "Decree-Law on Safety, Health and Hygiene at Work (draft)",
+    "14/02/2023",
+    "WT/ACC/TLS/27",
+    "Law No. 1/2023 of 18 January 2023 on “Insolvency Law”",
+    "Law No. 15/2022 of 21 December 2022 on “State Budget for 2023” (Article 3)",
+    "Copyright Law No. 14/2022 of 21 December 2022",
+    "Decree-Law No. 95/2022 of 28 December 2022 on “Rules of Origin”",
+    "Law No. 12/2022 of 21 December 2022 \"First Amendment to the Law No. 25/2021 on “System of Courts”",
+    "Decree-Law No. 87/2022 of 14 December 2022 “First amendment to Decree-Law No. 14/2017 of 5 April 2017 on “Customs Code””",
+    "Decree-Law No. 83/2022 of 23 November 2022 “First Amendment to Decree-Law No. 34/2017 on “Licensing of Economic Activities””",
+    "Government Resolution No. 34/2022 of 16 November 2022 on “Private Sector Support”",
+    "Decree-Law No. 70/2022 of 28 September 2022 on “Management of Industrial Parks”",
+    "Public Financial Management Reform Strategy, endorsed by the Council of Ministers on 28 December 2022",
+    "Decree-Law No. 35/2021 of 29 December 2021 on “Territorial Planning”",
+    "Decree Law No. 16/2021 of 15 September 2021 on “General Structure of the Public Administration”",
+    "Decree-Law No. 8/2021 of 30 June 2021 establishing the “Legal Regime for Classification and Qualification of Soil”",
+    "Government Decree No. 4/2019 of 29 May 2019 on “Regulation and Implementation of Private Investment Law (First amendment)”",
+    "National Strategic Development Plan 2011-2030, endorsed by the Council of Ministers in April 2010",
+    "Decree-Law on “Industrial Property Code” (draft)",
+    "Decree-Law on “Regulation on Business Registration Procedure” — Amendment to Decree Law No. 16/2017 (draft)",
+    "Decree-Law on “Commercial and Industrial Licensing Activities” (draft)",
+    "Decree-Law on “Regulation for Organization of Ship Inspection Services” (draft)",
+    "Decree-Law on “National Registry of Ships and Vessels” (draft)",
+    "Policy on “Trade Remedies” (draft)",
+    "Law on “Bar Association” (draft)",
+    "19/04/2023",
+    "WT/ACC/TLS/29",
+    "Tax Law (draft)",
+    "25/07/2023",
+    "WT/ACC/TLS/30",
+    "Decree-Law No. 41/2023 of 31 May 2023 on “Animal Health and Quarantine”",
+    "Decree-Law No. 36/2023 of 31 May 2023 on “Phytosanitary and Quarantine”",
+    "Decree-Law No. 37/2023 of 31 May 2023 on “First Amendment to Decree-Law No. 16/2017 of 17 May 2017 on “Business Registration”; First Amendment to Decree-Law No. 7/2017 of 22 March 2017 on “Business Registration and Verification Service, I.P. (SERVE)” and Second Amendment to Decree-Law No. 16/2004 of 1 October 2004 “Law on Cooperatives”",
+    "Government Resolution No. 24/2023 of 24 May 2023 on “First Amendment to the Government Resolution No. 6/2016 of 17 February 2016 on “Establishment of the National Commission for Trade Facilitation (CONFAC)”",
+    "Government Decree No. 3/2023 of 17 May 2023 on “Establishment of the National Secretariat for Accession to the World Trade Organization”",
+    "Law No. 11/2023 of 19 April 2023 on “Safety, Health and Hygiene at Work”",
+    "Decree-Law No. 10/2022 of 4 March 2022 on “Approval of Measures to Strengthen the Distribution of Basic Food Baskets to the Timorese Families in Most Need and to Support Local Economic Operators and Creation of a Special Procurement Regime for this Purpose, under the Economic Recovery Plan”",
+    "Government Resolution No. 20/2022 of 18 May 2022 on the “Establishment of the Inter-Ministerial Commission for Coordination of the Value Chain and Stimulation of Local Production”",
+    "Timor-Leste Investment Guide (revision) and the Investment Reform Map (draft)",
+    "Parliament Resolution on “Ratification of the International Convention on the Harmonized Commodity Description and Coding System” (draft)",
+    "Decree-Law on “Commercial Licensing” (draft)",
+    "07/12/2023",
+    "WT/ACC/TLS/32",
+    "Resolution by the National Parliament, approved on 15 November 2023 on “Ratification of the International Convention on the Harmonized Commodity Description and Coding System (HS)”",
+    "Decree-Law on “Commercial Licensing”, approved by the Council of Ministers on 18 November 2023",
+    "Decree-Law on “Industrial Licensing”, approved by the Council of Ministers on 18 November 2023",
+    "Decree-Law on “Regulation for the Organization of Ship Inspection Services”, approved by the Council of Ministers on 18 November 2023",
+    "Decree-Law on “E-commerce”, approved by the Council of Ministers on 18 November 2023",
+    "Decree-Law on “National Registry of Ships and Vessels”, approved by the Council of Ministers on 18 November 2023",
+    "Industrial Policy, approved by the Council of Ministers on 18 November 2023",
+    "Decree-Law on “Establishment of the Industrial Property (IP) Institute”, approved by the Council of Ministers on 6 December 2023",
+    "Decree-Law on “Trade Remedies”, approved by the Council of Ministers on 6 December 2023",
+    "Trade Remedies Regime (Policy on Trade Remedies), endorsed by the MCAE on 18 November 2023",
+    "Timor-Leste Investment Reform Map: “Modernizing Timor-Leste's investment policy and promotion framework to attract investment in priority sectors, stimulate growth and support diversification of the economy”, approved by the MCAE on 1 October 2023",
+    "Timor-Leste Investment Guide — 2023 Edition, approved by the MCAE on 1 October 2023",
+    "Decree-Law No. 40/2023 of 31 May 2023 on “Legal Metrology”",
+    "Competition Law (draft)",
+    "VAT Law (draft)",
+    "Consultation documents",
+    "Click for details",
+    "Hide details",
+    "Consultation notice",
+    "Notified consultation document",
+    "III. Bilateral Market Access Negotiations",
+    "Goods Offer(s)",
+    "28/05/2021",
+    "WT/ACC/SPEC/TLS/2",
+    "(+",
+    "revisions",
+    ")",
+    "Services Offer(s)",
+    "01/06/2021",
+    "WT/ACC/SPEC/TLS/3",
+    "(+",
+    "revisions",
+    ")",
+    "Register of Bilateral Market Access Agreements",
+    "Draft Goods Schedule",
+    "07/12/2023",
+    "WT/ACC/SPEC/TLS/6/Rev.1",
+    "(+",
+    "revisions",
+    ")",
+    "Draft Services Schedule",
+    "07/12/2023",
+    "WT/ACC/SPEC/TLS/7/Rev.1",
+    "(+",
+    "revisions",
+    ")",
+    "Goods and Services Technical Verification Meetings",
+    "IV. Summary of Final Meeting of the Working Party",
+    "V. Accession Package (�Terms of Accession�, de-restricted)",
+    "Ministerial Conference/General Council Decision on the Accession",
+    "04/03/2024",
+    "WT/MIN(24)/32, WT/L/1187",
+    "Protocol of Accession",
+    "04/03/2024",
+    "WT/MIN(24)/32, WT/L/1187",
+    "Report of the Working Party",
+    "18/01/2024",
+    "WT/ACC/TLS/34, WT/MIN(24)/4",
+    "Goods Schedule (Schedule of Concessions and Commitments Annexed to the GATT 1994)",
+    "18/01/2024",
+    "WT/ACC/TLS/34/Add.1, WT/MIN(24)/4/Add.1",
+    "Services Schedule (Schedule of Specific Commitments Annexed to the GATS)",
+    "18/01/2024",
+    "WT/ACC/TLS/34/Add.2, WT/MIN(34)/4/Add.2",
+    "VI. Accessions Commitments Database (ACDB)",
+    "Specific Accession Commitments",
+    "VII. Instrument of Acceptance",
+    "Notification of Acceptance and Entry Into Force of the Protocol of Accession",
+    "31/07/2024",
+    "News item",
+    "VIII. Date of Membership",
+    "30/08/2024",
+    "166th WTO member",
+    "News item",
+    "IX. Since 1995, this is the…",
+    "38th economy that joined the WTO pursuant to Article XII of the Marrakesh Agreement.",
+    "All",
+    "documents on the accession of Timor-Leste in Documents Online by date of circulation",
+    "help",
+    "Note:",
+    "The de-restriction of documents is a key component of the transparency obligations of the Multilateral Trading System. Paragraphs 1 and 2(e) of the Ministerial Council Decision",
+    "WT/L/452",
+    "of 14 May 2002 provide that “documents relating to working parties on accession shall be restricted and shall be automatically de-restricted upon the adoption of the report of the working party” by the Ministerial Conference/General Council. The time of completion of the de-restriction process depends on the amount and complexities of the documents involved. Prior to 2002, the de-restriction of accession-related documents was governed by a different set of rules (i.e. General Council Decision",
+    "WT/L/160/Rev.1",
+    "of 26 July 1996), which only affect documents circulated prior to 2002."
+  ],
+  "raw_text": "WTO | Accessions: Timor-Leste\nhome\nwto membership\naccessions\ntimor-leste\nACCESSIONS\nTimor-Leste\nThis page gathers key information on Timor-Leste's negotiations to join the WTO. Timor-Leste became the 166th WTO member on 30 August 2024.\nPage for Timor-Leste as a Member\nProfiles\nJargon buster\nUser guide to WTO Accession Jargon\nNews\nCurrent status in the accession process\nFormal working party meetings\nPhotos\nMore photos\nProblems viewing this page?\nIf so, please contact\n[email protected]\ngiving details of the operating system and web browser you are using.\nTimor-Leste's Timeline\nI. Overview\nApplication received\n07/04/2015\nWT/ACC/TLS/1\nAccession Working Party established\n07/12/2016\nWT/GC/M/165\nTerms of reference & accession Working Party membership\n16/12/2016\nWT/ACC/TLS/2\n(+\nrevisions\n)\nChairperson of the Accession Working Party\n2nd\n03/2019 — present\nH.E. Mr. Rui Macieira (Portugal)\n1st\n09/2017 — 12/2018\nH.E. Mr. Pedro Nuno B�rtolo (Portugal)\nFormal Meetings of the Working Party\nDate of the meeting\nConvening notice\nStatement(s) by the Head of the Delegation\nStatement(s) by Working Party members\nDelegation list\nOther documents for the meeting\nNews item\n1st\n01/10/2020\n—\nDocuments\nNews item\n2nd\n29/07/2021\n—\nDocuments\nNews item\n3rd\n29/04/2022\n—\nDocuments\nNews item\n4th\n30/09/2022\n—\nDocuments\nNews item\n5th\n20/04/2023\n—\nDocuments\nNews item\n6th\n11/10/2023\n—\nDocuments\nNews item\n7th\n11/01/2024\n—\nDocuments\nNews item\nInformal Meetings of the Working Party\nDate of the meeting\nConvening fax\nStatement(s) by the Head of the Delegation\n—\n—\n—\n—\nPlurilateral Meetings\nDate of the meeting\nConvening fax\nStatement(s) by the Head of the Delegation\n—\n—\n—\n—\nII. Multilateral Negotiations\nMemorandum on the Foreign Trade Regime (MFTR)\n23/06/2017\nWT/ACC/TLS/3\n(+\ncorrigenda/revisions\n)\nInitial cycle(s) of Questions and Replies, following the circulation of the MFTR\n03/06/2020\nWT/ACC/TLS/4\nFactual Summary of Points Raised\n15/06/2021\nJOB/ACC/TLS/4\nAdditional Questions & Replies\n31/05/2021\nWT/ACC/TLS/16\n(+\nrevisions\n)\n28/02/2022\nWT/ACC/TLS/20\n(+\nrevisions\n)\n05/08/2022\nWT/ACC/TLS/24\n(+\nrevisions\n)\nElements of a Draft Report of the Working Party\n04/03/2022\nWT/ACC/SPEC/TLS/4\n(+\nrevisions\n)\nDraft Report of the Working Party\n05/08/2022\nWT/ACC/SPEC/TLS/5\n(+\nrevisions\n)\nAgriculture\n(\nWT/ACC/22/Add.1\n), including Questions and Replies\nSPS Checklist\n(\nWT/ACC/22/Add.2\n)\n31/05/2021\nWT/ACC/TLS/13\n(+\nrevisions\n)\nTBT Checklist\n(\nWT/ACC/22/Add.2\n)\nTRIPS Questionnaire\n(\nWT/ACC/22/Add.2\n)\nImport Licensing Procedures Questionnaire\n(\nWT/ACC/22\n+\nrevisions\n)\n31/05/2021\nWT/ACC/TLS/10\n(+\nrevisions\n)\nCustoms Valuation Checklist\n(\nWT/ACC/22\n+\nrevisions\n)\n26/06/2020\nWT/ACC/TLS/8\nState-Trading Questionnaire\n(\nWT/ACC/22\n+\nrevisions\n)\nDraft Subsidies Notification\n(\nWT/ACC/22/Add.2\n)\nComprehensive Legislative Action Plan (LAP)\n04/06/2020\nWT/ACC/TLS/6\n(+\nrevisions\n)\nRule-specific Action Plans\nTechnical Barriers to Trade (TBT) Agreement\n31/05/2021\nWT/ACC/TLS/11\n(+\nrevisions\n)\nSanitary and Phytosanitary (SPS) Agreement\n31/05/2021\nWT/ACC/TLS/12\n(+\nrevisions\n)\nTrade-Related Aspects of Intellectual Property Rights (TRIPS)\n31/05/2021\nWT/ACC/TLS/14\n(+\nrevisions\n)\nLegislation and implementing regulations\nClick for details\nHide details\nLegislation notice\nNotified legislation\n03/06/2020\nWT/ACC/TLS/5\nIndonesian Civil Code S. No. 23, of April 1847\nUNTAET Regulation No. 2000/8 of 25 February 2000 on “Bank Licensing and Supervision”\nUNTAET Regulation No. 2001/14 of 20 July 2001 on “Official Currency and Legal Tender of East Timor”\nUNTAET Executive Order No. 2002/12 of 18 May 2002 on “Trade of Goods Bearing the National Symbols of East Timor”\nConstitution of The Democratic Republic of Timor-Leste\nLaw No. 1/2002 of 7 August 2002 on “Publication of Acts”\nLaw No. 2/2002 of 7 August 2002 on “Interpretation of Applicable Law on 19 May 2002”\nLaw No. 1/2003 of 10 March 2003 on “Legal Regime of Real Estate”\nLaw No. 10/2003 of 10 December 2003 on “Interpretation of Section 1 of Law No. 2/2002, of 7 August, and Sources of Law”\nLaw No. 5/2004 of 28 April 2004 on “Status of Members of the Parliament”\nLaw No. 4/2005 of 7 June 2005 on “Domestic Investment”\nLaw No. 5/2005 of 7 June 2005 on “Foreign Investment”\nLaw No. 6/2005 of 6 July 2005 on “Regime for Licensing, Oversight and Regulation of Insurance Companies and Insurance Intermediaries”\nLaw No. 8/2005 of 3 August 2005 on “Petroleum Taxation Law”\nLaw No. 13/2005 of 2 September 2005 on “Petroleum Activities”\nLaw No. 8/2008 of 30 June 2008 “Taxes and Duties Act”\nLaw No. 6/2009 of 15 July 2009 on “First Amendment, by Parliamentary Consideration, to the Penal Code (adopted by Decree-Law No. 19/2009 of 8 April)”\nLaw No. 11/2009 of 7 October 2009 on “Administrative Division of Territory”\nLaw No. 4/2011 of 1 July 2011 on “Crimes of Monopolization and Speculation”\nLaw No. 5/2011 of 15 June 2011 on “Organic Law of the Central Bank of Timor-Leste”\nLaw No. 10/2011 of 14 September 2011 “Civil Code”\nLaw No. 14/2011 of 28 September 2011 on “Private Investment”\nLaw No. 17/2011 of 28 December 2011 on “Legal Regime for the Prevention of and Combat against Money Laundering and Financing of Terrorism”\nLaw No. 4/2012 of 21 February 2012 “Labour Code”\nLaw No. 5/2012 of 29 February 2012 on “Strike”\nLaw No. 3/2014 of 18 June 2014 on “Creation of the Special Administrative Region Oe-Cusse Ambeno and Establishment of the Special Zone of Social Market Economy”\nLaw No. 8/2016 of 8 July 2016 on “Consumer Protection”\nLaw No. 10/2017 of 17 May 2017 on “Commercial Companies”\nLaw No. 13/2017 of 5 June 2017 on “Special Regime for Determination of Ownership of Immovable Property”\nLaw No. 15/2017 of 23 August 2017 on “Private Investment”\nLaw No. 4/2019 of 27 August 2019 on “Special Labour and Migration Regime Applicable to the Bayu-Undan Project”\nParliament Resolution No. 16/2017 of 25 July 2017 “On Ratification, for Accession, of the International Convention Establishing the World Organization for the Protection of Intellectual Property”\nParliament Resolution on “Timor-Leste's accession to the 1958 New York Convention on the Recognition and Enforcement of Foreign Arbitral Awards” (draft)\nDecree-Law No. 2/2003 of 10 March 2003 on “Bases for the Road Transport System”\nDecree-Law No. 11/2003 of 29 July 2003 on “Establishment of the Bases for the Telecommunications Sector”\nDecree-Law No. 14/2003 of 24 September 2003 on “Public Companies”\nDecree-Law No. 18/2003 of 8 October 2003 on “Road Transport Contracts”\nDecree-Law No. 19/2003 of 8 October 2003 on “Regulation of Port Fees and Charges”\nDecree-Law No. 20/2003 of 13 November 2003 on “Legal Tender in Timor-Leste”\nDecree-Law No. 21/2003 of 31 December 2003 on “Quarantine and Sanitary Control on Imported and Exported Goods”\nDecree-Law No. 6/2004 of 21 April 2004 on “General Bases of the Legal Regime for the Management and Regulation of Fisheries and Aquaculture”\nDecree-Law No. 12/2004 of 26 May 2004 on “Pharmaceutical Activities”\nDecree-Law No. 17/2004 of 3 November 2004 on “Bases for Postal Services”\nDecree-Law No. 18/2004 of 1 December 2004 on “Private Health Units”\nDecree-Law No. 19/2004 of 29 December 2004 on “Legal Regime of Real Estate: Official Allocation and Lease of Real Estate in the Private Domain of the State”\nDecree-Law No. 4/2005 of 20 July 2005 on “Amendment to Decree-Law No. 6/2004 of 21 April 2004” (General Bases of the Legal Regime for the Management and Regulation of Fisheries and Aquaculture)\nDecree-Law No. 7/2005 of 18 October 2005 on “Public Tendering in respect of Petroleum Contract Awards”\nDecree-Law No. 10/2005 of 21 November 2005 on “Legal Regime for Procurement”\nDecree-Law No. 11/2005 of 21 November 2005 on “Administrative Infractions of the Legal Regime for Procurement and the Legal Regime for Public Contracts”\nDecree-Law No. 12/2005 of 21 November 2005 on “Legal Regime for Public Contracts”\nDecree-Law No. 13/2005 of 1 December 2005 “Approval of the Criminal Procedure Code”\nDecree-Law No. 5/2006 of 1 March 2006 on “Legal Regime for Certification of Air Transportation Operators”\nDecree-Law No. 8/2006 of 15 March 2006 on “Regulation of Customs Duties of Timor-Leste”\nDecree-Law No. 14/2006 of 27 September 2006 on �First Amendment to the Legal Regime for Procurement”\nDecree-Law No. 20/2008 of 19 June 2008 on “National Petroleum Authority (NPA)”\nDecree-Law No. 24/2008 of 23 July 2008 on “Changes to the Legal Regime for Procurement”\nDecree-Law No. 28/2008 of 13 August 2008 on “Public Supply of Essential Goods and Management of Negative Effects of Inflation”\nDecree-Law No. 32/2008 of 27 August 2008 on “Administrative Procedure”\nDecree-Law No. 2/2009 of 15 January 2009 on “Special Legal Regime for the Provision of the Autonomous Service of Medicines and Health Equipment (SAMES)”\nDecree-Law No. 5/2009 of 15 January 2009 on “Regulations for Licensing, Sale and Quality of Drinking Water”\nDecree-Law No. 6/2009 of 15 January 2009 on “Regulation on Recreational and Social Gambling”\nDecree-Law No. 7/2009 of 15 January 2009 on “Regulation on Restaurants and Similar Establishments”\nDecree-Law No. 9/2009 of 18 February 2009 “Organic Law on the National Police”\nDecree-Law No. 19/2009 of 8 April 2009 on “Approval of Penal Code”, based on the legislative authorization granted by Law No. 13/2008 of 13 October 2008 and amended by Law No. 6/2009 of 15 July 2009\nDecree-Law No. 21/2009 of 6 May 2009 on “Funeral Transport Service”\nDecree-Law No. 23/2009 of 5 August 2009 on “Regime for Administrative Offences against Economy and Food Safety”\nDecree-Law No. 29/2009 of 28 October 2009 on “Special Procurement for Priority Projects”\nDecree-Law No. 1/2010 of 18 February 2010 on “Changes in the Legal Regime for Procurement”\nDecree-Law No. 2/2010 of 18 February 2010 on “Special Procedure for Awarding Construction Work Worth up to USD 250,000 to Local Companies Based in Sub-Districts”\nDecree-Law No. 3/2010 of 18 February 2010 on “Structure of the Commission for Monitoring of the Procurement Process and the Technical Secretariat for Procurement”\nDecree-Law No. 14/2010 of 26 August 2010 on “Temporary Procurement Measures”\nDecree-Law No. 26/2010 of 22 December 2010 in “Registration of Individual Entrepreneurs from the Building and Construction Sector”\nDecree-Law No. 27/2010 of 22 December 2010 on “Legal Regime Governing the Certification and Registration of Civil Construction and Technical Consulting Companies”\nDecree-Law No. 3/2011 of 26 January 2011 on “Converting the Microfinance Institution onto a Public Incorporated Company”\nDecree-Law No. 5/2011 of 9 February 2011 on “Environmental Licensing”\nDecree-Law No. 11/2011 of 23 March 2011 on “National Development Agency”\nDecree-Law No. 14/2011 of 29 March 2011 on “Establishment of the National Procurement Commission”\nDecree-Law No. 15/2011 of 29 March 2011 on “4th Amendment to Decree-Law No. 10/2005 of 21 November Approving the Legal Regime for Procurement”\nDecree-Law No. 18/2011 of 6 May 2011 on “Decentralized Development Programmes I and II”\nDecree-Law No. 24/2011 of 8 June 2011 on “Licensing of Commercial Activities”\nDecree-Law No. 28/2011 of 20 July 2011 on “Regulation on Industry and Marketing of Food”\nDecree-Law No. 29/2011 of 20 July 2011 on “Fair Price”\nDecree-Law No. 38/2011 of 17 August 2011 on “5th Amendment to Decree-Law No. 10/2005 of 21 November Approving the Legal Regime of Procurement”\nDecree-Law No. 1/2012 of 1 February 2012 on “Downstream Sector”\nDecree-Law No. 12/2012 of 29 February 2012 on “Agency Agreement”\nDecree-Law No. 15/2012 of 28 March 2012 on “Regulation of the Telecommunications Sector”\nDecree-Law No. 26/2012 of 4 July 2012 “Framework Law on Environment”\nDecree-Law No. 42/2012 of 7 September 2012 on “Legal Regime of the Public-Private Partnerships”\nDecree-Law No. 5/2013 of 28 December 2013 on “First Amendment to Law No. 17/2011 of 28 December on Approval of the Legal Regime for the Prevention of and Combat against Money Laundering and Financing of Terrorism, and Third Amendment to the Penal Code, approved by Decree-Law No. 19/2009 of 8 April”\nDecree-Law No. 11/2013 of 7 August 2013 on “Legal Regime for Procurement of the PDID”\nDecree-Law No. 16/2014 of 18 June 2014 on “Financial Intelligence Unit”\nDecree-Law No. 8/2014 of 19 March 2014 on “Legal Regime for Public-Private Partnerships”\nDecree-Law No. 43/2015 of 28 December 2015 on “Legal Regime of the Public Private Partnership for Tibar Port”\nDecree-Law No. 1/2016 of 9 February 2016 on “First Amendment to Decree-Law No. 20/2008 of 19 June 2008, which Created the National Petroleum Authority”\nDecree-Law No. 28/2014 of 24 September 2014 on “Special Procurement Regime for the Oe-Cussie Ambeno Special Administrative Region”\nDecree-Law No. 15/2016 of 8 June 2016 on “First Amendment to Decree-Law No. 11/2013 of 7 August Approving the Legal Regime for Procurement of the PDID”\nDecree-Law No. 19/2016 of 22 June 2016 on “Legal Regime for Licensing and Functioning of Travel and Tourism Agencies”\nDecree-Law No. 26/2016 of 29 June 2016 on “Establishment of the Authority for Inspection and Supervision of Economic, Sanitary and Food Activities”\nDecree-Law No. 32/2016 of 17 August 2016 on “Offshore Petroleum Operations in Timor-Leste”\nDecree-Law No. 7/2017 of 22 March 2017 on “Business Registration and Verification Service”\nDecree-Law No. 9/2017 of 29 March 2017 on “Organic Statute of the Customs Authority”\nDecree-Law No. 13/2017 of 5 April 2017 on “Organic Structure of the Tax Authority”\nDecree-Law No. 14/2017 of 5 April 2017 “Customs Code”\nDecree-Law No. 16/2017 of 17 May 2017 on “Business Registration”\nDecree-Law No. 23/2017 of 12 July 2017 on “Credit Guarantee System for Small and Medium-Sized Enterprises”\nDecree-Law No. 34/2017 of 27 September 2017 on “Licensing of Economic Activities”\nDecree-Law on “Plant Health and Quarantine — Recommendations” (draft)\nDecree-Law on “Animal Health and Quarantine” (draft)\nGovernment Decree No. 5/2004 of 21 July 2004 on “Regulation on Fishing”\nGovernment Decree No. 6/2005 of 27 July 2005 on “Rules of Procedure for Foreign Investment”\nGovernment Decree No. 1/2006 of 20 September 2006 on “General Quarantine Regulations”\nGovernment Decree No. 13/2008 of 13 August 2008 on “Regulation on Intervention in Public Supply and Prices”\nGovernment Resolution No. 16/2017 of 5 April 2017 on “National Tourism Policy”\nGovernment Decree No. 27/2017 of 12 July 2012 on “Establishment of the Criteria for the Obligation of Supervisory Body or External Auditor in Commercial Companies”\nGovernment Decree No. 28/2017 of 12 July 2017 on “Model Constitutive Acts of Commercial Companies”\nGovernment Resolution No. 44/2017 of 12 July 2017 on “National Employment Strategy (2017 — 2030)”\nGovernment Decree No. 2/2018 of 21 February 2018 on “Regulation of Procedure for Private Investment”\nMinisterial Order No. 6/2008 of 24 December 2008 on “Price Stabilization Measures to Fight Inflation and Speculative Prevention”\nMinisterial Order No. 1/2009 of 8 April 2009 “Specific Regulation on the Popular Lottery”\nResolution of the Governing Board of the Banking and Payments Authority No. 6/2007 of 17 August 2007 concerning the Approval of the Instruction No. 1/2007 on “Licensing of General Insurance Companies”\nResolution of the Governing Board of the Banking and Payments Authority No. 7/2007 of 17 August 2007 concerning the Approval of the Instruction No. 2/2007 on “Licensing of Insurance Intermediaries”\nResolution by the Governing Board of the Banking and Payments Authority No. 8/2009 of 2 September 2009 on “Approval of Public Instruction No. 4/2009 on the Importation and Exportation of Cash”\nResolution of the Governing Board of the Banking and Payments Authority No. 11/2010 of 17 December 2010 on “Approval of Public Instruction No. 6/2010 on ‘Licensing and Supervision of Other Deposit Taking Institutions (ODTIs)’”\nBCTL Instruction No. 1/2013 of 27 September 2013 on “Licensing and Supervision of Money Transfer Operators”\nTimor-Leste Index of Laws\n26/06/2020\nWT/ACC/TLS/7\nLaw No. 4/2016 of 25 May 2016 on “First Amendment to Law No. 11/2009 of 7 October 2009 on \"Administrative Division of Territory”\nLaw No. 1/2019 of 18 January 2019 on “First Amendment to Law No. 13/2005 of 2 September 2005 (Law on Petroleum Activities)”\nLaw No. 3/2019 of 15 August 2019 on “First Amendment to Law No. 3/2014 on the Creation of the Special Administrative Region of Oe-Cusse Ambeno and the Establishment of the Special Economic Zone \"Social Market of Oe-Cusse Ambeno and Ata�ro”\nLaw No. 5/2019 of 27 August 2019 on “First Amendment to Law No. 8/2008 of 30 June 2008, on the Approval of the Tax Law, First Amendment to Law No. 3/2003 of 1 July 2003 on the Taxation of Bayu-Undan Contractors and First Amendment to Law No. 4/2003 of 1 July 2003 on the Petroleum Development of Timor Sea (Tax Stability)”\nParliament Resolution No. 14/2016 of 31 August 2016 on “Ratification of the Convention on the Settlement of Investment Disputes between States and Nationals of Other States”\nDecree-Law No. 1/2006 of 21 February 2006 on “Approval of the Civil Procedure Code”\nDecree-Law No. 2/2014 of 15 January 2014 on “First Amendment to Decree-Law No. 42/2012 of 7 September 2012 on the Approval of the Legal Framework for Public Private Partnerships”\nDecree-Law No. 24/2014 of 3 September 2014 on “Legal Regime Establishing the Basis for Tourism Policy of Timor-Leste”\nDecree-Law No. 17/2015 of 24 June 2015 on “National Payment System”\nDecree-Law No. 28/2015 of 19 August 2015 on “First Amendment to Decree-Law No. 19/2003 of 8 October 2003 (Ports Tariff Regulation of Timor-Leste)”\nDecree-Law No. 45/2015 of 30 December 2015 on “Investment and Export Promotion Agency of Timor-Leste”\nDecree-Law No. 5/2016 of 16 March 2016 on “National System of Protected Areas”\nDecree-Law No. 13/2016 of 21 September 2016 on “Regulation on the Process of Opening Escrow Bank Accounts and Signing of Escrow Deposit Agreements within the Scope of the Public Private Partnership for the Port of T�bar”\nDecree-Law No. 26/2016 of 29 June 2016 on “Inspecting Authority of Economic, Sanitary and Food Activity”\nDecree-Law No. 33/2016 of 17 August 2016 on “Electricity Licensing and Tariff Regulation”\nDecree-Law No. 2/2017 of 22 March 2017 on “Urban Solid Waste Management System”\nDecree-Law No. 6/2017 of 19 April 2017 on “Bases for Territorial Planning”\nDecree-Law No. 10/2018 of 9 April 2018 on “Statute of the Institute for Quality of Timor-Leste”\nDecree-Law No. 16/2019 of 10 July 2019 on “First Amendment to Decree-Law No. 3/2011 of 26 January 2011 and to the Statutes of the National Bank of Commerce of Timor-Leste”\nDecree-Law No. 27/2019 of 27 August 2019 on “Second Amendment to Decree-Law No. 8/2008 of 19 June 2008 creating the National Petroleum and Minerals Authority”\nDecree-Law No. 30/2019 of 10 December 2019 on “Approval of the Sixth Amendment to Decree-Law No. 10/2005 of 21 November 2019 on the Legal Regime for Procurement”\nGovernment Resolution No. 2/2004 of 28 January 2004 on “Approval of the Agreement between Timor-Leste and Portugal on Promotion and Reciprocal Protection of Investments”\nGovernment Resolution No. 20/2008 of 13 August 2008 on “Public Supply of Essential Goods”\nGovernment Decree No. 9/2008 of 16 April 2009 on “Regulation of the Provision of Telecommunications Services on the Mobile Network”\nGovernment Decree No. 8/2009 of 18 November 2009 Regulating Decree-Law No. 29/2009 of 28 October 2009 on “Special Procurement for Priority Projects”\nGovernment Resolution No. 8/2011 of 16 March 2011 on “Approval of the Agreement between Germany and Timor-Leste on the Promotion and Reciprocal Protection of Investments and Protocol to the Agreement”\nGovernment Resolution No. 9/2012 of 28 March 2012 on “Approval of the Transaction Agreement between the State and Timor Telecom”\nGovernment Resolution No. 13/2012 of 9 May 2012 on “Establishment of the Regime for Setting Maximum Marketing Margins for Certain Essential Goods and Other Measures to Combat Inflation”\nGovernment Resolution No. 18/2014 of 24 July 2014 on “Approval of the Economic and Technical Cooperation Agreement between the Government of Timor-Leste and the Government of China”\nGovernment Resolution No. 37/2014 of 17 December 2014 on “Approval of the Heineken Investment Project and the Draft Special Investment Agreement”\nGovernment Resolution No. 33/2015 of 5 October 2015 on “Approval of the Land Transfer for the Construction of a Hotel Complex” (Pelican Paradise)\nGovernment Resolution No. 44/2015 of 22 December 2015 on “Participation of Timor Gap in Oil Operations in the Exclusive Area of Timor-Leste”\nGovernment Resolution No. 6/2016 of 17 February 2016 on “Establishment of the National Commission for Trade Facilitation (CONFAC)”\nGovernment Decree No. 7/2016 of 15 June 2016 on “National Labour Council”\nGovernment Resolution No. 39/2016 of 23 November 2016 on “Onshore Block Subdivision”\nGovernment Resolution No. 41/2016 of 23 November 2016 on “Approval of the State's Participation in the Business Corporation “TL Cement” and the Draft of the Contract Promising to Increase Share Capital and to Transform the Company”\nGovernment Resolution No. 42/2016 of 6 December 2016 on “Adoption of the Rules of the Revised Arusha Declaration of the World Customs Organization”\nGovernment Resolution No. 45/2016 of 26 October 2016 on “Trade Cooperation Agreement between the Government of Timor-Leste and the Government of Kuwait”\nGovernment Resolution No. 12/2017 of 8 March 2017 on “National Policy on Food and Nutrition Safety”\nGovernment Resolution No. 36/2017 of 21 June 2017 on “Amendment to Government Resolution No. 33/2016 of 5 October 2016” (Pelican Paradise)\nGovernment Resolution No. 39/2017 of 27 July 2017 on “Legal regime for Procurement, Public Contracts and its Infringement”\nGovernment Resolution No. 51/2017 of 13 December 2017 on “Rules of Procedure of Council of Ministers”\nGovernment Resolution No. 24/2017 of 17 May 2017 on “Adoption of the ASYCUDA World Computer System as a Platform for Implementing Single Electronic Window in Timor-Leste”\nGovernment Decree No. 4/2019 of 29 May 2019 on “Approval of the First Amendment to Government Decree No. 2/2018 of 21 February 2018 Approving the Regulation on Private Investment Procedures”\nMinisterial Diploma No. 1/2009 of 18 September 2009 on “Procedures for Certification of Origin for Coffee from Timor-Leste”\nMinisterial Diploma No. 6/MTCI/III/2011 of 23 March 2011 on “Sale and Distribution Price of Locally Produced Corn”\nMinisterial Diploma No. 11/MTCI/VI/2011 of 7 June 2011 on “Rice”\nMinisterial Diploma No. 14/2012 of 30 May 2012 on “Intervention in the Public Supply of Rice”\nMinisterial Diploma No. 1/2013 of 23 January 2013 on “Intervention in the Public Supply of Rice and Standardization of Prices”\nMinisterial Diploma No. 2/2013 of 27 February 2013 on “Intervention in the Public Supply Rice in Oecussi”\nMinisterial Diploma No. 2/2014 of 18 February 2014 on “Mines and Quarries”\nJoint Ministerial Diploma No. 32/2017 of 17 May 2017 on “Regulation of Price of Rice for Re-sale”\nJoint Ministerial Diploma No. 42/2017 of 21 June 2017 on “Regulation of the Competencies of Municipal Authorities and Municipal Administrations in the Field of Public Works”\nJoint Ministerial Diploma No. 43/2017 of 21 June 2017 on “Regulation on the Competencies of Municipal Authorities and Municipal Administrations in the Field of Water and Sanitation”\nBCTL Regulation No. 3/2017 of 29 August 2017 on “Issue and Use of Coins in Timor-Leste”\n03/09/2020\nWT/ACC/TLS/9\nLaw No. 5/2014 of 19 November 2014 on “Media”\nLaw No. 11/2017 of 24 May 2017 on “Immigration and Asylum”\nLaw No. 14/2017 of 2 August 2017 on “Legal Regime for Forestry”\nLaw No. 6/2019 of 4 December 2019 on “Second Amendment to Law No. 13/2005 of 2 September 2019 (Law on Petroleum Activities)”\nRules of Procedure of the National Parliament No. 1/2016 of 11 May 2016\nDecree-Law No. 13/2003 of 22 July 2003 on “Bases for the National Electricity System”\nDecree-Law No. 4/2004 of 11 February 2004 on “Water Supply for Public Consumption”\nDecree-Law No. 31/2011 of 27 July 2011 on “Timor Gap — Timor Gas & Petroleum”\nDecree-Law No. 51/2011 of 21 December 2011 on “Legal Regime for Advertising Activities”\nDecree-Law No. 35/2012 of 18 July 2012 on “Business Registration and Verification Service (SERVE)” and establishment of the �New Business Registration System�\nDecree-Law No. 10/2014 of 14 May 2014 on “Slaughterhouse Licensing Regime”\nDecree-Law No. 13/2014 of 14 May 2014 on “Hygienic and Sanitary Conditions for Preparation, Transport and Sale of Meat and Meat Products”\nDecree-Law No. 32/2014 on “Private Security”\nDecree-Law No. 5/2015 of 22 January 2015 on “Statute of the Special Administrative Region of Oe-Cusse Ambeno”\nDecree-Law No. 6/2016 of 20 April 2016 on “Legal Regime for Licensing, Operation and Control of the Activity of Games and Entertainment, Gaming Machines and Traditional Games”\nDecree-Law No. 12/2016 of 11 May 2016 on “First Amendment to Decree-Law No. 2/2009 of 15 January 2009 on “Provision of the Autonomous Service of Medicines and Health Equipment (SAMES)””\nDecree-Law No. 35/2016 of 7 September 2016 on “Installation Commission of the Authority for Inspection, Supervision of Economic, Food and Sanitary Activity”\nDecree-Law No. 8/2017 of 26 April 2017 on “Expropriation for Public Purposes”\nDecree-Law No. 28/2017 of 2 August 2017 on “Vehicle Movement Control Regime at the Entry and Exit from the National Territory”\nDecree-Law No. 14/2018 of 17 August 2018 on “Structure of the VIII Constitutional Government”\nDecree-Law No. 27/2020 of 19 June 2020 on “Second Amendment to Decree-Law No. 14/2018 “Organic Structure of the VIII Constitutional Government””\nGovernment Decree No. 4/2005 of 27 July 2005 on “Rules of Procedure for National Investment”\nGovernment Decree No. 1/2015 of 7 January 2015 on “Public Finance Procedures and Rules for Execution of the General Budget of the State for 2015”\nGovernment Resolution No. 43/2017 of 5 July 2017 on “Preparation of Technical Documents on Procedures for Procurement for Execution of Public Works”\nGovernment Resolution No. 9/2017 of 15 February 2017 on “National Policy for Information and Communication Technologies (ICT) (2017 to 2019)”\nMinisterial Diploma No. 64/2016 of 16 November 2016 on “Specific Licensing Rules for Mining Activities”\nANPM Regulation No. 2/2016 of 28 December 2016 on “Downstream Commercial Activities”\nBCTL Regulation No. 1/2013 of 6 September 2013 on “Licensing and Supervision of Money Transfer Operators”\nBCTL Instruction No. 4/2017 of 28 March 2017 on “Importation and Exportation of Cash”\nLaw on “Approval of the Legal Regime for Voluntary Arbitration and changes to the Civil Procedure Code” (draft)\nDecree-Law on “Animal Health and Quarantine” (draft, as of December 2019)\nDecree-Law on “Plant Health and Quarantine” (draft, as of December 2019)\n31/05/2021\nWT/ACC/TLS/15\nLaw No. 3/2021 of 2 March 2021 “Authorizing the Government to Proceed with Amending the Code of Civil Procedure”\nLaw No. 7/2020 of 26 August 2020 on “Measures to Prevent and Combat Corruption”\nLaw No. 6/2021 of 31 March 2021 on “Approval of the Judicial System for Voluntary Arbitration and Proceeding with the First Amendment to the Code of Civil Procedure”\nLaw No. 8/2021 of 3 May 2021 on “First Amendment to Law No. 14/2020 of 29 December 2020 on General State Budget for 2021 and Approval of Socio-Economic Support Measures”\nDecree-Law No. 29/2020 of 22 July 2020 on “Creation of the State-Owned Electricity Company of Timor-Leste and Approval of its Statutes”\nDecree-Law No. 40/2020 of 25 September 2020 on “Creation of the National Authority for Electricity and Approval of its Statutes”\nGovernment Resolution No. 9/2020 of 19 March 2020 on “Creation of the Eventual Technical Commission for the Preparation of an Integrated Strategy for the Implementation of a Unique Identifier System for Timorese Citizens”\nGovernment Resolution No. 31/2020 of 2 September 2020 on “Creation of the Inter-Ministerial Commission for Tax Reform and Public Finance Management and the Inter-Ministerial Sub-Committee for State Asset Management Reform”\nNational Parliament Resolution No. 8/2021 of 17 March 2021 on “Accession of Timor-Leste to the 1958 New York Convention on the Recognition and Enforcement of Foreign Arbitral Awards”\nExport Promotion Law (draft)\nPesticides Law (draft)\nQuarantine Requirements of Timor-Leste (draft)\nNegative List of Activities and Sectors Excluded from the Private Investment, as published by TradeInvest on 28 May 2021\n2017 Investment Guide of Timor-Leste\n09/06/2021\nWT/ACC/TLS/17\nLaw No. 2/2009 of 6 May 2009 on “Protection of Witnesses”\nLaw No. 2/2016 of 3 February 2016, First Amendment to Law No. 3/2004 of 14 April 2004 on “Political Parties”\nResolution of the National Parliament No. 25/2008 of 10 December 2008 on “Ratification, for Accession, of the United Nations Convention against Corruption”\nDecree-Law No. 30/2011 of 27 July 2011 on “Conditions and Procedures to be Observed in relation to the Import of Motor Vehicles”\nDecree-Law No. 36/2012 of 18 July 2012 on “Control of Imports and Exports of Substances that Deplete the Ozone Layer”\nDecree-Law No. 7/2020 of 19 February 2020 on “Import, Transport, Storage and Use of Explosive Products for Civil Construction, Petroleum and Mineral Activities”\nGovernment Resolution No. 12/2019 of 13 March 2019 on “Approval of the Code of Conduct for Members of the Government”\nGovernment Resolution No. 38/2020 of 23 September 2020 on “Approval of the Public Administration Reform Program 2019-2023 and Establishment of the Mechanisms for Monitoring of Its Implementation”\nMinisterial Order No. 4/2004 of 14 July 2004 on “Percentage of Insurance of Imported Goods”\nMinisterial Diploma No. 10/2004 of 22 September 2004 on “Licensing Fees for Pharmaceutical Activities”\nMinisterial Decree No. 12/2004 of 6 October 2004 on “Classification of Medicines”\nMinisterial Decree No. 34/2018 of 31 October 2018 on “Table of Emoluments of SERVE, IP”\nMinisterial Circular Note No. 3/2017/X/MS of 5 October 2017 on “Import of Narcotics or Psychotropic Substances”\nMinisterial Circular Note No. 9 11/2017/XII/MS of 18 December 2017 on “Natural Medicines”\n15/06/2021\nWT/ACC/TLS/18\nLaw No. 6/2020 of 6 February 2020 on “Legal Framework for the Protection and Conservation of Biodiversity”\n16/06/2021\nWT/ACC/TLS/19\nSeventh Amendment to Decree-Law No. 10/2005 of 21 November 2005 on “Approval of the Procurement Legal Regime”\nCBTL Instruction No. 08/2009 of 2 September 2009 on “Approval of Public Instruction No. 4/2009 om \"Importation and Exportation of Cash”\nCBTL Instruction No. 5/2017 of 25 August 2017 on “Customer Identification, Record Keeping and Transaction Report”\nEconomic Recovery Plan of Timor-Leste for 2020-2023\n03/03/2022\nWT/ACC/TLS/21\nDecree-Law No. 26/2014 of 10 September 2014 on “Establishment of the National Logistics Center”\nDecree Law No. 2/2020 of 8 January 2020 on “Establishment of the Structure of the Customs Authority”\nLaw No. 10/2021 of 16 June 2021 on First Amendment to Law No. 11/2017 of 24 May 2017 on “Migration and Asylum”\nLaw No. 23/2021 of 10 November 2021 on “Local Governments and Administrative Decentralization”\nLaw No. 25/2021 of 2 December 2021 on “System of Courts”\nGovernment Resolution No. 29/2020 of 19 August 2020 on “Establishment of the Commission for Coordination and Monitoring of Institutional Reforms”\n2017 Timor-Leste Investment Guide\n29/07/2022\nWT/ACC/TLS/23\nLaw No. 12/2021 of 30 June 2021 on “Mining Code”\nLaw No. 4/2022 of 23 March 2022 on “Legal Regime of Public Professional Associations”\nDecree-Law No. 15/2021 of 15 September 2021 on “First Amendment to Decree-Law No. 10/2018 of 9 April 2018 on the Statute of the Institute for Quality of Timor-Leste”\nDecree-Law No. 9/2022 of 24 February 2022 on “Legal Regime of Building and Urbanization”\nDecree-Law No. 14/2022 of 6 April 2022 on “Land Registry Code”\nDecree-Law No. 22/2022 of 11 May 2022 on “Legal Regime of Procurement, Public Contracts and Respective Interactions”\nDecree-Law No. 39/2022 of 1 June 2022 on “First Amendment to Decree-Law No. 5/2011 of 9 February 2011 on \"Environmental Licensing”\nDecree-Law No. 41/2022 of 8 June 2022 on “Establishment of the National Environmental Licensing Authority, I.P. and the Approval of its Statutes”\nDecree-Law No. 42/2022 of 8 June 2022 on “Establishment of the Designated Authority to Combat Climate Change. I.P. and the Approval of its Statutes”\nDecree-Law No. 43/2022 of 8 June 2022 on “Mining Company of Timor-Leste”\nDecree-Law No. 44/2022 of 8 June 2022 on “Legal Framework for Industrial Parks”\nIndustrial Property Code (draft)\nCopyright Code (draft)\nDecree-Law on “Establishment of the Institute of Industrial Property” (draft)\nDecree-Law on “Industrial Licensing” (draft)\nDecree-Law on “General Regime on Rules of Origin” (draft)\nLaw on “Legislative Authorisation in the Area of Company and Insolvency” (draft)\nDecree-Law on “Electronic Commerce” (draft)\nDecree-Law on “First Amendment to Decree-Law No. 34/2017 of 27 September 2017 on “Licensing of Economic Activities”” (draft)\nGovernment Decree on “National Secretariat on Accession to the World Trade Organization” (draft)\nGovernment Resolution on “First Amendment to the Statutes of the National Commission on Trade Facilitation (CONFAC), approved by Government Resolution No. 6/2016 of 17 February 2016” (draft)\nIndustrial Policy (draft)\n28/09/2022\nWT/ACC/TLS/25\nDecree-Law on Customs Valuation (draft)\nLand Transport Law (draft)\n16/11/2022\nWT/ACC/TLS/26\nExport Promotion Law (draft)\nDecree-Law on Legal Regime for Administrative Offences (draft)\nDecree-Law on Organic Regulation of SERVE (draft)\nDecree-Law on Procedure for Import Licensing (draft)\nDecree-Law on Recovery and Insolvency Code (draft)\nDecree-Law on Safety, Health and Hygiene at Work (draft)\n14/02/2023\nWT/ACC/TLS/27\nLaw No. 1/2023 of 18 January 2023 on “Insolvency Law”\nLaw No. 15/2022 of 21 December 2022 on “State Budget for 2023” (Article 3)\nCopyright Law No. 14/2022 of 21 December 2022\nDecree-Law No. 95/2022 of 28 December 2022 on “Rules of Origin”\nLaw No. 12/2022 of 21 December 2022 \"First Amendment to the Law No. 25/2021 on “System of Courts”\nDecree-Law No. 87/2022 of 14 December 2022 “First amendment to Decree-Law No. 14/2017 of 5 April 2017 on “Customs Code””\nDecree-Law No. 83/2022 of 23 November 2022 “First Amendment to Decree-Law No. 34/2017 on “Licensing of Economic Activities””\nGovernment Resolution No. 34/2022 of 16 November 2022 on “Private Sector Support”\nDecree-Law No. 70/2022 of 28 September 2022 on “Management of Industrial Parks”\nPublic Financial Management Reform Strategy, endorsed by the Council of Ministers on 28 December 2022\nDecree-Law No. 35/2021 of 29 December 2021 on “Territorial Planning”\nDecree Law No. 16/2021 of 15 September 2021 on “General Structure of the Public Administration”\nDecree-Law No. 8/2021 of 30 June 2021 establishing the “Legal Regime for Classification and Qualification of Soil”\nGovernment Decree No. 4/2019 of 29 May 2019 on “Regulation and Implementation of Private Investment Law (First amendment)”\nNational Strategic Development Plan 2011-2030, endorsed by the Council of Ministers in April 2010\nDecree-Law on “Industrial Property Code” (draft)\nDecree-Law on “Regulation on Business Registration Procedure” — Amendment to Decree Law No. 16/2017 (draft)\nDecree-Law on “Commercial and Industrial Licensing Activities” (draft)\nDecree-Law on “Regulation for Organization of Ship Inspection Services” (draft)\nDecree-Law on “National Registry of Ships and Vessels” (draft)\nPolicy on “Trade Remedies” (draft)\nLaw on “Bar Association” (draft)\n19/04/2023\nWT/ACC/TLS/29\nTax Law (draft)\n25/07/2023\nWT/ACC/TLS/30\nDecree-Law No. 41/2023 of 31 May 2023 on “Animal Health and Quarantine”\nDecree-Law No. 36/2023 of 31 May 2023 on “Phytosanitary and Quarantine”\nDecree-Law No. 37/2023 of 31 May 2023 on “First Amendment to Decree-Law No. 16/2017 of 17 May 2017 on “Business Registration”; First Amendment to Decree-Law No. 7/2017 of 22 March 2017 on “Business Registration and Verification Service, I.P. (SERVE)” and Second Amendment to Decree-Law No. 16/2004 of 1 October 2004 “Law on Cooperatives”\nGovernment Resolution No. 24/2023 of 24 May 2023 on “First Amendment to the Government Resolution No. 6/2016 of 17 February 2016 on “Establishment of the National Commission for Trade Facilitation (CONFAC)”\nGovernment Decree No. 3/2023 of 17 May 2023 on “Establishment of the National Secretariat for Accession to the World Trade Organization”\nLaw No. 11/2023 of 19 April 2023 on “Safety, Health and Hygiene at Work”\nDecree-Law No. 10/2022 of 4 March 2022 on “Approval of Measures to Strengthen the Distribution of Basic Food Baskets to the Timorese Families in Most Need and to Support Local Economic Operators and Creation of a Special Procurement Regime for this Purpose, under the Economic Recovery Plan”\nGovernment Resolution No. 20/2022 of 18 May 2022 on the “Establishment of the Inter-Ministerial Commission for Coordination of the Value Chain and Stimulation of Local Production”\nTimor-Leste Investment Guide (revision) and the Investment Reform Map (draft)\nParliament Resolution on “Ratification of the International Convention on the Harmonized Commodity Description and Coding System” (draft)\nDecree-Law on “Commercial Licensing” (draft)\n07/12/2023\nWT/ACC/TLS/32\nResolution by the National Parliament, approved on 15 November 2023 on “Ratification of the International Convention on the Harmonized Commodity Description and Coding System (HS)”\nDecree-Law on “Commercial Licensing”, approved by the Council of Ministers on 18 November 2023\nDecree-Law on “Industrial Licensing”, approved by the Council of Ministers on 18 November 2023\nDecree-Law on “Regulation for the Organization of Ship Inspection Services”, approved by the Council of Ministers on 18 November 2023\nDecree-Law on “E-commerce”, approved by the Council of Ministers on 18 November 2023\nDecree-Law on “National Registry of Ships and Vessels”, approved by the Council of Ministers on 18 November 2023\nIndustrial Policy, approved by the Council of Ministers on 18 November 2023\nDecree-Law on “Establishment of the Industrial Property (IP) Institute”, approved by the Council of Ministers on 6 December 2023\nDecree-Law on “Trade Remedies”, approved by the Council of Ministers on 6 December 2023\nTrade Remedies Regime (Policy on Trade Remedies), endorsed by the MCAE on 18 November 2023\nTimor-Leste Investment Reform Map: “Modernizing Timor-Leste's investment policy and promotion framework to attract investment in priority sectors, stimulate growth and support diversification of the economy”, approved by the MCAE on 1 October 2023\nTimor-Leste Investment Guide — 2023 Edition, approved by the MCAE on 1 October 2023\nDecree-Law No. 40/2023 of 31 May 2023 on “Legal Metrology”\nCompetition Law (draft)\nVAT Law (draft)\nConsultation documents\nClick for details\nHide details\nConsultation notice\nNotified consultation document\nIII. Bilateral Market Access Negotiations\nGoods Offer(s)\n28/05/2021\nWT/ACC/SPEC/TLS/2\n(+\nrevisions\n)\nServices Offer(s)\n01/06/2021\nWT/ACC/SPEC/TLS/3\n(+\nrevisions\n)\nRegister of Bilateral Market Access Agreements\nDraft Goods Schedule\n07/12/2023\nWT/ACC/SPEC/TLS/6/Rev.1\n(+\nrevisions\n)\nDraft Services Schedule\n07/12/2023\nWT/ACC/SPEC/TLS/7/Rev.1\n(+\nrevisions\n)\nGoods and Services Technical Verification Meetings\nIV. Summary of Final Meeting of the Working Party\nV. Accession Package (�Terms of Accession�, de-restricted)\nMinisterial Conference/General Council Decision on the Accession\n04/03/2024\nWT/MIN(24)/32, WT/L/1187\nProtocol of Accession\n04/03/2024\nWT/MIN(24)/32, WT/L/1187\nReport of the Working Party\n18/01/2024\nWT/ACC/TLS/34, WT/MIN(24)/4\nGoods Schedule (Schedule of Concessions and Commitments Annexed to the GATT 1994)\n18/01/2024\nWT/ACC/TLS/34/Add.1, WT/MIN(24)/4/Add.1\nServices Schedule (Schedule of Specific Commitments Annexed to the GATS)\n18/01/2024\nWT/ACC/TLS/34/Add.2, WT/MIN(34)/4/Add.2\nVI. Accessions Commitments Database (ACDB)\nSpecific Accession Commitments\nVII. Instrument of Acceptance\nNotification of Acceptance and Entry Into Force of the Protocol of Accession\n31/07/2024\nNews item\nVIII. Date of Membership\n30/08/2024\n166th WTO member\nNews item\nIX. Since 1995, this is the…\n38th economy that joined the WTO pursuant to Article XII of the Marrakesh Agreement.\nAll\ndocuments on the accession of Timor-Leste in Documents Online by date of circulation\nhelp\nNote:\nThe de-restriction of documents is a key component of the transparency obligations of the Multilateral Trading System. Paragraphs 1 and 2(e) of the Ministerial Council Decision\nWT/L/452\nof 14 May 2002 provide that “documents relating to working parties on accession shall be restricted and shall be automatically de-restricted upon the adoption of the report of the working party” by the Ministerial Conference/General Council. The time of completion of the de-restriction process depends on the amount and complexities of the documents involved. Prior to 2002, the de-restriction of accession-related documents was governed by a different set of rules (i.e. General Council Decision\nWT/L/160/Rev.1\nof 26 July 1996), which only affect documents circulated prior to 2002."
+}

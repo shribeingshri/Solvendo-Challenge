@@ -1,0 +1,1940 @@
+
+
+<!DOCTYPE html>
+
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en">
+
+<head><meta http-equiv="Content-Type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="dc.description" content="This is the United Nations Treaty Collection homepage. Here you will find related information and links." /><meta name="dc.title" content="United Nations Treaty Collection" /><meta name="dc.subject" content="UN, United Nations, UN Treaties, Treaties" /><meta name="keywords" content="treaty law, international law, registration and publication of treaties, treaty, agreements, signatures, capacity building, UN training, UNITAR, UN treaties" /><meta name="description" content="This is the United Nations Treaty Collection homepage. Here you will find related information and links." /><meta name="dc.language" content="EN" /><meta name="dc.description" content="Ceci est la page d&#39;accueil de la Collection des traités des Nations Unies." /><meta name="dc.title" content="Collection des traités des Nations Unies" /><meta name="dc.subject" content="ONU, Nations Unies, Traités des Nations Unies, Traités" /><meta name="keywords" content="droit des traités, enregistrement et publication des traités, conventions internationales, ratifications, signatures, accords, UNITAR" /><meta name="description" content="Ceci est la page d&#39;accueil de la Collection des traités des Nations Unies." /><meta name="dc.language" content="FR" /><title>
+	UNTC
+</title>
+
+    <!-- Google Tag Manager -->
+    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','GTM-TLLHMXN');</script>
+    <!-- End Google Tag Manager -->
+
+	<link rel="stylesheet" href="../css/bootstrap-5.3.0.min.css" type="text/css" /><link rel="stylesheet" href="../css/styles.css" type="text/css" /><link rel="stylesheet" href="../css/scrollbar.css" type="text/css" /><link rel="stylesheet" href="../css/font-awesome.css" type="text/css" />
+    
+    <script src="../js/jquery-3.7.0.min.js" type="text/javascript"></script>
+    <script src="../js/bootstrap-5.3.0.bundle.min.js" type="text/javascript"></script>
+    
+    
+    <link href="../Css/bootstrap-datetimepicker.css" rel="stylesheet" />
+    <link rel="stylesheet" href="../Css/jquery-ui-1.13.2.min.css"/>
+    
+
+    
+    
+    <script src="../Js/jquery-ui-1.13.2.min.js" type="text/javascript"></script>  
+
+    <script src="../Js/moment-with-locales.js" type="text/javascript"></script>
+    <script src="../Js/bootstrap-datetimepicker.js" type="text/javascript"></script>
+    <script src="../Js/scw.js" type="text/javascript"></script>
+    <script src="../Js/Tsips.js" type="text/javascript"></script>
+    <script src="../Js/Common.js" type="text/javascript"></script>
+    <script src="../Js/dropdown_menu_hack.js" type="text/javascript"></script>
+    <script src="../Js/jsPopup.js" type="text/javascript"></script>   
+     
+  
+    <script type="text/javascript">         
+        window.onload = ConfirmExit;
+        function ConfirmExit() {
+
+            var getSessionValue = $('#sessionInput').val();
+            if (getSessionValue == null || getSessionValue == '') {
+                return true;
+            }
+            //$(function () {
+            //    $('#dialog').show();
+            //    $("#dialog").dialog();
+            //});
+
+            if (document.referrer.indexOf(window.location.hostname) != -1) {
+                //alert(window.location.pathname);
+                var previousPage = document.referrer;
+                //alert(previousPage);
+                //alert(previousPage);
+                //alert(previousPage.indexOf("Subscription_Category.aspx"));
+                var currentPage = window.location.href;
+
+                if (currentPage.indexOf("PageNotFound.aspx") >= 0) {
+                    $.ajax({
+                        type: "POST",
+                        url: "/Pages/Ajax.aspx" + "/LogOutSession",
+                        data: '{}',
+                        contentType: "application/json; charset=utf-8",
+                        dataType: "json",
+                        success: function (data) {
+
+
+                        },
+                        error: function (xhr, status, error) {
+                            alert(error);
+                        }
+                    });
+
+                }
+                //alert(currentPage);
+                //alert(currentPage.indexOf("Subscription_Category.aspx"));
+
+                if ((getSessionValue != null || getSessionValue != '')
+                    //   (previousPage.indexOf("Subscription_Category.aspx") >= 0 || previousPage.indexOf("Subscription_Navigate.aspx") >= 0 || previousPage.indexOf("CN_Subscription.aspx") >= 0 || previousPage.indexOf("CN_Participant.aspx") >= 0
+                    //|| previousPage.indexOf("UnSubscription.aspx") >= 0 || previousPage.indexOf("UNTSSubscription.aspx") >= 0 || previousPage.indexOf("CCTC_Subscription.aspx") >= 0 || previousPage.indexOf("CTC_Subscription.aspx") >= 0
+                    //|| previousPage.indexOf("CI_Subscription.aspx") >= 0 || previousPage.indexOf("MonthlyStateSubscription.aspx") >= 0 || previousPage.indexOf("UNTS_Unsubscription.aspx") >= 0
+                    //|| previousPage.indexOf("ContactForm.aspx") >= 0 || previousPage.indexOf("ChangePass.aspx") >= 0 || previousPage.indexOf("Subscription.aspx") >= 0
+                    //|| previousPage.indexOf("Registration_Success.aspx") >= 0 || previousPage.indexOf("Disclaimer.aspx") >= 0
+
+
+
+
+                    &&
+
+                    (currentPage.indexOf("Subscription_Category.aspx") <= -1 && currentPage.indexOf("Subscription_Navigate.aspx") <= -1 && currentPage.indexOf("CN_Subscription.aspx") <= -1 && currentPage.indexOf("CN_Participant.aspx") <= -1
+                        && currentPage.indexOf("UnSubscription.aspx") <= -1 && currentPage.indexOf("UNTSSubscription.aspx") <= -1 && currentPage.indexOf("CCTC_Subscription.aspx") <= -1 && currentPage.indexOf("CTC_Subscription.aspx") <= -1
+                        && currentPage.indexOf("MonthlyStateSubscription.aspx") <= -1 && currentPage.indexOf("UNTS_Unsubscription.aspx") <= -1
+                        && currentPage.indexOf("ContactForm.aspx") <= -1 && currentPage.indexOf("ChangePass.aspx") <= -1 && currentPage.indexOf("Subscription.aspx") <= -1 && currentPage.indexOf("Login.aspx") <= -1
+                        && currentPage.indexOf("Registration_Success.aspx") <= -1 && currentPage.indexOf("Disclaimer.aspx") <= -1 && currentPage.indexOf("RT_Participant.aspx") <= -1
+                    )) {
+                    var culture = '_en';
+
+                    $("#btnYes").addClass("btn btn-primary");
+                    $("#btnNo").addClass("btn btn-info");
+                    $("#dialog").css('line-height', '24px')
+
+                    if (culture == "_en") {
+                        $("#dialog").show();
+						$("#dialog").removeClass("hidden");
+                        $("#btnYes").prop('value', 'Log Out');
+
+                        $("#btnNo").prop('value', 'Cancel');
+
+                        $("#dialog").prop('title', 'Automated Subscription');
+
+                        //$("#dialog").prop('background-color', '#C1D3F2');
+
+                        //$("#btnYes").value= "Log Out-I";
+                        //$("#btnNo").value="Cancel-I"
+                        Dialog('You are leaving the Automated Subscription Services. Please Log out.',
+                            function () {
+                                $.ajax({
+                                    type: "POST",
+                                    url: "/Pages/Ajax.aspx" + "/LogOutSession",
+                                    data: '{}',
+                                    contentType: "application/json; charset=utf-8",
+                                    dataType: "json",
+                                    success: function (data) {
+                                        //alert('yes');
+                                        $('#ctl00_ctl00_lblUserName').html("");
+                                },
+                                error: function (xhr, status, error) {
+                                    alert(error);
+                                }
+                            });
+                            },
+                            function () {
+
+                                history.go(-1);
+                                $(location).attr('href', previousPage);
+                            }
+
+                        );
+
+                        return true;
+                    }
+                    else {
+                        $('#dialog').show();
+						$("#dialog").removeClass("hidden");
+                        $("#btnYes").prop('value', 'Déconnecter');
+                        $("#btnNo").prop('value', 'Annuler');
+                        $("#dialog").prop('title', 'Services automatisés d\'abonnement');
+                        Dialog("Vous êtes sur le point de quitter le Service d'inscription. Veuillez vous déconnecter.",
+                            function () {
+                                $.ajax({
+                                    type: "POST",
+                                    url: "/Pages/Ajax.aspx" + "/LogOutSession",
+                                    data: '{}',
+                                    contentType: "application/json; charset=utf-8",
+                                    dataType: "json",
+                                    success: function (data) {
+                                        $('#ctl00_ctl00_lblUserName').html("");
+                                },
+                                error: function (xhr, status, error) {
+                                    alert(error);
+                                }
+                            });
+                            },
+                            function () {
+
+                                history.go(-1);
+                                $(location).attr('href', previousPage);
+                            }
+
+
+                        );
+
+
+                        //if (!confirm("You are leaving the Automated Subscription Services. Please Log out"))
+                        //{
+                        //    history.go(-1);                        
+                        //}
+                        //else
+                        //{
+                        ////    $.ajax({
+                        ////        type: "POST",
+                        ////        url: "/Pages/Ajax.aspx" + "/LogOutSession",
+                        ////        data: '{}',
+                        ////        contentType: "application/json; charset=utf-8",
+                        ////        dataType: "json",
+                        ////        success: function (data) {
+                        ////        },
+                        ////        error: function (xhr, status, error) {
+                        ////            alert(error);
+                        ////        }
+                        ////    });
+                        ////}
+                        return true;
+                    }
+
+
+                }
+
+
+                function Dialog(message, yesCallback, noCallback) {
+                    $('.title').html(message);
+                    var dialog = $('#dialog').dialog({ modal: true });
+
+                    $('#btnYes').click(function () {
+                        dialog.dialog('close');
+                        yesCallback();
+                    });
+                    $('#btnNo').click(function () {
+                        dialog.dialog('close');
+                        noCallback();
+                    });
+                }
+            }
+        }
+
+
+
+
+        $(document).ready(function () {
+
+
+
+            if ($("#ctl00_ctl00_ContentPlaceHolder1_hdnJobRunningStatus").val() == "running") {
+
+                /*$("#updating").text("The website is being updated… please wait...");
+                $("#updating").show();
+                $(".content").hide();*/
+            }
+
+
+            //Update all links in the content section with french language parameter
+            var cc = "_en";
+            if (cc == "_fr") {
+                $("div.col-sm-9.content").find("a").each(function () {
+                    var link = $(this).attr("href");
+                    if (link != null && link.indexOf("javascript") < 0 && link.indexOf(".pdf") < 0 && link.indexOf("#") < 0) { //Ignore javascript links
+
+                        link = link.replace("_en", "_fr");
+                        if (link.indexOf("_fr") < 0) {
+                            if (link.indexOf("?") < 0) {
+                                $(this).attr("href", link + "?clang=_fr");
+                            }
+                            else {
+                                $(this).attr("href", link + "&clang=_fr");
+                            }
+                        }
+                    }
+
+                });
+            }
+            //return false;
+        });
+    </script>
+</head>
+<body id="ctl00_ctl00_htmlBody">
+    <!-- Google Tag Manager (noscript) -->
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-TLLHMXN"
+    height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+    <!-- End Google Tag Manager (noscript) -->
+    
+    <form name="aspnetForm" method="post" action="./ViewDetails.aspx?src=TREATY&amp;mtdsg_no=XXVI-9&amp;chapter=26&amp;clang=_en" id="aspnetForm">
+<div>
+<input type="hidden" name="__EVENTTARGET" id="__EVENTTARGET" value="" />
+<input type="hidden" name="__EVENTARGUMENT" id="__EVENTARGUMENT" value="" />
+<input type="hidden" name="__LASTFOCUS" id="__LASTFOCUS" value="" />
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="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" />
+</div>
+
+<script type="text/javascript">
+//<![CDATA[
+var theForm = document.forms['aspnetForm'];
+if (!theForm) {
+    theForm = document.aspnetForm;
+}
+function __doPostBack(eventTarget, eventArgument) {
+    if (!theForm.onsubmit || (theForm.onsubmit() != false)) {
+        theForm.__EVENTTARGET.value = eventTarget;
+        theForm.__EVENTARGUMENT.value = eventArgument;
+        theForm.submit();
+    }
+}
+//]]>
+</script>
+
+
+<script src="/WebResource.axd?d=pynGkmcFUV13He1Qd6_TZOUTCi3S-3VKdwO4FVw0zCyr13P0OHVboEynDErNtHrtyB_bL7i1z-TFZkbgjt9B6g2&amp;t=638694539923498145" type="text/javascript"></script>
+
+
+<script src="/ScriptResource.axd?d=D9drwtSJ4hBA6O8UhT6CQk6W1TNdWpappRWiF0b2djYIVNpZBVg7vD9yUYO8GangIpccdevm6ymwkht6FTP_JNATgV_lMYk3W3qtImnmmpQgaQfcTePqhtgU8VyqcCKuJINtPBgFOtX3JuwAIpbg3yu_WtC5P_2rvh_1vG1dffc1&amp;t=b990ecd" type="text/javascript"></script>
+<script type="text/javascript">
+//<![CDATA[
+if (typeof(Sys) === 'undefined') throw new Error('ASP.NET Ajax client-side framework failed to load.');
+//]]>
+</script>
+
+<script src="/ScriptResource.axd?d=JnUc-DEDOM5KzzVKtsL1tcOIt2xlBSeLlew_QEc5TukfUxAHLMEADgnVV2VXkPJaa7IYt7vzUeD9M99a3GYI5adg9VuwSJwM8AZewCz8_WW0PReREJ36e9a-ugwjo6Sqvv9BbIT-jEz95-6regicgInuqFrG_1RmvtutWRYh_E4Nda0t4qr4cgBUPqNZorS10&amp;t=b990ecd" type="text/javascript"></script>
+<div>
+
+	<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="678F106B" />
+	<input type="hidden" name="__VIEWSTATEENCRYPTED" id="__VIEWSTATEENCRYPTED" value="" />
+	<input type="hidden" name="__EVENTVALIDATION" id="__EVENTVALIDATION" value="zfMDoXcC6BTD/KIwIJi5Q2pdOqmrgiMwSoNi7am+f91kWX9Bg8BFkPjV+xKlP/CUZNi37qXm7Ec38s2O0un69JV8g5pCanjJGi5wtWVdza2rnMdTzArkiVF1/j4SKnbtYlBc87xLdWzw3z9UKtNj6eOk7y9xfvM4ABON4xP7t1f7BamtZq5Iy0j3SXXG7no8fE54WTHe2PuAbjIHPY1Wd6FrSIYlJDu73G5ILUI9csNXW5jLByaJFXR7xI9UCybxuv5CvH7h59zvPrJoDvTFXnmhuQJrF0YU3scze2/3OKXM0okBaAgxx9a9qnFb+ZRR7wikKBEbFz+c49Om0tK6FEGOkIM4AEEQpKfhO+m/tAYIY1YCm1VIKZEnNfUpiKwYgj6JMAdSmGbh+vpiInsZxgfohH45+bjyEnLPWV6lqeyiMxL6WgwR51tlECH5k97BUHZ/XUu8VdsfacJ/0DbgqvM9X+Q+hdzBFM3pSXttc9letoGQktJ3kwhiwuokHsdPiHsfbMXtpau3oHIn0Gw+rwmwJLtVTsF9Pj+vKa6NT9RCatcP6XVw5xg0Mjv7R++JNzusLkgpbEpNHRWXepW4SlLPtxDushzp0mX1AwVZj4qcjv2yJHcH0MQFYwr1unIMANXRlZ/FMyjz7cFUqGrzo810SxPmVhwC+A4eadho1baePbpLGQHChmq1C2IOOIm9ZUwF7m7ruout2YodTCo+1iIyG6dFlOk4ZqyZUZHOwhOBg3E6mwe4UEyWjbgZTQ+FbB3fKzRPTLYmycizmNxW3TuJdByV2k3sBYpv4PGnGLif65Sn6gQBKaIycwySBwjqtPDCBss4pJEj+bT1WOslBKQFikPq+dIxfq2xnCDV33+SwS+7VK4vHFRzQq2otHTE6g7GhVwKoQ55HH5WxlOEZjNzm6fQFY/MrotCqLnJta+SRtNCqKlok3DipjCnyke4FHXXyG1Cn7nJUriGfiOE8BvWifUwguH4VgljAU/QZ/KYb6nmU8q50F7kzOtwf1UHkDNuV0LqpSDG4aexgDry1enBdC5U7a28OcEEnzcfC7sycOE1wVpCObYSeCgw7LO7YoaZeYfwbCZUyC/InKCj+Q==" />
+</div>
+        <!-- Start of Header Section -->
+        <!-- Start of Top Bar Section -->
+        <div class="top-bar-section">
+            <div class="container p-0">
+                <div class="col-lg-12 text-right">
+                    <ul>
+                        <li><span id="ctl00_ctl00_lblEnvironment"></span></li>
+                            
+                        <li><span id="ctl00_ctl00_lblPipe"></span></li>
+                            
+
+                        
+                        <li>
+                            <span id="ctl00_ctl00_lblUserName"></span></li>
+                        <li><a href="/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XXVI-9&chapter=26&clang=_fr" id="ctl00_ctl00_langSwitch">Fran&#231;ais</a></li>
+                        <li>|</li>
+                        <li>
+                            <a id="ctl00_ctl00_linkContactUs" href="Contact.aspx?clang=_en">Contact Us</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <!-- End of Top Bar Section -->
+        <!-- Start of Logo, Search & Navigation Section -->
+        <div class="container p-0">
+            <div class="col-sm-6 col-xs-6">
+                <h1>
+                    <a id="ctl00_ctl00_linkLogo" title="United Nations Treaty Collection" class="logo" href="Home.aspx?clang=_en" style="font-size:0px;">Home Page</a>
+                    
+                </h1>
+            </div>
+            <div class="col-sm-6 col-xs-6 search-section">
+                <input type="text" placeholder="Search" title="Search" id="txtSearch" />  
+                <button type="submit" value="" alt="clear" onclick="FullTextSearch()"><i class="fa fa-search"><span style="font-size:0px">Search</span></i></button>              
+               
+                <input type="hidden" name="ctl00$ctl00$hdnLanguage" id="ctl00_ctl00_hdnLanguage" value="_en" />
+            </div>
+            <div class="clearfix"></div>
+            
+
+<nav class="navbar navbar-expand-md navbar-inverse navbar-dark">
+    <div class="container-fluid">
+        <div class="navbar-header">
+            <button aria-controls="navbar" aria-expanded="false" data-bs-target="#navbar" data-bs-toggle="collapse" class="navbar-toggle collapsed" type="button"><span class="sr-only">Main Menu</span> <span class="icon-bar"></span><span class="icon-bar"></span><span class="icon-bar"></span></button>
+        </div>
+        <!-- Collect the nav links, forms, and other content for toggling -->
+        <div class="collapse navbar-collapse" id="navbar">
+            
+                    <ul class="nav navbar-nav">
+                        <li class="nav-item">
+                            <a id="ctl00_ctl00_TopMenu_rptTopMenu_ctl00_linkMenu" class="nav-link" aria-current="page" href="Home.aspx?clang=_en">
+                                <img src="../images/icon-home.png" alt="Home" title="Home">
+							</a>
+						</li>
+                
+                    <li class="nav-item dropdown">
+                        <a id="ctl00_ctl00_TopMenu_rptTopMenu_ctl01_linkMenu" aria-expanded="false" role="button" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" data-bs-auto-close="true" href="#">Overview <span class="fa fa-angle-down caret"></span></a>
+                        
+                                <ul class="dropdown-menu" role="menu">
+                            
+                                <li>
+                                    <a id="ctl00_ctl00_TopMenu_rptTopMenu_ctl01_rptTopSubMenu_ctl01_linkSubMenu" class="dropdown-item" href="Overview.aspx?path=overview/glossary/page1_en.xml">Glossary</a>
+                                </li>
+                            
+                                <li>
+                                    <a id="ctl00_ctl00_TopMenu_rptTopMenu_ctl01_rptTopSubMenu_ctl02_linkSubMenu" class="dropdown-item" href="Overview.aspx?path=overview/faq/page1_en.xml">FAQ</a>
+                                </li>
+                            
+                                <li>
+                                    <a id="ctl00_ctl00_TopMenu_rptTopMenu_ctl01_rptTopSubMenu_ctl03_linkSubMenu" class="dropdown-item" href="Overview.aspx?path=overview/sitemap/page1_en.xml">Sitemap</a>
+                                </li>
+                            
+                                <li>
+                                    <a id="ctl00_ctl00_TopMenu_rptTopMenu_ctl01_rptTopSubMenu_ctl04_linkSubMenu" class="dropdown-item" href="Contact.aspx?clang=_en">Contact Us</a>
+                                </li>
+                            
+                                </ul>
+                            
+                    </li>
+                
+                    <li class="nav-item dropdown">
+                        <a id="ctl00_ctl00_TopMenu_rptTopMenu_ctl02_linkMenu" class="active" aria-expanded="false" role="button" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" data-bs-auto-close="true" href="#">Depositary <span class="fa fa-angle-down caret"></span></a>
+                        
+                                <ul class="dropdown-menu" role="menu">
+                            
+                                <li>
+                                    <a id="ctl00_ctl00_TopMenu_rptTopMenu_ctl02_rptTopSubMenu_ctl01_linkSubMenu" class="dropdown-item" href="ParticipationStatus.aspx?clang=_en">Status of Treaties</a>
+                                </li>
+                            
+                                <li>
+                                    <a id="ctl00_ctl00_TopMenu_rptTopMenu_ctl02_rptTopSubMenu_ctl02_linkSubMenu" class="dropdown-item" href="CNs.aspx?cnTab=tab2&amp;clang=_en">Depositary Notifications</a>
+                                </li>
+                            
+                                <li>
+                                    <a id="ctl00_ctl00_TopMenu_rptTopMenu_ctl02_rptTopSubMenu_ctl03_linkSubMenu" class="dropdown-item" href="CTCs.aspx?clang=_en">Certified True Copies</a>
+                                </li>
+                            
+                                <li>
+                                    <a id="ctl00_ctl00_TopMenu_rptTopMenu_ctl02_rptTopSubMenu_ctl04_linkSubMenu" class="dropdown-item" href="PhotoList.aspx?clang=_en">Photos of Treaty Ceremonies</a>
+                                </li>
+                            
+                                <li>
+                                    <a id="ctl00_ctl00_TopMenu_rptTopMenu_ctl02_rptTopSubMenu_ctl05_linkSubMenu" class="dropdown-item" href="Content.aspx?path=Publication/ModelInstruments/Page1_en.xml">Model Instruments</a>
+                                </li>
+                            
+                                <li>
+                                    <a id="ctl00_ctl00_TopMenu_rptTopMenu_ctl02_rptTopSubMenu_ctl06_linkSubMenu" class="dropdown-item" href="Content.aspx?path=DB/titles/page1_en.xml">Titles of Treaties</a>
+                                </li>
+                            
+                                <li>
+                                    <a id="ctl00_ctl00_TopMenu_rptTopMenu_ctl02_rptTopSubMenu_ctl07_linkSubMenu" class="dropdown-item" href="LON.aspx?clang=_en">League of Nations Treaties</a>
+                                </li>
+                            
+                                <li>
+                                    <a id="ctl00_ctl00_TopMenu_rptTopMenu_ctl02_rptTopSubMenu_ctl08_linkSubMenu" class="dropdown-item" href="Content.aspx?path=Publication/MTDSG/Volume_en.xml">Status of treaties (1959-2009)</a>
+                                </li>
+                            
+                                </ul>
+                            
+                    </li>
+                
+                    <li class="nav-item dropdown">
+                        <a id="ctl00_ctl00_TopMenu_rptTopMenu_ctl03_linkMenu" aria-expanded="false" role="button" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" data-bs-auto-close="true" href="#">Registration & Publication <span class="fa fa-angle-down caret"></span></a>
+                        
+                                <ul class="dropdown-menu" role="menu">
+                            
+                                <li>
+                                    <a id="ctl00_ctl00_TopMenu_rptTopMenu_ctl03_rptTopSubMenu_ctl01_linkSubMenu" class="dropdown-item" href="AdvanceSearch.aspx?tab=UNTS&amp;clang=_en">UN Treaty Series</a>
+                                </li>
+                            
+                                <li>
+                                    <a id="ctl00_ctl00_TopMenu_rptTopMenu_ctl03_rptTopSubMenu_ctl02_linkSubMenu" class="dropdown-item" href="MSDatabase.aspx?clang=_en">Monthly Statements</a>
+                                </li>
+                            
+                                <li>
+                                    <a id="ctl00_ctl00_TopMenu_rptTopMenu_ctl03_rptTopSubMenu_ctl03_linkSubMenu" class="dropdown-item" href="CumulativeIndexes.aspx?clang=_en">Cumulative Index</a>
+                                </li>
+                            
+                                <li>
+                                    <a id="ctl00_ctl00_TopMenu_rptTopMenu_ctl03_rptTopSubMenu_ctl04_linkSubMenu" class="dropdown-item" href="LONOnline.aspx?clang=_en">League of Nations Treaty Series</a>
+                                </li>
+                            
+                                <li>
+                                    <a id="ctl00_ctl00_TopMenu_rptTopMenu_ctl03_rptTopSubMenu_ctl05_linkSubMenu" class="dropdown-item" href="https://treaties.un.org/doc/source/checklist-E.pdf" target="_blank">Registration Checklist</a>
+                                </li>
+                            
+                                <li>
+                                    <a id="ctl00_ctl00_TopMenu_rptTopMenu_ctl03_rptTopSubMenu_ctl06_linkSubMenu" class="dropdown-item" href="../doc/source/PublicationChecklist-E.pdf" target="_blank">Publication Checklist</a>
+                                </li>
+                            
+                                <li>
+                                    <a id="ctl00_ctl00_TopMenu_rptTopMenu_ctl03_rptTopSubMenu_ctl07_linkSubMenu" class="dropdown-item" href="RegistrationPublication.aspx?path=overview/limitedPubPolicy/page1_en.xml">Limited Publication Policy</a>
+                                </li>
+                            
+                                <li>
+                                    <a id="ctl00_ctl00_TopMenu_rptTopMenu_ctl03_rptTopSubMenu_ctl08_linkSubMenu" class="dropdown-item" href="https://treaties.un.org/doc/source/guidelines.pdf" target="_blank">Technical Guidelines</a>
+                                </li>
+                            
+                                </ul>
+                            
+                    </li>
+                
+                    <li class="nav-item dropdown">
+                        <a id="ctl00_ctl00_TopMenu_rptTopMenu_ctl04_linkMenu" aria-expanded="false" role="button" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" data-bs-auto-close="true" href="#">Resources <span class="fa fa-angle-down caret"></span></a>
+                        
+                                <ul class="dropdown-menu" role="menu">
+                            
+                                <li>
+                                    <a id="ctl00_ctl00_TopMenu_rptTopMenu_ctl04_rptTopSubMenu_ctl01_linkSubMenu" class="dropdown-item" href="Resource.aspx?path=Publication/TH/Page1_en.xml">Treaty Handbook</a>
+                                </li>
+                            
+                                <li>
+                                    <a id="ctl00_ctl00_TopMenu_rptTopMenu_ctl04_rptTopSubMenu_ctl02_linkSubMenu" class="dropdown-item" href="Resource.aspx?path=Publication/FC/Page1_en.xml">Final Clauses Handbook</a>
+                                </li>
+                            
+                                <li>
+                                    <a id="ctl00_ctl00_TopMenu_rptTopMenu_ctl04_rptTopSubMenu_ctl03_linkSubMenu" class="dropdown-item" href="Resource.aspx?path=Publication/SoP/Page1_en.xml">Summary of Practice</a>
+                                </li>
+                            
+                                <li>
+                                    <a id="ctl00_ctl00_TopMenu_rptTopMenu_ctl04_rptTopSubMenu_ctl04_linkSubMenu" class="dropdown-item" href="Resource.aspx?path=Publication/GA/Page1_en.xml">General Assembly Resolutions</a>
+                                </li>
+                            
+                                <li>
+                                    <a id="ctl00_ctl00_TopMenu_rptTopMenu_ctl04_rptTopSubMenu_ctl05_linkSubMenu" class="dropdown-item" href="Resource.aspx?path=Publication/NV/Page1_en.xml">Notes verbales</a>
+                                </li>
+                            
+                                <li>
+                                    <a id="ctl00_ctl00_TopMenu_rptTopMenu_ctl04_rptTopSubMenu_ctl06_linkSubMenu" class="dropdown-item" href="Resource.aspx?path=Publication/Regulation/Page1_en.xml">Regulations</a>
+                                </li>
+                            
+                                <li>
+                                    <a id="ctl00_ctl00_TopMenu_rptTopMenu_ctl04_rptTopSubMenu_ctl07_linkSubMenu" class="dropdown-item" href="Resource.aspx?path=Publication/SGBulletin/Page1_en.xml">Secretary-General Bulletin</a>
+                                </li>
+                            
+                                <li>
+                                    <a id="ctl00_ctl00_TopMenu_rptTopMenu_ctl04_rptTopSubMenu_ctl08_linkSubMenu" class="dropdown-item" href="Resource.aspx?path=Publication/ModelInstruments/Page1_en.xml">Model Instruments</a>
+                                </li>
+                            
+                                <li>
+                                    <a id="ctl00_ctl00_TopMenu_rptTopMenu_ctl04_rptTopSubMenu_ctl09_linkSubMenu" class="dropdown-item" href="../doc/source/ModelCertifyingStatement.pdf" target="_blank">Model Certifying Statement</a>
+                                </li>
+                            
+                                </ul>
+                            
+                    </li>
+                
+                    <li class="nav-item dropdown">
+                        <a id="ctl00_ctl00_TopMenu_rptTopMenu_ctl05_linkMenu" aria-expanded="false" role="button" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" data-bs-auto-close="true" href="#">Training <span class="fa fa-angle-down caret"></span></a>
+                        
+                                <ul class="dropdown-menu" role="menu">
+                            
+                                <li>
+                                    <a id="ctl00_ctl00_TopMenu_rptTopMenu_ctl05_rptTopSubMenu_ctl01_linkSubMenu" class="dropdown-item" href="Training.aspx?path=Training/trainingNY/Page1_en.xml">UN Headquarters</a>
+                                </li>
+                            
+                                <li>
+                                    <a id="ctl00_ctl00_TopMenu_rptTopMenu_ctl05_rptTopSubMenu_ctl02_linkSubMenu" class="dropdown-item" href="Training.aspx?path=Training/trainingRegional/Page1_en.xml">Regional</a>
+                                </li>
+                            
+                                <li>
+                                    <a id="ctl00_ctl00_TopMenu_rptTopMenu_ctl05_rptTopSubMenu_ctl03_linkSubMenu" class="dropdown-item" href="Training.aspx?path=Training/LTAssist/Page1_en.xml">Legal Technical Assistance</a>
+                                </li>
+                            
+                                </ul>
+                            
+                    </li>
+                
+                    <li class="nav-item dropdown">
+                        <a id="ctl00_ctl00_TopMenu_rptTopMenu_ctl06_linkMenu" aria-expanded="false" role="button" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" data-bs-auto-close="true" href="#">Treaty Events <span class="fa fa-angle-down caret"></span></a>
+                        
+                                <ul class="dropdown-menu" role="menu">
+                            
+                                <li>
+                                    <a id="ctl00_ctl00_TopMenu_rptTopMenu_ctl06_rptTopSubMenu_ctl01_linkSubMenu" class="dropdown-item" href="TreatyEvents.aspx?path=Treaty/Focus/Page1_en.xml">Current Event</a>
+                                </li>
+                            
+                                <li>
+                                    <a id="ctl00_ctl00_TopMenu_rptTopMenu_ctl06_rptTopSubMenu_ctl02_linkSubMenu" class="dropdown-item" href="TreatyEvents.aspx?path=Treaty/PastTreaty/Page1_en.xml">Past Events</a>
+                                </li>
+                            
+                                <li>
+                                    <a id="ctl00_ctl00_TopMenu_rptTopMenu_ctl06_rptTopSubMenu_ctl03_linkSubMenu" class="dropdown-item" href="TreatyEvents.aspx?path=Treaty/SpecialTreaty/Page1_en.xml">Special Events</a>
+                                </li>
+                            
+                                </ul>
+                            
+                    </li>
+                
+                    </ul>
+                
+        </div>
+        <!-- /.navbar-collapse -->
+    </div>
+</nav>
+
+
+
+        </div>
+        <!-- End of Logo, Search & Navigation Section -->
+        <!-- End of Header Section -->
+        <div class="clearfix"></div>
+        <div>
+            <script type="text/javascript">
+//<![CDATA[
+Sys.WebForms.PageRequestManager._initialize('ctl00$ctl00$ScriptManager1', 'aspnetForm', [], [], [], 90, 'ctl00$ctl00');
+//]]>
+</script>
+
+            <div id="ctl00_ctl00_UpdtProgress" style="display:none;">
+	
+                    <div style="position: fixed; text-align: center; height: 100%; width: 100%; top: 0; right: 0; left: 0; z-index: 9999999; background-color: #ccc; opacity: 0.5; filter: alpha(opacity=50);">
+                        <image  src="../Images/ajax-loader (2).gif" alt="Image Loading.." style="padding: 10px; position: fixed; top: 45%; left: 50%;" />
+                    </div>
+                
+</div>
+            
+    <!-- Start of Contentarea Section -->
+    
+    <div id="dialog" title="Automated Subscription" class="hidden">
+        <div class='title'>
+
+        </div>
+        <br />
+         <input  type='button' value='Log Out' id='btnYes' />
+         <input type='button' value='Cancel' id='btnNo' />
+    </div>
+
+   
+
+    <div class="container contentarea menu-section">
+        <!-- Start of Left Menu Section -->
+        <div class="col-sm-3 left-menu">
+            <div class="left-menu-section">
+                
+
+<h2><span id="ctl00_ctl00_ContentPlaceHolder1_LeftMenu_spnHeader">Depositary</span></h2>
+
+        <ul>
+    
+        <li>
+            <a id="ctl00_ctl00_ContentPlaceHolder1_LeftMenu_rptLeftMenu_ctl01_linkMenu" class="active" href="ParticipationStatus.aspx?clang=_en">Status of Treaties</a>
+        </li>
+    
+        <li>
+            <a id="ctl00_ctl00_ContentPlaceHolder1_LeftMenu_rptLeftMenu_ctl02_linkMenu" href="CNs.aspx?cnTab=tab2&amp;clang=_en">Depositary Notifications</a>
+        </li>
+    
+        <li>
+            <a id="ctl00_ctl00_ContentPlaceHolder1_LeftMenu_rptLeftMenu_ctl03_linkMenu" href="CTCs.aspx?clang=_en">Certified True Copies</a>
+        </li>
+    
+        <li>
+            <a id="ctl00_ctl00_ContentPlaceHolder1_LeftMenu_rptLeftMenu_ctl04_linkMenu" href="PhotoList.aspx?clang=_en">Photos of Treaty Ceremonies</a>
+        </li>
+    
+        <li>
+            <a id="ctl00_ctl00_ContentPlaceHolder1_LeftMenu_rptLeftMenu_ctl05_linkMenu" href="Content.aspx?path=Publication/ModelInstruments/Page1_en.xml">Model Instruments</a>
+        </li>
+    
+        <li>
+            <a id="ctl00_ctl00_ContentPlaceHolder1_LeftMenu_rptLeftMenu_ctl06_linkMenu" href="Content.aspx?path=DB/titles/page1_en.xml">Titles of Treaties</a>
+        </li>
+    
+        <li>
+            <a id="ctl00_ctl00_ContentPlaceHolder1_LeftMenu_rptLeftMenu_ctl07_linkMenu" href="LON.aspx?clang=_en">League of Nations Treaties</a>
+        </li>
+    
+        <li>
+            <a id="ctl00_ctl00_ContentPlaceHolder1_LeftMenu_rptLeftMenu_ctl08_linkMenu" href="Content.aspx?path=Publication/MTDSG/Volume_en.xml">Status of treaties (1959-2009)</a>
+        </li>
+    
+        <li>
+            <a id="ctl00_ctl00_ContentPlaceHolder1_LeftMenu_rptLeftMenu_ctl09_linkMenu" href="Login.aspx?lang=_en">Automated Subscription Services</a>
+        </li>
+    
+        </ul>
+    
+
+            </div>
+        </div>
+        <!-- End of Left Menu Section -->
+        <!-- Start of Right Menu Section -->
+        <div class="col-sm-9 content">
+            
+            
+    <script>
+        $(document).ready(function () {
+            //Hide subchaper dropdown if now available
+            if ($("#subchapter").html() == "") {
+                $("#subchapter").hide();
+            }
+        });
+    </script>
+
+
+    <table border="0" cellpadding="0" cellspacing="0" class="contenttable">
+        <tr>
+            <td align="left" valign="top">
+                
+                
+                
+                
+                
+                
+                
+                
+                <input type="hidden" name="ctl00$ctl00$ContentPlaceHolder1$ContentPlaceHolderInnerPage$divFlag" id="ctl00_ctl00_ContentPlaceHolder1_ContentPlaceHolderInnerPage_divFlag" value="1" />
+            </td>
+        </tr>
+        <tr>
+            <td align="left" valign="top">
+                <table border="0" cellpadding="0" cellspacing="0" style="width: 100%">
+                    <tr>
+                        <td align="right" valign="top" style="padding: 5px 0;">
+                            
+<div id="navcontainer">
+
+    <ul class="result-options top-mar-0">
+        <li>
+            <a id="ctl00_ctl00_ContentPlaceHolder1_ContentPlaceHolderInnerPage_ucicons_Printimg" title="Print this page" onclick="return PrintMTDSGDetails(1)" target="_blank" style="Display:none;"><i class="glyphicon glyphicon-print"></i>PRINT</a>
+        </li>
+
+        <li>
+            <a id="ctl00_ctl00_ContentPlaceHolder1_ContentPlaceHolderInnerPage_ucicons_lnkMailTo" title="Send the link to this page by mail" href="mailto:?subject=Participation Status information&amp;body=https://treaties.un.org/Pages/src-TREATY-mtdsg_no-XXVI~9-chapter-26-lang-_en-PageView.aspx" target="_blank" style="Display:none;"><i class="fa fa-envelope-o"></i>SEND MAIL</a></li>
+        <li>
+            <a id="ctl00_ctl00_ContentPlaceHolder1_ContentPlaceHolderInnerPage_ucicons_lnkPdfFile" title="View PDF of this page" href="/doc/Publication/MTDSG/Volume%20II/Chapter%20XXVI/XXVI-9.en.pdf" target="_blank" style="Display:block;"><i class="fa  fa-file-pdf-o"></i>VIEW THIS PAGE IN PDF</a></li>
+        <li>
+            <a id="ctl00_ctl00_ContentPlaceHolder1_ContentPlaceHolderInnerPage_ucicons_lnkVolume" title="View the full record" href="/Pages/showDetails.aspx?objid=08000002804c2398&amp;clang=_en" target="_blank" style="Display:none;"> <i class="fa   fa-file-text-o"></i>FULL DETAILS</a></li>
+        <li>
+            <a id="ctl00_ctl00_ContentPlaceHolder1_ContentPlaceHolderInnerPage_ucicons_lnkCTC" title="Certified True Copy in PDF" target="_blank" style="Display:none;"> <i class="fa  fa-certificate"></i>VIEW CTC</a></li>
+        <li>
+            <a id="ctl00_ctl00_ContentPlaceHolder1_ContentPlaceHolderInnerPage_ucicons_lnkXml" title="XML source of the page" class="iconxml" href="/doc/Publication/MTDSG/Volume%20II/Chapter%20XXVI/XXVI-9.en.xml" target="_blank" style="Display:none;"><i class="fa  fa-file-code-o"></i>VIEW XML</a></li>
+        <li>
+
+            <a id="ctl00_ctl00_ContentPlaceHolder1_ContentPlaceHolderInnerPage_ucicons_lnkfavorites" title="Create a bookmark" onclick="javascript:window.external.AddFavorite(location.href, location.href)" target="_blank" style="Display:none;"><i class="fa fa-bookmark-o"></i>BOOKMARK</a></li>
+    </ul>
+</div>
+
+                        </td>
+                    </tr>
+                    <tr>
+                        <td align="left" valign="top">
+                            <span id="ctl00_ctl00_ContentPlaceHolder1_ContentPlaceHolderInnerPage_lblMsg" class="ErrorMessage"></span>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td align="right" valign="top">
+                            <div class="rows">
+                                <div class=" col-sm-3 no-padd">
+                                    <select name="ctl00$ctl00$ContentPlaceHolder1$ContentPlaceHolderInnerPage$drpChapters" onchange="javascript:setTimeout(&#39;__doPostBack(\&#39;ctl00$ctl00$ContentPlaceHolder1$ContentPlaceHolderInnerPage$drpChapters\&#39;,\&#39;\&#39;)&#39;, 0)" id="ctl00_ctl00_ContentPlaceHolder1_ContentPlaceHolderInnerPage_drpChapters" class="form-control" title="Chapters">
+	<option value="1">CHAPTER I</option>
+	<option value="2">CHAPTER II</option>
+	<option value="3">CHAPTER III</option>
+	<option value="4">CHAPTER IV</option>
+	<option value="5">CHAPTER V</option>
+	<option value="6">CHAPTER VI</option>
+	<option value="7">CHAPTER VII</option>
+	<option value="8">CHAPTER VIII</option>
+	<option value="9">CHAPTER IX</option>
+	<option value="10">CHAPTER X</option>
+	<option value="11">CHAPTER XI</option>
+	<option value="12">CHAPTER XII</option>
+	<option value="13">CHAPTER XIII</option>
+	<option value="14">CHAPTER XIV</option>
+	<option value="15">CHAPTER XV</option>
+	<option value="16">CHAPTER XVI</option>
+	<option value="17">CHAPTER XVII</option>
+	<option value="18">CHAPTER XVIII</option>
+	<option value="19">CHAPTER XIX</option>
+	<option value="20">CHAPTER XX</option>
+	<option value="21">CHAPTER XXI</option>
+	<option value="22">CHAPTER XXII</option>
+	<option value="23">CHAPTER XXIII</option>
+	<option value="24">CHAPTER XXIV</option>
+	<option value="25">CHAPTER XXV</option>
+	<option selected="selected" value="26">CHAPTER XXVI</option>
+	<option value="27">CHAPTER XXVII</option>
+	<option value="28">CHAPTER XXVIII</option>
+	<option value="29">CHAPTER XXIX</option>
+
+</select>
+                                </div>
+
+                                <div id="ctl00_ctl00_ContentPlaceHolder1_ContentPlaceHolderInnerPage_subchapter" class="col-sm-1 no-padd no-padd-mob-left" style="padding-left:10px;display:none;">
+                                    
+                                </div>
+
+                                <div class="col-sm-2 no-padd-mob-left">
+                                    <select name="ctl00$ctl00$ContentPlaceHolder1$ContentPlaceHolderInnerPage$drpSubChapters" onchange="javascript:setTimeout(&#39;__doPostBack(\&#39;ctl00$ctl00$ContentPlaceHolder1$ContentPlaceHolderInnerPage$drpSubChapters\&#39;,\&#39;\&#39;)&#39;, 0)" id="ctl00_ctl00_ContentPlaceHolder1_ContentPlaceHolderInnerPage_drpSubChapters" class="form-control" title="Sub Chapters">
+	<option value="496">1.</option>
+	<option value="497">2.</option>
+	<option value="498">2.a.</option>
+	<option value="502">2.b.</option>
+	<option value="503">2.c.</option>
+	<option value="504">2.d.</option>
+	<option value="499">3.</option>
+	<option value="500">4.</option>
+	<option value="501">5.</option>
+	<option value="25">6.</option>
+	<option value="649">7.</option>
+	<option value="665">8.</option>
+	<option selected="selected" value="676">9.</option>
+
+</select>
+                                </div>
+                            </div>
+
+                            <a id="top">
+                                <!--  <img id="ctl00_ctl00_ContentPlaceHolder1_ContentPlaceHolderInnerPage_imgBottom" src="../Images/bottom_btn.gif" style="border-width:0px;" />-->
+                            </a>
+
+                        </td>
+                    </tr>
+
+                    
+                </table>
+            </td>
+        </tr>
+
+        <tr>
+            <td>
+                <table class="contenttable table-responsive tbl-mob">
+                    <tr>
+
+                        <td align="left" valign="top" id="headerbox">
+                            <div id="ctl00_ctl00_ContentPlaceHolder1_ContentPlaceHolderInnerPage_mainTable">
+                                <div class="rows">
+                                    <div id="ctl00_ctl00_ContentPlaceHolder1_ContentPlaceHolderInnerPage_div3" class="rows top-10 padd-5 heading-three">STATUS AS AT : 07-12-2026 04:15:32 EDT</div>
+
+                                    <div id="ctl00_ctl00_ContentPlaceHolder1_ContentPlaceHolderInnerPage_tcHead1">
+                                        
+                                                <div id="ctl00_ctl00_ContentPlaceHolder1_ContentPlaceHolderInnerPage_rptHead_ctl00_tcHead" style="font-weight: bold; text-align: center;">
+                                                    CHAPTER XXVI
+                                                </div>
+                                                <div>
+                                                    <div id="ctl00_ctl00_ContentPlaceHolder1_ContentPlaceHolderInnerPage_rptHead_ctl00_tcText" class="tcTextCenter bold">
+                                                        DISARMAMENT
+                                                    </div>
+                                                </div>
+
+                                            
+                                    </div>
+
+
+                                    <div id="ctl00_ctl00_ContentPlaceHolder1_ContentPlaceHolderInnerPage_Td1" valign="middle">
+                                        
+
+                                    </div>
+                                    <div id="ctl00_ctl00_ContentPlaceHolder1_ContentPlaceHolderInnerPage_tc" class="heading-four">
+                                        
+                                                <table border="0" cellpadding="0" cellspacing="0" style="width: 100%">
+                                                    <tr>
+                                                        <td align="center" valign="top" style="padding-left: 2px">
+                                                            <div id="ctl00_ctl00_ContentPlaceHolder1_ContentPlaceHolderInnerPage_rptTreaty_ctl00_tcTreaty" style="font-weight: bold" class="treatyCenter">
+                                                                9. 
+                                                                
+                                                                Treaty on the Prohibition of Nuclear Weapons
+                                                            </div>
+                                                        </td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td align="center" valign="top" style="width: 83%">
+                                                            <div id="ctl00_ctl00_ContentPlaceHolder1_ContentPlaceHolderInnerPage_rptTreaty_ctl00_tcText" class="treatyCenterSub normal">
+                                                                New York, 7 July 2017
+                                                            </div>
+                                                        </td>
+                                                    </tr>
+                                                </table>
+                                            
+                                    </div>
+
+                                    <div id="ctl00_ctl00_ContentPlaceHolder1_ContentPlaceHolderInnerPage_Tr1">
+                                        <div id="ctl00_ctl00_ContentPlaceHolder1_ContentPlaceHolderInnerPage_tcrptEIF" align="left" class="tcrptEIF" valign="middle" style="">
+                                            
+                                                    <table border="0" cellpadding="0" cellspacing="0" style="width: 100%">
+                                                        <tr>
+                                                            <td align="left" valign="top" style="padding-left: 2px; width: 15%;">
+                                                                <div id="ctl00_ctl00_ContentPlaceHolder1_ContentPlaceHolderInnerPage_rptEIF_ctl00_tcEifLabel" style="font-weight: bold">
+                                                                    Entry into force
+                                                                </div>
+                                                            </td>
+                                                            <td align="center" valign="top" style="width: 2%">:
+                                                            </td>
+                                                            <td align="left" valign="top" style="">
+                                                                <div id="ctl00_ctl00_ContentPlaceHolder1_ContentPlaceHolderInnerPage_rptEIF_ctl00_tcText">
+                                                                    22 January 2021, in accordance with article 15.
+                                                          <SUP><A onclick='ShowNoteAll()' href='#' class='noteIndex'></A> </SUP></div>
+                                                            </td>
+                                                        </tr>
+                                                    </table>
+                                                
+                                        </div>
+                                    </div>
+                                    <div id="ctl00_ctl00_ContentPlaceHolder1_ContentPlaceHolderInnerPage_Tr2">
+                                        <div id="ctl00_ctl00_ContentPlaceHolder1_ContentPlaceHolderInnerPage_tcRegistration" class="tcRegistration" align="left" valign="middle" style="">
+                                            
+                                                    <table border="0" cellpadding="0" cellspacing="0" style="width: 100%">
+                                                        <tr>
+                                                            <td align="left" valign="top" style="width: 15%; padding-left: 2px; font-weight: bold;">
+                                                                Registration
+                                                            </td>
+                                                            <td align="center" valign="top" style="width: 2%">:
+                                                            </td>
+                                                            <td align="left" valign="top" style="">
+                                                                <div id="ctl00_ctl00_ContentPlaceHolder1_ContentPlaceHolderInnerPage_rptRegistration_ctl00_tcText">
+                                                                    22 January 2021, No. 56487
+                                                          <SUP><A onclick='ShowNoteAll()' href='#' class='noteIndex'></A> </SUP></div>
+                                                            </td>
+                                                        </tr>
+                                                    </table>
+                                                
+                                        </div>
+                                    </div>
+                                    <div id="ctl00_ctl00_ContentPlaceHolder1_ContentPlaceHolderInnerPage_Tr3">
+                                        <div id="ctl00_ctl00_ContentPlaceHolder1_ContentPlaceHolderInnerPage_tcStatus" align="left" valign="middle" style="" class="tcStatus">
+                                            
+                                                    <table border="0" cellpadding="0" cellspacing="0" style="width: 100%">
+                                                        <tr>
+                                                            <td align="left" valign="top" style="width: 15%; padding-left: 2px; font-weight: bold;" class="headStatus">
+                                                                Status
+                                                            </td>
+                                                            <td align="center" valign="top" style="width: 2%">:
+                                                            </td>
+                                                            <td align="left" valign="top" style="/*width: 78%*/">
+                                                                <div id="ctl00_ctl00_ContentPlaceHolder1_ContentPlaceHolderInnerPage_rptStatus_ctl00_tcText">Signatories :                                                                    96.                                                                     Parties :                                                                    75</div>
+                                                            </td>
+                                                        </tr>
+                                                    </table>
+                                                
+                                        </div>
+                                    </div>
+                                    <div id="ctl00_ctl00_ContentPlaceHolder1_ContentPlaceHolderInnerPage_Tr4">
+                                        <div id="ctl00_ctl00_ContentPlaceHolder1_ContentPlaceHolderInnerPage_tcText1" class="tcText1" align="left" valign="middle" style="">
+                                            
+                                                    <table border="0" cellpadding="0" cellspacing="0" style="width: 100%">
+                                                        <tr>
+
+
+                                                            <td align="left" valign="top" style="font-weight: bold; padding-left: 2px; width: 15%">
+                                                                Text
+                                                            </td>
+                                                            <td align="center" valign="top" style="width: 2%">:
+                                                            </td>
+                                                            <td align="left" valign="top" style="">
+                                                                <a id="ctl00_ctl00_ContentPlaceHolder1_ContentPlaceHolderInnerPage_rptText_ctl00_hypCTC" href="/doc/Treaties/2017/07/20170707%2003-42%20PM/Ch_XXVI_9.pdf" target="_blank" style="font-weight:bold;">Certified true copy<br/><br/></a>
+
+                                                                <div id="ctl00_ctl00_ContentPlaceHolder1_ContentPlaceHolderInnerPage_rptText_ctl00_tcText" style="text-align: left"><Text>United Nations,<i>Treaty Series</i>,vol. 3370. <a href='https://treaties.un.org/doc/Publication/CN/2017/CN.475.2017-Eng.pdf' target='_blank'>CN.475.2017</a>.TREATIES-XXVI.9 of 9 August 2017 (Opening for signature), <a href='https://treaties.un.org/doc/Publication/CN/2017/CN.476.2017-Eng.pdf' target='_blank'>CN.476.2017</a>.TREATIES-XXVI.9 of 9 August 2017 (Issuance of Certified True Copies) and <a href='https://treaties.un.org/doc/Publication/CN/2020/CN.478.2020-Eng.pdf' target='_blank'>CN.478.2020</a>.TREATIES-XXVI.9 of 26 October 2020 (Entry into Force); <a href='https://treaties.un.org/doc/Publication/CN/2023/CN.470.2023-Eng.pdf' target='_blank'>CN.470.2023</a>.TREATIES-XXVI.9 of 13 November 2023 (Proposal of corrections to the Chinese authentic text) and <a href='https://treaties.un.org/doc/Publication/CN/2024/CN.70.2024-Eng.pdf' target='_blank'>CN.70.2024</a>.TREATIES-XXVI.9 of 16 February 2024 (Corrections to the Chinese authentic text).</text><br></text><br></div>
+                                                            </td>
+                                                        </tr>
+                                                    </table>
+                                                
+                                        </div>
+                                    </div>
+                                    <!---->
+                                    <div id="ctl00_ctl00_ContentPlaceHolder1_ContentPlaceHolderInnerPage_Tr5">
+                                        
+                                    </div>
+                                    <!---->
+                                    <div id="ctl00_ctl00_ContentPlaceHolder1_ContentPlaceHolderInnerPage_Tr6">
+                                        
+                                    </div>
+                                    <!-- -->
+                                    <!---->
+                                    <div id="ctl00_ctl00_ContentPlaceHolder1_ContentPlaceHolderInnerPage_Tr7">
+                                        <div id="ctl00_ctl00_ContentPlaceHolder1_ContentPlaceHolderInnerPage_tcNotes" align="left" valign="middle" style="" class="tcCommon">
+                                            
+                                                    <table border="0" cellpadding="0" cellspacing="0" style="width: 100%">
+                                                        <tr>
+                                                            <td align="left" valign="top" style="font-weight: bold; padding-left: 2px; width: 15%;">Note
+                                                            </td>
+                                                            <td align="center" valign="top" style="width: 2%">:
+                                                            </td>
+                                                            <td align="left" valign="top" style="">
+                                                                <div id="ctl00_ctl00_ContentPlaceHolder1_ContentPlaceHolderInnerPage_rptNotes_ctl00_tcText" style="text-align: left"><Text>The Treaty was adopted on 7 July 2017 by the United Nations conference to negotiate a legally &nbsp;binding instrument to prohibit nuclear weapons, leading towards their total elimination, held in New York from 27 to 31 March and 15 June to 7 July 2017. In accordance with its article 13, the Treaty shall be open for signature to all States at United Nations Headquarters in New York as from 20 September 2017.<br></text><br><Text /></text><br></div>
+                                                            </td>
+                                                        </tr>
+                                                    </table>
+                                                
+                                        </div>
+                                    </div>
+                                </div>
+
+                            </div>
+                        </td>
+
+                    </tr>
+                </table>
+            </td>
+
+        </tr>
+
+        <tr id="Tr8">
+            <td id="ctl00_ctl00_ContentPlaceHolder1_ContentPlaceHolderInnerPage_ractification_Td" align="left" valign="middle" style="background-color: #ffffff; height: 5px" disabled="disabled">
+                <div id="ctl00_ctl00_ContentPlaceHolder1_ContentPlaceHolderInnerPage_tcText" style="text-align: left" disabled="disabled">
+                </div>
+            </td>
+
+        </tr>
+        <tr id="ctl00_ctl00_ContentPlaceHolder1_ContentPlaceHolderInnerPage_Tr9">
+	<td id="ctl00_ctl00_ContentPlaceHolder1_ContentPlaceHolderInnerPage_td_Ptitle" align="left" valign="middle" style="background-color: #ffffff; height: 5px">
+                
+                        <table border="0" cellpadding="0" cellspacing="0" style="width: 100%">
+                            <tr>
+                                <td align="left" valign="top" style="width: 78%; background-color: #ffffff;">
+                                    <div id="ctl00_ctl00_ContentPlaceHolder1_ContentPlaceHolderInnerPage_rpt_Ptitle_ctl00_tcText" style="text-align: left; display: block"><center><b>
+                                        
+                                    </b></center></div>
+                                </td>
+                            </tr>
+                        </table>
+                    
+            </td>
+</tr>
+
+        <tr>
+            <td>
+                <table class="table-responsive tbl-mob" style="width: 100%;">
+                    <tr>
+
+                        <td align="left" valign="top" id="participants" style="height: 18px">
+
+                            <a id="A1"></a>
+
+                            <div class="table-responsive">
+                                <div>
+
+
+
+                                    <table id="ctl00_ctl00_ContentPlaceHolder1_ContentPlaceHolderInnerPage_tblgrid" class="table table-striped table-bordered table-hover table-condensed" style="background-color:#D7D7D7">
+	<tr class="thead-one">
+		<td valign="bottom" width="43%">Participant<br></td>
+		<td valign="bottom" width="100">Signature<br></td>
+		<td valign="bottom">Acceptance(A), Approval(AA), Ratification, Accession(a)<br></td>
+	</tr>
+	<tr class="trBWhite">
+		<td>Algeria<br></td>
+		<td>20 Sep	 2017 <br></td>
+		<td>&nbsp;</td>
+	</tr>
+	<tr class="trBGGrey">
+		<td>Angola<br></td>
+		<td>27 Sep	 2018 <br></td>
+		<td>&nbsp;</td>
+	</tr>
+	<tr class="trBWhite">
+		<td>Antigua and Barbuda<br></td>
+		<td>26 Sep	 2018 <br></td>
+		<td>25 Nov	 2019 <br></td>
+	</tr>
+	<tr class="trBGGrey">
+		<td>Austria<br></td>
+		<td>20 Sep	 2017 <br></td>
+		<td> &nbsp;8 May	 2018 <br></td>
+	</tr>
+	<tr class="trBWhite">
+		<td>Bahamas (The)<br></td>
+		<td>19 Sep	 2023 <br></td>
+		<td>&nbsp;</td>
+	</tr>
+	<tr class="trBGGrey">
+		<td>Bangladesh<br></td>
+		<td>20 Sep	 2017 <br></td>
+		<td>26 Sep	 2019 <br></td>
+	</tr>
+	<tr class="trBWhite">
+		<td>Barbados<br></td>
+		<td>22 Sep	 2022 <br></td>
+		<td>&nbsp;</td>
+	</tr>
+	<tr class="trBGGrey">
+		<td>Belize<br></td>
+		<td> &nbsp;6 Feb	 2020 <br></td>
+		<td>19 May	 2020 <br></td>
+	</tr>
+	<tr class="trBWhite">
+		<td>Benin<br></td>
+		<td>26 Sep	 2018 <br></td>
+		<td>11 Dec	 2020 <br></td>
+	</tr>
+	<tr class="trBGGrey">
+		<td>Bolivia (Plurinational State of)<br></td>
+		<td>16 Apr	 2018 <br></td>
+		<td> &nbsp;6 Aug	 2019 <br></td>
+	</tr>
+	<tr class="trBWhite">
+		<td>Botswana<br></td>
+		<td>26 Sep	 2019 <br></td>
+		<td>15 Jul	 2020 <br></td>
+	</tr>
+	<tr class="trBGGrey">
+		<td>Brazil<br></td>
+		<td>20 Sep	 2017 <br></td>
+		<td>&nbsp;</td>
+	</tr>
+	<tr class="trBWhite">
+		<td>Brunei Darussalam<br></td>
+		<td>26 Sep	 2018 <br></td>
+		<td>&nbsp;</td>
+	</tr>
+	<tr class="trBGGrey">
+		<td>Burkina Faso<br></td>
+		<td>22 Sep	 2022 <br></td>
+		<td>&nbsp;</td>
+	</tr>
+	<tr class="trBWhite">
+		<td>Cabo Verde<br></td>
+		<td>20 Sep	 2017 <br></td>
+		<td>20 Jun	 2022 <br></td>
+	</tr>
+	<tr class="trBGGrey">
+		<td>Cambodia<br></td>
+		<td> &nbsp;9 Jan	 2019 <br></td>
+		<td>22 Jan	 2021 <br></td>
+	</tr>
+	<tr class="trBWhite">
+		<td>Central African Republic<br></td>
+		<td>20 Sep	 2017 <br></td>
+		<td>&nbsp;</td>
+	</tr>
+	<tr class="trBGGrey">
+		<td>Chile<br></td>
+		<td>20 Sep	 2017 <br></td>
+		<td>23 Sep	 2021 <br></td>
+	</tr>
+	<tr class="trBWhite">
+		<td>Colombia<br></td>
+		<td> &nbsp;3 Aug	 2018 <br></td>
+		<td>&nbsp;</td>
+	</tr>
+	<tr class="trBGGrey">
+		<td>Comoros<br></td>
+		<td>20 Sep	 2017 <br></td>
+		<td>19 Feb	 2021 <br></td>
+	</tr>
+	<tr class="trBWhite">
+		<td>Congo<br></td>
+		<td>20 Sep	 2017 <br></td>
+		<td>17 May	 2022 <br></td>
+	</tr>
+	<tr class="trBGGrey">
+		<td>Cook Islands<br></td>
+		<td>&nbsp;</td>
+		<td> &nbsp;4 Sep	 2018 a<br></td>
+	</tr>
+	<tr class="trBWhite">
+		<td>Costa Rica<br></td>
+		<td>20 Sep	 2017 <br></td>
+		<td> &nbsp;5 Jul	 2018 <br></td>
+	</tr>
+	<tr class="trBGGrey">
+		<td>Côte d'Ivoire<br></td>
+		<td>20 Sep	 2017 <br></td>
+		<td>23 Mar	 2022 <br></td>
+	</tr>
+	<tr class="trBWhite">
+		<td><A href='#EndDec' class='noteIndex' onclick='return ShowDeclarationsNew(getInnerText(this),"","_en","26","676");'>Cuba</A><br></td>
+		<td>20 Sep	 2017 <br></td>
+		<td>30 Jan	 2018 <br></td>
+	</tr>
+	<tr class="trBGGrey">
+		<td>Democratic Republic of the Congo<br></td>
+		<td>20 Sep	 2017 <br></td>
+		<td>22 Sep	 2022 <br></td>
+	</tr>
+	<tr class="trBWhite">
+		<td>Djibouti<br></td>
+		<td> &nbsp;9 Jan	 2023 <br></td>
+		<td>&nbsp;</td>
+	</tr>
+	<tr class="trBGGrey">
+		<td>Dominica<br></td>
+		<td>26 Sep	 2019 <br></td>
+		<td>18 Oct	 2019 <br></td>
+	</tr>
+	<tr class="trBWhite">
+		<td>Dominican Republic<br></td>
+		<td> &nbsp;7 Jun	 2018 <br></td>
+		<td>22 Sep	 2022 <br></td>
+	</tr>
+	<tr class="trBGGrey">
+		<td>Ecuador<br></td>
+		<td>20 Sep	 2017 <br></td>
+		<td>25 Sep	 2019 <br></td>
+	</tr>
+	<tr class="trBWhite">
+		<td>El Salvador<br></td>
+		<td>20 Sep	 2017 <br></td>
+		<td>30 Jan	 2019 <br></td>
+	</tr>
+	<tr class="trBGGrey">
+		<td>Equatorial Guinea<br></td>
+		<td>22 Sep	 2022 <br></td>
+		<td>&nbsp;</td>
+	</tr>
+	<tr class="trBWhite">
+		<td>Fiji<br></td>
+		<td>20 Sep	 2017 <br></td>
+		<td> &nbsp;7 Jul	 2020 <br></td>
+	</tr>
+	<tr class="trBGGrey">
+		<td>Gabon<br></td>
+		<td>23 Sep	 2026 <br></td>
+		<td>&nbsp;</td>
+	</tr>
+	<tr class="trBWhite">
+		<td>Gambia<br></td>
+		<td>20 Sep	 2017 <br></td>
+		<td>26 Sep	 2018 <br></td>
+	</tr>
+	<tr class="trBGGrey">
+		<td>Ghana<br></td>
+		<td>20 Sep	 2017 <br></td>
+		<td>26 Sep	 2025 <br></td>
+	</tr>
+	<tr class="trBWhite">
+		<td>Grenada<br></td>
+		<td>26 Sep	 2019 <br></td>
+		<td>20 Jun	 2022 <br></td>
+	</tr>
+	<tr class="trBGGrey">
+		<td>Guatemala<br></td>
+		<td>20 Sep	 2017 <br></td>
+		<td>13 Jun	 2022 <br></td>
+	</tr>
+	<tr class="trBWhite">
+		<td>Guinea-Bissau<br></td>
+		<td>26 Sep	 2018 <br></td>
+		<td>15 Dec	 2021 <br></td>
+	</tr>
+	<tr class="trBGGrey">
+		<td>Guyana<br></td>
+		<td>20 Sep	 2017 <br></td>
+		<td>20 Sep	 2017 <br></td>
+	</tr>
+	<tr class="trBWhite">
+		<td>Haiti<br></td>
+		<td>22 Sep	 2022 <br></td>
+		<td>&nbsp;</td>
+	</tr>
+	<tr class="trBGGrey">
+		<td>Holy See<br></td>
+		<td>20 Sep	 2017 <br></td>
+		<td>20 Sep	 2017 <br></td>
+	</tr>
+	<tr class="trBWhite">
+		<td>Honduras<br></td>
+		<td>20 Sep	 2017 <br></td>
+		<td>24 Oct	 2020 <br></td>
+	</tr>
+	<tr class="trBGGrey">
+		<td>Indonesia<br></td>
+		<td>20 Sep	 2017 <br></td>
+		<td>24 Sep	 2024 <br></td>
+	</tr>
+	<tr class="trBWhite">
+		<td>Ireland<br></td>
+		<td>20 Sep	 2017 <br></td>
+		<td> &nbsp;6 Aug	 2020 <br></td>
+	</tr>
+	<tr class="trBGGrey">
+		<td>Jamaica<br></td>
+		<td> &nbsp;8 Dec	 2017 <br></td>
+		<td>23 Oct	 2020 <br></td>
+	</tr>
+	<tr class="trBWhite">
+		<td>Kazakhstan<br></td>
+		<td> &nbsp;2 Mar	 2018 <br></td>
+		<td>29 Aug	 2019 <br></td>
+	</tr>
+	<tr class="trBGGrey">
+		<td>Kiribati<br></td>
+		<td>20 Sep	 2017 <br></td>
+		<td>26 Sep	 2019 <br></td>
+	</tr>
+	<tr class="trBWhite">
+		<td>Kyrgyzstan<br></td>
+		<td>26 Sep	 2025 <br></td>
+		<td>&nbsp;</td>
+	</tr>
+	<tr class="trBGGrey">
+		<td>Lao People's Democratic Republic<br></td>
+		<td>21 Sep	 2017 <br></td>
+		<td>26 Sep	 2019 <br></td>
+	</tr>
+	<tr class="trBWhite">
+		<td>Lesotho<br></td>
+		<td>26 Sep	 2019 <br></td>
+		<td> &nbsp;6 Jun	 2020 <br></td>
+	</tr>
+	<tr class="trBGGrey">
+		<td>Libya<br></td>
+		<td>20 Sep	 2017 <br></td>
+		<td>&nbsp;</td>
+	</tr>
+	<tr class="trBWhite">
+		<td>Liechtenstein<br></td>
+		<td>20 Sep	 2017 <br></td>
+		<td>&nbsp;</td>
+	</tr>
+	<tr class="trBGGrey">
+		<td>Madagascar<br></td>
+		<td>20 Sep	 2017 <br></td>
+		<td>&nbsp;</td>
+	</tr>
+	<tr class="trBWhite">
+		<td>Malawi<br></td>
+		<td>20 Sep	 2017 <br></td>
+		<td>29 Jun	 2022 <br></td>
+	</tr>
+	<tr class="trBGGrey">
+		<td>Malaysia<br></td>
+		<td>20 Sep	 2017 <br></td>
+		<td>30 Sep	 2020 <br></td>
+	</tr>
+	<tr class="trBWhite">
+		<td>Maldives<br></td>
+		<td>26 Sep	 2019 <br></td>
+		<td>26 Sep	 2019 <br></td>
+	</tr>
+	<tr class="trBGGrey">
+		<td>Malta<br></td>
+		<td>25 Aug	 2020 <br></td>
+		<td>21 Sep	 2020 <br></td>
+	</tr>
+	<tr class="trBWhite">
+		<td>Mexico<br></td>
+		<td>20 Sep	 2017 <br></td>
+		<td>16 Jan	 2018 <br></td>
+	</tr>
+	<tr class="trBGGrey">
+		<td>Mongolia<br></td>
+		<td>&nbsp;</td>
+		<td>10 Dec	 2021 a<br></td>
+	</tr>
+	<tr class="trBWhite">
+		<td>Mozambique<br></td>
+		<td>18 Aug	 2020 <br></td>
+		<td>&nbsp;</td>
+	</tr>
+	<tr class="trBGGrey">
+		<td>Myanmar<br></td>
+		<td>26 Sep	 2018 <br></td>
+		<td>&nbsp;</td>
+	</tr>
+	<tr class="trBWhite">
+		<td>Namibia<br></td>
+		<td> &nbsp;8 Dec	 2017 <br></td>
+		<td>20 Mar	 2020 <br></td>
+	</tr>
+	<tr class="trBGGrey">
+		<td>Naoero<br></td>
+		<td>22 Nov	 2019 <br></td>
+		<td>23 Oct	 2020 <br></td>
+	</tr>
+	<tr class="trBWhite">
+		<td>Nepal<br></td>
+		<td>20 Sep	 2017 <br></td>
+		<td>&nbsp;</td>
+	</tr>
+	<tr class="trBGGrey">
+		<td>New Zealand <SUP><A onclick='ShowNoteAll()' href='#1' class='noteIndex'>1</A> </SUP><br></td>
+		<td>20 Sep	 2017 <br></td>
+		<td>31 Jul	 2018 <br></td>
+	</tr>
+	<tr class="trBWhite">
+		<td>Nicaragua<br></td>
+		<td>22 Sep	 2017 <br></td>
+		<td>19 Jul	 2018 <br></td>
+	</tr>
+	<tr class="trBGGrey">
+		<td>Niger<br></td>
+		<td> &nbsp;9 Dec	 2020 <br></td>
+		<td>&nbsp;</td>
+	</tr>
+	<tr class="trBWhite">
+		<td>Nigeria<br></td>
+		<td>20 Sep	 2017 <br></td>
+		<td> &nbsp;6 Aug	 2020 <br></td>
+	</tr>
+	<tr class="trBGGrey">
+		<td>Niue<br></td>
+		<td>&nbsp;</td>
+		<td> &nbsp;6 Aug	 2020 a<br></td>
+	</tr>
+	<tr class="trBWhite">
+		<td>Palau<br></td>
+		<td>20 Sep	 2017 <br></td>
+		<td> &nbsp;3 May	 2018 <br></td>
+	</tr>
+	<tr class="trBGGrey">
+		<td>Panama<br></td>
+		<td>20 Sep	 2017 <br></td>
+		<td>11 Apr	 2019 <br></td>
+	</tr>
+	<tr class="trBWhite">
+		<td>Paraguay<br></td>
+		<td>20 Sep	 2017 <br></td>
+		<td>23 Jan	 2020 <br></td>
+	</tr>
+	<tr class="trBGGrey">
+		<td>Peru<br></td>
+		<td>20 Sep	 2017 <br></td>
+		<td>23 Dec	 2021 <br></td>
+	</tr>
+	<tr class="trBWhite">
+		<td>Philippines<br></td>
+		<td>20 Sep	 2017 <br></td>
+		<td>18 Feb	 2021 <br></td>
+	</tr>
+	<tr class="trBGGrey">
+		<td>Samoa<br></td>
+		<td>20 Sep	 2017 <br></td>
+		<td>26 Sep	 2018 <br></td>
+	</tr>
+	<tr class="trBWhite">
+		<td>San Marino<br></td>
+		<td>20 Sep	 2017 <br></td>
+		<td>26 Sep	 2018 <br></td>
+	</tr>
+	<tr class="trBGGrey">
+		<td>Sao Tome and Principe<br></td>
+		<td>20 Sep	 2017 <br></td>
+		<td>15 Jan	 2024 <br></td>
+	</tr>
+	<tr class="trBWhite">
+		<td>Seychelles<br></td>
+		<td>26 Sep	 2018 <br></td>
+		<td> &nbsp;9 Jul	 2021 <br></td>
+	</tr>
+	<tr class="trBGGrey">
+		<td>Sierra Leone<br></td>
+		<td>22 Sep	 2022 <br></td>
+		<td>24 Sep	 2024 <br></td>
+	</tr>
+	<tr class="trBWhite">
+		<td>Solomon Islands<br></td>
+		<td>24 Sep	 2024 <br></td>
+		<td>24 Sep	 2024 <br></td>
+	</tr>
+	<tr class="trBGGrey">
+		<td>South Africa<br></td>
+		<td>20 Sep	 2017 <br></td>
+		<td>25 Feb	 2019 <br></td>
+	</tr>
+	<tr class="trBWhite">
+		<td>Sri Lanka<br></td>
+		<td>&nbsp;</td>
+		<td>19 Sep	 2023 a<br></td>
+	</tr>
+	<tr class="trBGGrey">
+		<td>St. Kitts and Nevis<br></td>
+		<td>26 Sep	 2019 <br></td>
+		<td> &nbsp;9 Aug	 2020 <br></td>
+	</tr>
+	<tr class="trBWhite">
+		<td>St. Lucia<br></td>
+		<td>27 Sep	 2018 <br></td>
+		<td>23 Jan	 2019 <br></td>
+	</tr>
+	<tr class="trBGGrey">
+		<td>St. Vincent and the Grenadines<br></td>
+		<td> &nbsp;8 Dec	 2017 <br></td>
+		<td>31 Jul	 2019 <br></td>
+	</tr>
+	<tr class="trBWhite">
+		<td>State of Palestine<br></td>
+		<td>20 Sep	 2017 <br></td>
+		<td>22 Mar	 2018 <br></td>
+	</tr>
+	<tr class="trBGGrey">
+		<td>Sudan<br></td>
+		<td>22 Jul	 2020 <br></td>
+		<td>&nbsp;</td>
+	</tr>
+	<tr class="trBWhite">
+		<td>Thailand<br></td>
+		<td>20 Sep	 2017 <br></td>
+		<td>20 Sep	 2017 <br></td>
+	</tr>
+	<tr class="trBGGrey">
+		<td>Timor-Leste<br></td>
+		<td>26 Sep	 2018 <br></td>
+		<td>20 Jun	 2022 <br></td>
+	</tr>
+	<tr class="trBWhite">
+		<td>Togo<br></td>
+		<td>20 Sep	 2017 <br></td>
+		<td>&nbsp;</td>
+	</tr>
+	<tr class="trBGGrey">
+		<td>Tonga<br></td>
+		<td>&nbsp;</td>
+		<td> &nbsp;7 Jul	 2026 a<br></td>
+	</tr>
+	<tr class="trBWhite">
+		<td>Trinidad and Tobago<br></td>
+		<td>26 Sep	 2019 <br></td>
+		<td>26 Sep	 2019 <br></td>
+	</tr>
+	<tr class="trBGGrey">
+		<td>Tuvalu<br></td>
+		<td>20 Sep	 2017 <br></td>
+		<td>12 Oct	 2020 <br></td>
+	</tr>
+	<tr class="trBWhite">
+		<td>United Republic of Tanzania<br></td>
+		<td>26 Sep	 2019 <br></td>
+		<td>&nbsp;</td>
+	</tr>
+	<tr class="trBGGrey">
+		<td>Uruguay<br></td>
+		<td>20 Sep	 2017 <br></td>
+		<td>25 Jul	 2018 <br></td>
+	</tr>
+	<tr class="trBWhite">
+		<td>Vanuatu<br></td>
+		<td>20 Sep	 2017 <br></td>
+		<td>26 Sep	 2018 <br></td>
+	</tr>
+	<tr class="trBGGrey">
+		<td>Venezuela (Bolivarian Republic of)<br></td>
+		<td>20 Sep	 2017 <br></td>
+		<td>27 Mar	 2018 <br></td>
+	</tr>
+	<tr class="trBWhite">
+		<td>Viet Nam<br></td>
+		<td>22 Sep	 2017 <br></td>
+		<td>17 May	 2018 <br></td>
+	</tr>
+	<tr class="trBGGrey">
+		<td>Zambia<br></td>
+		<td>26 Sep	 2019 <br></td>
+		<td>&nbsp;</td>
+	</tr>
+	<tr class="trBWhite">
+		<td>Zimbabwe<br></td>
+		<td> &nbsp;4 Dec	 2020 <br></td>
+		<td>&nbsp;</td>
+	</tr>
+</table>
+
+                                </div>
+                            </div>
+
+                        </td>
+
+                    </tr>
+                </table>
+            </td>
+
+        </tr>
+        
+        <tr>
+            <td>
+                <table class="table-responsive tbl-mob" style="width: 100%;">
+                    <tr>
+
+                        <td align="left" valign="bottom" id="specialTable">
+                            <div id="ctl00_ctl00_ContentPlaceHolder1_ContentPlaceHolderInnerPage_divnew" style="border: 0px;" class="caption">
+                            </div>
+                            <div id="specialtbl">
+
+
+                                <div class="table-responsive">
+                                    <!-- Special table Title-->
+                                    <table id="ctl00_ctl00_ContentPlaceHolder1_ContentPlaceHolderInnerPage_Table2" class="heading-four bdr-three" cellpadding="2" cellspacing="1" border="0" width="100%" style="Display:none;">
+	<tr id="ctl00_ctl00_ContentPlaceHolder1_ContentPlaceHolderInnerPage_Tr10">
+		<td id="ctl00_ctl00_ContentPlaceHolder1_ContentPlaceHolderInnerPage_Td2" align="left" valign="middle">
+                                                
+                                            </td>
+	</tr>
+</table>
+
+                                </div>
+
+                                <span id="ctl00_ctl00_ContentPlaceHolder1_ContentPlaceHolderInnerPage_TblSpace" style="margin-bottom: 15px; display: block"></span>
+                                <div class="table-responsive">
+                                    <!-- Special Table content -->
+                                    <table id="ctl00_ctl00_ContentPlaceHolder1_ContentPlaceHolderInnerPage_Table1" style="Display:none;">
+</table>
+
+                                </div>
+                            </div>
+
+
+                        </td>
+
+
+                    </tr>
+                </table>
+            </td>
+
+        </tr>
+        <tr>
+            <td align="center" valign="top" style="width: 100%">
+                <a name="EndDec">
+                    <div class="scroll-wrapper">
+                        <iframe id="ifrm" name="ifrm" frameborder="0" style="display: none; border: solid 1px #CCCCCC;"
+                            height="300" width="98%" scrolling="yes"></iframe>
+                    </div>
+                </a>
+                <a id="ctl00_ctl00_ContentPlaceHolder1_ContentPlaceHolderInnerPage_hlkFrameClose" class="noteIndex" style="display: none; text-align: center;" onclick="CloseDecFrame();">Close Window</a>
+            </td>
+        </tr>
+        <tr>
+            <td align="center" valign="top">
+                <div id="divAll" class="table-responsive divAll">
+                    <!--- fdasdhajusdi -->
+                    <div id="ctl00_ctl00_ContentPlaceHolder1_ContentPlaceHolderInnerPage_tblMain">
+                        <!-- row1-->
+                        <div id="ctl00_ctl00_ContentPlaceHolder1_ContentPlaceHolderInnerPage_divParentDecTitle" class="heading-four" style="Display:none;">
+                            <div id="ctl00_ctl00_ContentPlaceHolder1_ContentPlaceHolderInnerPage_divMainDecTilte" class="bold" style="Display:none;">
+                            </div>
+                            <div id="ctl00_ctl00_ContentPlaceHolder1_ContentPlaceHolderInnerPage_divDecTilte" class="heading-four-one normal">
+                            </div>
+                        </div>
+
+                        <div>
+	<table cellspacing="0" cellpadding="0" border="0" id="ctl00_ctl00_ContentPlaceHolder1_ContentPlaceHolderInnerPage_dgDec" style="border-collapse:collapse;">
+		<tr align="left" valign="top" style="border-width:0px;">
+			<td>
+                                        <div id="ctl00_ctl00_ContentPlaceHolder1_ContentPlaceHolderInnerPage_dgDec_ctl02_divMainText"></div>
+                                        <div id="ctl00_ctl00_ContentPlaceHolder1_ContentPlaceHolderInnerPage_dgDec_ctl02_divParticipant" class="heading-two">Cuba</div>
+                                        <div id="ctl00_ctl00_ContentPlaceHolder1_ContentPlaceHolderInnerPage_dgDec_ctl02_divText" class="content-two"><p class='invisible'>Cuba</p><p align=left><i>Declaration:<br></n></i></p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The prohibition on the testing nuclear weapons contained in Article 1(a) encompasses all forms of testing, including those performed using non-explosive methods such as subcritical testing and computer simulation.<br></n></i></p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The transit of nuclear weapons and other nuclear explosive devices through territory under the jurisdiction of the States Parties to this Treaty is also a prohibited activity according to the provisions of Article 1(e).<br></n></i></p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The financing of any activity prohibited to a State Party under this Treaty is also a prohibited activity according to the provisions of Article 1(e).<br></n></i></p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The declarations that States Parties are required to make under Article 2 must include information on any activity they carry out that is prohibited under Article 1.<br></n><br></div>
+                                    </td>
+		</tr>
+	</table>
+</div>
+                        <!--row1 end -->
+                        <!-- row2-->
+                        <div id="ctl00_ctl00_ContentPlaceHolder1_ContentPlaceHolderInnerPage_divParentObjTitle" class="heading-four" style="Display:none;">
+                            <div id="ctl00_ctl00_ContentPlaceHolder1_ContentPlaceHolderInnerPage_divMainObjTitle" class="bold" style="Display:none;">
+                            </div>
+                            <div id="ctl00_ctl00_ContentPlaceHolder1_ContentPlaceHolderInnerPage_divObjTitle" class="heading-four-one normal">
+                            </div>
+                        </div>
+                        <!--row2 -->
+                        <!--row3-->
+                        <div>
+
+</div>
+                        <!--row3 end-->
+                        <!--row4-->
+                        <div id="ctl00_ctl00_ContentPlaceHolder1_ContentPlaceHolderInnerPage_divParentDecArt" class="heading-four" style="Display:none;">
+                            <div id="ctl00_ctl00_ContentPlaceHolder1_ContentPlaceHolderInnerPage_divMainDecArt" class="bold" style="Display:none;">
+                            </div>
+                            <div id="ctl00_ctl00_ContentPlaceHolder1_ContentPlaceHolderInnerPage_divDecArt" class="heading-four-one normal">
+                            </div>
+                        </div>
+                        <!--row4 end-->
+                        <!--row5-->
+                        <div>
+
+</div>
+                        <!--row5 end-->
+                        <!--row6-->
+                        <div id="ctl00_ctl00_ContentPlaceHolder1_ContentPlaceHolderInnerPage_divParentNotification" class="heading-four" style="Display:none;">
+                            <div id="ctl00_ctl00_ContentPlaceHolder1_ContentPlaceHolderInnerPage_div1" class="bold" style="Display:none;">
+                            </div>
+                            <div id="ctl00_ctl00_ContentPlaceHolder1_ContentPlaceHolderInnerPage_div2" class="heading-four-one normal">
+                            </div>
+                        </div>
+                        <!--row6 end-->
+                        <!--row7-->
+                        
+                        <!--row7 end-->
+                        <!--row8-->
+                        
+                        
+                        
+
+                        <!--row8 end-->
+                        <!--row9-->
+                        
+                        <table id="ctl00_ctl00_ContentPlaceHolder1_ContentPlaceHolderInnerPage_tblDec" class="table table-striped table-bordered table-hover table-condensed" border="0" width="100%">
+</table>
+
+                        <!--row9 end-->
+                        <!--row10-->
+                        
+                        <!--row10 end-->
+                    </div>
+
+                </div>
+
+                <div id="ctl00_ctl00_ContentPlaceHolder1_ContentPlaceHolderInnerPage_divNotes" class="table-responsive">
+                    <div id="ctl00_ctl00_ContentPlaceHolder1_ContentPlaceHolderInnerPage_divAllNotes" class="end-notes">
+                        End Note
+                    </div>
+                    <div>
+                        <div>
+	<table class="table table-striped table-bordered table-condensed bullet-points-one" cellspacing="0" cellpadding="0" border="0" id="ctl00_ctl00_ContentPlaceHolder1_ContentPlaceHolderInnerPage_dgNotesAll" style="border-collapse:collapse;">
+		<tr align="justify" valign="top">
+			<td>
+                                        <div id="ctl00_ctl00_ContentPlaceHolder1_ContentPlaceHolderInnerPage_dgNotesAll_ctl02_divNote"></div>
+                                        <div id="ctl00_ctl00_ContentPlaceHolder1_ContentPlaceHolderInnerPage_dgNotesAll_ctl02_divNotesAll" class="divNotesAll" style="text-align: justify"><a name='1'>1</a><index></index>With a territorial application in respect of Tokelau.<br><br></div>
+                                    </td>
+		</tr>
+	</table>
+</div>
+                    </div>
+                </div>
+            </td>
+        </tr>
+        <tr>
+            <td id="ctl00_ctl00_ContentPlaceHolder1_ContentPlaceHolderInnerPage_tclnkNote" align="left" valign="top">
+                <table border="0" cellpadding="2" cellspacing="1" style="width: 100%">
+                    <tr>
+                        <td align="left" valign="top"></td>
+                        <td align="right" valign="top">
+                            <div class="btn-wrapper-two">
+                                <a href="#bottom">
+                                    <i class="fa fa-chevron-down"><span style="font-size: 0px">chevron-down</span></i>
+                                </a>
+                                <a href="#top">
+                                    <i class="fa fa-chevron-up"><span style="font-size: 0px">chevron-up</span></i>
+                                </a>
+                            </div>
+                            <a id="bottom">
+                                <!--<img id="ctl00_ctl00_ContentPlaceHolder1_ContentPlaceHolderInnerPage_imgTop" src="../Images/top_btn.gif" style="border-width:0px;" />-->
+                            </a>
+                        </td>
+                    </tr>
+                </table>
+            </td>
+
+        </tr>
+        <tr>
+            <td align="left" valign="bottom">
+                <div>
+
+</div>
+            </td>
+        </tr>
+        <tr>
+            <td align="left" valign="top">
+                
+            </td>
+        </tr>
+    </table>
+
+        </div>
+        <div style="color: Red;" id="updating">
+
+        </div>
+        <!-- End of Right Menu Section -->
+    </div>
+    <!-- End of Contentarea Section -->
+    <input type="hidden" name="ctl00$ctl00$ContentPlaceHolder1$hdnJobRunningStatus" id="ctl00_ctl00_ContentPlaceHolder1_hdnJobRunningStatus" />
+    <input id="sessionInput" type="hidden" value='' />
+
+        </div>
+        <!-- Start of Footer Section -->
+        <div id="ctl00_ctl00_Footer_div_tout">
+<div class="footer-section">
+<div class="container">
+<div class="col-sm-4">
+<h4>ABOUT</h4>
+
+<ul>
+	<li><a href="https://www.un.org/ola/en/content/div-treaty" target="_blank">Treaty Section</a></li>
+	<li class="text-nowrap"><a href="https://www.un.org/ola/" target="_blank">Office of Legal Affairs</a></li>
+</ul>
+</div>
+
+<div class="col-sm-5">
+<h4>QUICK LINKS</h4>
+
+<ul>
+	<li><a href="../Pages/Login.aspx?lang=_en">Automated Subscription Services</a></li>
+	<li><a href="../Pages/Resource.aspx?path=Publication/TH/Page1_en.xml">Treaty Handbook</a></li>
+	<li><a href="../Pages/Resource.aspx?path=Publication/FC/Page1_en.xml">Final Clauses Handbook</a></li>
+	<li><a href="../Pages/Resource.aspx?path=Publication/SoP/Page1_en.xml">Summary of Practice</a></li>
+</ul>
+</div>
+
+<div class="col-sm-3">
+<h4>HELP</h4>
+
+<ul>
+	<li><a href="../Pages/Overview.aspx?path=overview/faq/page1_en.xml">FAQ</a></li>
+	<li><a href="../doc/source/guide_en.pdf" target="_blank">Website User Guide</a></li>
+	<li><a href="../Pages/Overview.aspx?path=overview/sitemap/page1_en.xml">Sitemap</a></li>
+</ul>
+</div>
+
+<div class="col-sm-12 footer-links">
+<ul>
+	<li><a href="https://www.un.org/en/about-us/copyright" target="_blank">COPYRIGHT</a></li>
+	<li>|</li>
+	<li><a href="https://www.un.org/en/about-us/fraud-alert" target="_blank">FRAUD ALERT</a></li>
+	<li>|</li>
+	<li><a href="https://www.un.org/en/about-us/privacy-notice" target="_blank">PRIVACY NOTICE</a></li>
+	<li>|</li>
+	<li><a href="https://www.un.org/en/about-us/terms-of-use" target="_blank">TERMS OF USE</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+        <!-- End of Footer Section -->
+    
+
+<script type="text/javascript">
+//<![CDATA[
+Sys.Application.add_init(function() {
+    $create(Sys.UI._UpdateProgress, {"associatedUpdatePanelId":null,"displayAfter":1,"dynamicLayout":true}, null, null, $get("ctl00_ctl00_UpdtProgress"));
+});
+//]]>
+</script>
+</form>
+    <script type="text/javascript">     
+        $(document).ready(function () {            
+            var hdnLangSearch = $("#ctl00_ctl00_hdnLanguage").val();
+            if (hdnLangSearch == '_en')
+            {
+                $('#txtSearch').removeAttr('value');
+                $('txtSearch').attr('placeholder', 'Search');
+            }
+            else
+            {
+                $('#txtSearch').removeAttr('value');
+                $('#txtSearch').attr('placeholder', 'Recherche');
+            }
+            
+            //if ($(window).width() > 767)
+            {
+                //Open navbar menu items on hover
+                $(".nav li.nav-item.dropdown")
+                    .on("mouseenter",
+                        function () {
+                            $('.dropdown-menu', this).stop(true, true).fadeIn("fast");
+                            $('span', this).toggleClass("fa-angle-down fa-angle-up");
+                            $(this).addClass('open');
+                        }).on("mouseleave",
+                            function () {
+                                $('.dropdown-menu', this).stop(true, true).fadeOut("fast");
+                                $('span', this).toggleClass("fa-angle-down fa-angle-up");
+                                $(this).removeClass('open');
+                                $(this).children("a").removeClass("show");
+                                $(this).children("ul").removeClass("show");
+                        });
+
+                //IR - 20230621 - Bootstrap's default behaviour is to require a click to open and close dropdown (https://markdotto.com/2012/02/27/bootstrap-explained-dropdowns/); the code above has been adjusted to deal with that, no longer needing the code below for "click" event (it was throwing errors anyway)
+                /*
+                $('.nav li.nav-item.dropdown').on('click', function (event) {
+                    $(this).parent().siblings().removeClass('open');
+                    $(this).parent().siblings().children("ul").removeClass('show');
+                    $(this).parent().toggleClass('open');
+                    if ($(this).parent().hasClass("open")) {
+                        $(this).siblings().css("display", "none");
+                        $(this).parent().context.firstElementChild.className = 'fa caret fa-angle-down';
+                        //alert($(this).parent().context.firstElementChild.className);
+                    }
+                    else
+                    {
+                        $(this).siblings().css("display", "block");
+                        $(this).parent().context.firstElementChild.className = 'fa caret fa-angle-up';
+                        //alert($(this).parent().context.firstElementChild.className);
+                    }
+                    //alert($(this).parent().context.firstElementChild);
+                });
+                */
+            }
+            //if ($(window).width() < 767)
+            //{
+            //    alert("test");
+            //    //setTimeout(function () {
+            //    //    $("#ctl00_TopMenu_rptTopMenu_ctl01_linkMenu").attr('href', '#');
+            //    //}, 0);
+            //    //$("a[id$='linkMenu']").attr('href', '#');
+            //    $(".test12").attr('href', '#');
+            //}
+            //else
+            //{
+            //    //alert($("a[id$='linkMenu'].dropdown-toggle"));
+            //    $("a[id$='linkMenu'].dropdown-toggle").removeAttr('href');
+            //    $("a[id$='linkMenu'].dropdown-toggle").click(
+            //          function () {
+            //              alert('1st');
+            //              $('.dropdown-menu', this).stop(true, true).fadeIn("fast");
+            //              $(this).addClass('open');
+            //              $('span', this).toggleClass("fa-angle-down fa-angle-up");
+            //          },
+            //          function () {
+            //              alert('2nd');
+            //              $('.dropdown-menu', this).stop(true, true).fadeOut("fast");
+            //              $(this).removeClass('open');
+            //              $(this).find("ul").show();
+            //              $('span', this).toggleClass("fa-angle-down fa-angle-up");
+            //              //return true;
+            //          });
+            //}
+        });
+
+        //        //alert("1")
+                //$("[id$='linkMenu']").off('click');
+                //$("[id$='linkMenu']").attr("disabled", "disabled");
+                //alert("2");
+                //$(".dropdown").click(
+                //      function () {
+                //          alert("2");
+                //          $('.dropdown-menu', this).stop(true, true).fadeIn("fast");
+                //          $(this).addClass('open');
+                //          $('span', this).toggleClass("fa-angle-down fa-angle-up");
+                //      },
+                //      function () {
+                //          $('.dropdown-menu', this).stop(true, true).fadeOut("fast");
+                //          $(this).removeClass('open');
+                //          $('span', this).toggleClass("fa-angle-down fa-angle-up");
+                //      });
+                //alert("Mobile");
+                //alert($("[id$='linkMenu']").attr('href'));
+                //$("[id$='linkMenu']").removeAttr('href');
+                //alert("Mobile");
+                //alert($(".dropdown-toggle").attr('href'));
+                //$(".dropdown-toggle").removeAttr("href");
+                //$("element[id$='txtTitle']")
+                //$("[id$='txtTitle']")
+                //$('#disableanchor').attr("disabled", "disabled");
+                //$("#anchorid").off('click');
+
+           
+            //else
+            //{
+            //    alert("Mobile")
+            //    $("#ctl00_ctl00_TopMenu_rptTopMenu_ctl02_linkMenu".removeAttr("href"));
+            //}
+                //$("a").removeAttr("href");
+
+
+            //}
+            //else
+            //{
+               
+            
+
+            
+           
+        
+
+        function FullTextSearch() {
+            //alert("start");
+            var txtValue = $("#txtSearch").val();
+            var hdnLang = $("#ctl00_ctl00_hdnLanguage").val();
+            if (hdnLang.indexOf("_") == 0) {
+                hdnLang = hdnLang.replace("_", "");
+            }
+
+            if ((txtValue != null && txtValue != '')) {
+                //var urlen = escape('url:("treaties.un.org")');
+                //var finalUrl = "http://search.un.org/?" + "query=" + encodeURI(txtValue) + "&fq=" + urlen + "&tpl=un" + "&lang=" + encodeURI(hdnLang);
+                //window.open(finalUrl);                
+                var urlen = escape('url:("treaties.un.org")');
+                //URL as provided by Unite Search via email on 2023-05-25
+                var finalUrl = "https://search.un.org/search?collection=un&currentPageNumber=1&fq=" + urlen + "&q=" + txtValue + "&row=10&sort=relevance&start=1"
+                /*
+                var finalUrl = "http://search.un.org/?" + "query=" + txtValue + "&fq=" + urlen 
+                    finalUrl = finalUrl + "&LtpaToken=b7mLRVDEmWbZCPwMSHW9UChjrzv8xDjUoxbAIsCiIW+KpsZF1El04LWr4AvkuVg5f+zPWPYYd+YKsmqdpwn5V%2F0KDzqotLfvHnLqLlRDfwDsNkMTMRJrh51m%2FyOFCoxOFbAxd6dUE3a2GncAvRAvJ1tzA7jG2rFEuX1DAv+h2XVaMoRhOKr3he0Q27bsrz30Of8eWiqSC1Niz5uKRhygWex9ZGk1Jsa1xyCTi5S6oVzE14F5%2FFhI6wHMa4XSiGtiElp3pqUAw%2F879nwnIET8W6d5nbamnWud6lTAXv2cVjHROynmWk08K8MgzZj1UFiq+Rs57mR3tEfQcQWTSjBzZw%3D%3D"
+                    finalUrl = finalUrl + "&lang=" + encodeURI(hdnLang) + "&tpl=custom" + "&page=1";
+                */
+                window.open(finalUrl);
+                //alert("end");
+                //document.write(finalUrl);
+
+
+
+            }
+        }
+    </script>
+</body>
+</html>
